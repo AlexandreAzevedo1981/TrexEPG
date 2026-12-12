@@ -1,0 +1,65 @@
+name: Atualizar EPG
+
+on:
+  schedule:
+    - cron: '23 4 * * *'      # todos os dias às 04:23 UTC (04:23 em Lisboa no inverno, 05:23 no verão)
+  workflow_dispatch:           # botão "Run workflow" para correr à mão
+
+permissions:
+  contents: write
+
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Descarregar o EPG de origem
+        env:
+          EPG_URL: ${{ vars.EPG_URL }}
+        run: |
+          URL="${EPG_URL:-https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz}"
+          curl -fL --retry 5 --retry-delay 30 -o epg_origem.xml.gz "$URL"
+          gzip -t epg_origem.xml.gz
+
+      - name: Descarregar a playlist (opcional, segredo M3U_URL)
+        env:
+          M3U_URL: ${{ secrets.M3U_URL }}
+        run: |
+          if [ -n "$M3U_URL" ]; then
+            curl -fL --retry 3 -A "Mozilla/5.0" -o playlist.m3u "$M3U_URL" || echo "Playlist não descarregada, uso a guardada"
+          fi
+
+      - name: Construir o EPG
+        run: |
+          if [ -f playlist.m3u ]; then M3U="--m3u playlist.m3u"; else M3U=""; fi
+          python3 00_preparar.py --epg epg_origem.xml.gz $M3U
+          python3 construir_epg.py --epg epg_origem.xml.gz --saida EPG_tmp.xml.gz
+          python3 compactar.py EPG_tmp.xml.gz EPG_playlist1.xml.gz
+          gzip -t EPG_playlist1.xml.gz
+          python3 -c "import gzip,xml.etree.ElementTree as E; [0 for _ in E.iterparse(gzip.open('EPG_playlist1.xml.gz'))]; print('XML valido')"
+
+      - name: Publicar (release "epg")
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view epg >/dev/null 2>&1 || gh release create epg --title "EPG playlist1" --notes "EPG atualizado automaticamente todos os dias."
+          gh release upload epg EPG_playlist1.xml.gz --clobber
+
+      - name: Registar a atualização (mantém o agendamento ativo)
+        run: |
+          rm -f playlist.m3u epg_origem.xml.gz EPG_tmp.xml.gz
+          date -u +"%Y-%m-%d %H:%M UTC" > ultima_atualizacao.txt
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add ultima_atualizacao.txt
+          git commit -m "EPG atualizado $(date -u +%F)" || true
+          git push || true
