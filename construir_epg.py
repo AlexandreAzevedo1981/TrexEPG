@@ -103,12 +103,13 @@ w=gzip.open(ARGS.saida,'wt',encoding='utf-8',compresslevel=9)
 w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="EPG playlist1">\n')
 for k,(e,names) in sorted(out.items(),key=lambda t:t[0].lower()):
     c=ch[e]; x=f'<channel id={quoteattr(k)}>'
-    for n in dict.fromkeys(names): x+=f'<display-name>{escape(tr(n))}</display-name>'
+    # o display-name tem de ser igual ao tvg-name da playlist (o Televizo associa por ele); a versao em letras latinas vai a seguir
+    for n in dict.fromkeys([k]+list(names)+[tr(n) for n in names]): x+=f'<display-name>{escape(n)}</display-name>'
     ic=fix(c['icons'][0]) if c['icons'] and c['icons'][0] else logo.get(k)
     if ic: x+='<icon src='+quoteattr(ic)+'/>'
     w.write(x+'</channel>\n')
 for k,disp,*_ in sorted(PH,key=lambda p:p[0].lower()):
-    x=f'<channel id={quoteattr(k)}><display-name>{escape(tr(disp))}</display-name>'
+    x=f'<channel id={quoteattr(k)}>'+''.join(f'<display-name>{escape(n)}</display-name>' for n in dict.fromkeys([k,disp,tr(disp)]))
     if logo.get(k): x+='<icon src='+quoteattr(logo[k])+'/>'
     w.write(x+'</channel>\n')
 CUT=b'20261212000000'
