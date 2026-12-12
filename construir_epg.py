@@ -1,0 +1,192 @@
+import json, collections, subprocess, gzip, re, sys, datetime as dt, argparse
+ap=argparse.ArgumentParser(description='Constroi o EPG ajustado a playlist (nao altera a M3U)')
+ap.add_argument('--epg',required=True,help='EPG de origem (.xml.gz)')
+ap.add_argument('--saida',default='EPG_playlist1.xml.gz')
+ap.add_argument('--inicio',default=None,help='AAAA-MM-DD (por defeito: hoje)')
+ap.add_argument('--dias',type=int,default=15,help='dias cobertos pelas reservas')
+ARGS=ap.parse_args()
+INICIO=dt.datetime.strptime(ARGS.inicio,'%Y-%m-%d') if ARGS.inicio else dt.datetime.combine(dt.date.today(),dt.time())
+from xml.sax.saxutils import escape, quoteattr
+from ph3 import strip_name, category, event_info, fixb
+from translit import tr, ANY
+from categorias import cat
+ch={c['id']:c for c in json.load(open('epg_ch.json'))}
+logo={}
+for r in json.load(open('all.json')):
+    if r['logo']:
+        for k in (r['id'],r['name']):
+            if k: logo.setdefault(k,r['logo'])
+out={}
+pt=json.load(open('match.json')); ok=[x for x in pt if not x['skip'] and x['ok']]
+votes=collections.defaultdict(collections.Counter)
+for x in ok:
+    if x['id']: votes[x['id']][x['epg']]+=1
+for k,v in votes.items():
+    e=v.most_common(1)[0][0]; out[k]=(e,[next(x['name'] for x in ok if x['id']==k and x['epg']==e)])
+for x in ok:
+    if x['name'] and x['name'] not in out: out[x['name']]=(x['epg'],[x['name']])
+M34=json.load(open('match3.json'))+json.load(open('match4.json'))
+EXN=set(json.load(open('extra_map.json')).get('none',[]))
+for x in M34:
+    if x['name'] in EXN: x['epg']=None
+for x in M34:
+    if x['name']=='PRIME| SPORTDIGITAL DE ᴿᴬᵂ': x['epg']='sportdigital.Fussball.de'
+MA=json.load(open('match_all.json'))
+v2=collections.defaultdict(collections.Counter); nm2={}
+for src in (M34,MA):
+    tmp=collections.defaultdict(collections.Counter)
+    for x in src:
+        if not x.get('epg'): continue
+        for k in ([x['id']] if x['id'] else [])+([x['name']] if not x['id'] and x['name'] else []):
+            if k in out: continue
+            tmp[k][x['epg']]+=1; nm2.setdefault(k,x['name'])
+    for k,v in tmp.items(): out[k]=(v.most_common(1)[0][0],[nm2[k]])
+# canais sem tvg-id com nome igual a outro canal já tratado: também por nome
+for x in M34+MA:
+    if x.get('epg') and x['id'] and x['name'] and x['name'] not in out and x['id'] not in out: out[x['name']]=(x['epg'],[x['name']])
+OVK={'CA| BENFICA TV': 'BTV1.HD.pt', 'ziggosport.nl': 'Ziggo.Sport.1.nl', 'ZiggoSport.nl': 'Ziggo.Sport.1.nl', 'ziggosportvoetbal.nl': 'Ziggo.Sport.2.nl', 'ziggosportgolf.nl': 'Ziggo.Sport.3.nl', 'ziggosportracing.nl': 'Ziggo.Sport.3.nl', 'ziggosporttennis.nl': 'Ziggo.Sport.4.nl', 'ziggosportdocu.nl': 'Ziggo.Sport.5.nl', 'ziggotv.nl': 'Ziggo.TV.nl', 'NL| ZIGGO SPORT HD': 'Ziggo.Sport.1.nl', 'NL| ZIGGO SPORT 1 HD': 'Ziggo.Sport.1.nl', 'NL| ZIGGO SPORT LQ': 'Ziggo.Sport.1.nl', 'T2| ZIGGO SPORT ᴿᴬᵂ': 'Ziggo.Sport.1.nl', 'NL| ZIGGO SPORT TOTTAL ᴿᴬᵂ': 'Ziggo.Sport.Totaal.nl', 'NL| ZIGGO SPORT TOTTAL ᵁᴸᵀᴿᴬ ᴿᴬᵂ': 'Ziggo.Sport.Totaal.nl', 'NL| ZIGGO SPORT 2 HD': 'Ziggo.Sport.2.nl', 'NL| ZIGGO SPORT 2 LQ': 'Ziggo.Sport.2.nl', 'T2| ZIGGO SPORT 2 ᴿᴬᵂ': 'Ziggo.Sport.2.nl', 'NL| ZIGGO SPORT 3 HD': 'Ziggo.Sport.3.nl', 'NL| ZIGGO SPORT 3 LQ': 'Ziggo.Sport.3.nl', 'T2| ZIGGO SPORT 3 ᴿᴬᵂ': 'Ziggo.Sport.3.nl', 'NL| ZIGGO SPORT 4 HD': 'Ziggo.Sport.4.nl', 'NL| ZIGGO SPORT 4 LQ': 'Ziggo.Sport.4.nl', 'T2| ZIGGO SPORT 4 ᴿᴬᵂ': 'Ziggo.Sport.4.nl', 'NL| ZIGGO SPORT 5 HD': 'Ziggo.Sport.5.nl', 'NL| ZIGGO SPORT 5 LQ': 'Ziggo.Sport.5.nl', 'T2| ZIGGO SPORT 5 ᴿᴬᵂ': 'Ziggo.Sport.5.nl', 'NL| ZIGGO SPORT 6 HD': 'Ziggo.Sport.6.nl', 'NL| ZIGGO SPORT 6 LQ': 'Ziggo.Sport.6.nl', 'T2| ZIGGO SPORT 6 ᴿᴬᵂ': 'Ziggo.Sport.6.nl'}
+for k,e in OVK.items(): out[k]=(e,[k])
+EX=json.load(open('extra_map.json'))
+for k,e in EX['bbc'].items(): out[k]=(e,[k])
+for k,e in EX.get('bein',{}).items(): out[k]=(e,[k])
+for k,e in EX.get('es',{}).items(): out[k]=(e,[k])
+for k,e in EX['cand'].items():
+    if k not in out: out[k]=(e,[k])
+for r in json.load(open('all.json')):
+    if r['id'] and r['id'] not in out and r['name'] in out and r['id']!='OutTV.ca': out[r['id']]=(out[r['name']][0],[r['name']])
+for k in EX.get('drop',[]): out.pop(k,None)
+PH=[]; used=set(out)
+def cat2(g,n):
+    if g.startswith('18|'): return 'Adultos'
+    return category(g,n)
+def addph(r,kind,title,sub,cat):
+    for k in ([r['id']] if r['id'] else [])+([r['name']] if r['name'] else []):
+        if k in used: continue
+        used.add(k); PH.append((k,r['name'] or title,kind,title,sub,cat))
+for x in pt:
+    if (not x['skip'] and not x['ok']) or x['skip']=='canal 24/7':
+        addph(x,'canal',strip_name(x['name'] or x['title']),'24/7' if x['skip']=='canal 24/7' else '',category(x['group'],x['name'] or ''))
+    elif x['skip']=='evento PPV':
+        t,s=event_info(x['name'] or x['title']); addph(x,'evento',fixb(t),fixb(s),'Desporto')
+for x in M34+MA:
+    if x.get('epg') or x['kind']=='cabecalho': continue
+    nm=x['name'] or x['title']
+    if x['kind']=='evento':
+        t,s=event_info(nm); addph(x,'evento',fixb(t),fixb(s),'Desporto' if re.search(r'(?i)\bvs\b|PPV|SPORT|LEAGUE|PLAY|EVENT|FOOTBALL|SOCCER',x['group']+' '+nm+' '+t) and not x['group'].startswith('18|') else cat2(x['group'],nm))
+    elif x['kind']=='radio':
+        addph(x,'canal',strip_name(nm),'Rádio','Rádio')
+    else:
+        addph(x,'canal',strip_name(nm),'24/7' if x['kind']=='247' else '',cat2(x['group'],nm))
+json.dump({k:v[0] for k,v in out.items()},open('real_keys.json','w'),ensure_ascii=False)
+for k in EX.get('drop',[]):
+    if k not in used: used.add(k); PH.append((k,k,'canal',strip_name(k),'',category('',k)))
+HDRS=0
+for r in json.load(open('all.json')):
+    nm=r['name'] or r['title'] or ''
+    if re.search(r'#{3,}',nm) and nm not in used:
+        lab=re.sub(r'[#\s]+',' ',nm).strip()
+        if not lab: continue
+        used.add(nm); PH.append((nm,nm,'canal','━━━ '+lab+' ━━━','',category(r['group'],lab))); HDRS+=1
+print('cabecalhos',HDRS)
+_rows=json.load(open('all.json')); _ids=set(r['id'] for r in _rows if r['id']); _nm=collections.defaultdict(list)
+for r in _rows: _nm[r['name']].append(r)
+_all=set(out)|set(p[0] for p in PH)
+def _redund(k): return k not in _ids and (k not in _nm or all(r['id'] and r['id'] in _all for r in _nm[k]))
+_n0=len(out)+len(PH)
+out={k:v for k,v in out.items() if not _redund(k)}; PH=[p for p in PH if not _redund(p[0])]
+print('chaves redundantes removidas',_n0-len(out)-len(PH))
+need=collections.defaultdict(list)
+for k,(e,_) in out.items(): need[e].append(k)
+print('canais com EPG real',len(out),'| reservas',len(PH),collections.Counter(p[2] for p in PH))
+fix=lambda u:re.sub(r'(format=image/png)\.pt$',r'\1',u)
+w=gzip.open(ARGS.saida,'wt',encoding='utf-8',compresslevel=9)
+w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="EPG playlist1">\n')
+for k,(e,names) in sorted(out.items(),key=lambda t:t[0].lower()):
+    c=ch[e]; x=f'<channel id={quoteattr(k)}>'
+    for n in dict.fromkeys(names): x+=f'<display-name>{escape(tr(n))}</display-name>'
+    ic=fix(c['icons'][0]) if c['icons'] and c['icons'][0] else logo.get(k)
+    if ic: x+='<icon src='+quoteattr(ic)+'/>'
+    w.write(x+'</channel>\n')
+for k,disp,*_ in sorted(PH,key=lambda p:p[0].lower()):
+    x=f'<channel id={quoteattr(k)}><display-name>{escape(tr(disp))}</display-name>'
+    if logo.get(k): x+='<icon src='+quoteattr(logo[k])+'/>'
+    w.write(x+'</channel>\n')
+CUT=b'20261212000000'
+p=subprocess.Popen(['zcat',ARGS.epg],stdout=subprocess.PIPE,bufsize=1<<20)
+rx=re.compile(rb'\bchannel="([^"]*)"'); RS=re.compile(rb'\bstart="([^"]*)"'); RE_=re.compile(rb'\bstop="([^"]*)"')
+import html
+def utc(s):
+    s=s.decode(); d=dt.datetime.strptime(s[:14],'%Y%m%d%H%M%S'); o=s[14:].strip()
+    if o: d-=dt.timedelta(hours=int(o[:3]),minutes=int(o[0]+o[3:5]))
+    return d
+CUTD=INICIO
+from zoneinfo import ZoneInfo
+LIS=ZoneInfo('Europe/Lisbon')
+def lis(s):
+    d=utc(s).replace(tzinfo=dt.timezone.utc).astimezone(LIS)
+    return d.strftime('%Y%m%d%H%M%S ')+d.strftime('%z')
+TT=re.compile(rb'<title[^>]*>(.*?)</title>',re.S); SB=re.compile(rb'<sub-title[^>]*>(.*?)</sub-title>',re.S); CT=re.compile(rb'<category[^>]*>(.*?)</category>',re.S); DS=re.compile(rb'<desc[^>]*>(.*?)</desc>',re.S)
+needb={k.encode():[quoteattr(x).encode() for x in v] for k,v in need.items()}
+buf=None; n=0; drop=0; wrote=set(); IV=collections.defaultdict(list)
+TRX=re.compile('[\u0370-\uFFFF]')
+for raw in p.stdout:
+    if buf is None:
+        if b'<programme' not in raw: continue
+        m=rx.search(raw)
+        if not m: continue
+        cid=m.group(1)
+        if b'&' in cid: cid=html.unescape(cid.decode()).encode()
+        if cid not in needb: continue
+        a=RS.search(raw).group(1); b=RE_.search(raw).group(1)
+        if cid.endswith(b'.lu'): a=a[:14]+b' +0000'; b=b[:14]+b' +0000'
+        srb=cid.endswith((b'.rs',b'.ba',b'.hr',b'.mk',b'.me'))
+        skip=utc(b)<=CUTD or utc(a)>=INICIO+dt.timedelta(days=ARGS.dias)
+        if skip: drop+=1
+        buf=[raw]; keys=needb[cid]
+        if b'</programme>' not in raw: continue
+    else:
+        buf.append(raw)
+        if b'</programme>' not in raw: continue
+    if not skip:
+        blk=b''.join(buf); t=TT.search(blk); s=SB.search(blk); c=CT.search(blk)
+        tt=t.group(1).strip() if t else b''; ss=s.group(1).strip() if s else b''
+        if ss and ss.lower()!=tt.lower() and ss.lower() not in tt.lower(): tt=(tt+b' \xc2\xb7 '+ss) if tt else ss
+        def _fx(x):
+            x=x.decode('utf-8','replace')
+            if ANY.search(x): x=escape(tr(html.unescape(x),srb))
+            return x
+        body='<title>'+_fx(tt)+'</title>'
+        if c:
+            cg=cat(html.unescape(c.group(1).strip().decode('utf-8','replace')))
+            if cg: body+='<category>'+cg+'</category>'
+        ua=utc(a); ub=utc(b)
+        if ub-ua>dt.timedelta(hours=10):
+            ub=ua+dt.timedelta(hours=3); bl=ub.replace(tzinfo=dt.timezone.utc).astimezone(LIS); b=(bl.strftime('%Y%m%d%H%M%S ')+bl.strftime('%z')).encode()
+        IV[cid].append((ua,ub))
+        wrote.update(keys)
+        A=lis(a); B=lis(b)
+        for k in keys: w.write(f'<programme start="{A}" stop="{B}" channel={k.decode()}>{body}</programme>\n'); n+=1
+    buf=None
+S=INICIO
+m=0
+for k,disp,kind,t,s,c in PH:
+    ka=quoteattr(k); body=f'<title>{escape(tr(t+(" · "+s if s and s.lower() not in t.lower() else "")))}</title><category>{escape(c)}</category>'
+    for d in range(min(5,ARGS.dias) if kind=='evento' else ARGS.dias):
+        a=S+dt.timedelta(days=d); b=a+dt.timedelta(days=1)
+        w.write(f'<programme start="{a:%Y%m%d%H%M%S} +0000" stop="{b:%Y%m%d%H%M%S} +0000" channel={ka}>{body}</programme>\n'); m+=1
+END=INICIO+dt.timedelta(days=ARGS.dias); MIN=dt.timedelta(minutes=30); g=0
+for k,(e,names) in out.items():
+    ka=quoteattr(k); nm=tr(strip_name(names[0] or k))
+    body=f'<title>{escape(nm)}</title><category>{escape(category("",names[0] or k))}</category>'
+    ivs=sorted(IV.get(e.encode(),[])); cur=S; gaps=[]
+    for x,y in ivs:
+        if x-cur>=MIN: gaps.append((cur,x))
+        if y>cur: cur=y
+    if END-cur>=MIN: gaps.append((cur,END))
+    for a,b in gaps:
+        while a<b:
+            nxt=min(b,dt.datetime(a.year,a.month,a.day)+dt.timedelta(days=1))
+            w.write(f'<programme start="{a:%Y%m%d%H%M%S} +0000" stop="{nxt:%Y%m%d%H%M%S} +0000" channel={ka}>{body}</programme>\n'); m+=1; g+=1
+            a=nxt
+print('blocos de preenchimento',g)
+w.write('</tv>\n'); w.close(); print('programas reais',n,'(antigos removidos',drop,') | reserva',m)
