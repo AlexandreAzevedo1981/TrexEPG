@@ -36,7 +36,7 @@ def tr(s,srb=False):
     if GRK.search(s): s=greek(s)
     if CYR.search(s): s=_srb(s) if srb else ''.join(unidecode(ch) if CYR.match(ch) else ch for ch in s)
     return s
-OTHER=re.compile('[԰-֏֐-׿؀-ۿ܀-ࣿऀ-෿฀-໿ༀ-࿿က-႟Ⴀ-ჿᄀ-ᇿሀ-፿ក-៿぀-ヿ㄀-㆏㐀-䶿一-鿿ꥠ-꥿가-힯豈-﫿יִ-﷿ﹰ-﻿＀-￯]+')
+OTHER=re.compile('[԰-֏؀-ۿ܀-ࣿऀ-෿฀-໿ༀ-࿿က-႟Ⴀ-ჿᄀ-ᇿሀ-፿ក-៿぀-ヿ㄀-㆏㐀-䶿一-鿿ꥠ-꥿가-힯豈-﫿יִ-﷿ﹰ-﻿＀-￯]+')
 _tr2=tr
 def tr(s,srb=False):
     s=_tr2(s,srb)
@@ -48,6 +48,7 @@ ANY=re.compile('[Ͱ-Ͽἀ-῿Ѐ-ӿ]|'+OTHER.pattern)
 import unicodedata as _ud
 def _nonlatin(c):
     if ord(c)<0x250: return False
+    if 0x0590<=ord(c)<=0x05FF or 0xFB1D<=ord(c)<=0xFB4F: return False   # hebraico fica no original
     if not _ud.category(c).startswith('L'): return False
     return not _ud.name(c,'').startswith('LATIN')
 _tr_cg=tr
