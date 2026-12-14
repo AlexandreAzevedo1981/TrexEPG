@@ -2,7 +2,7 @@ import re, json
 SUP=dict.fromkeys(map(ord,'ᴴᴰᴿᴬᵂᴳᴼᴸᵁˢᶠᵖ⁶⁰ᶜᶦᵗʸⱽᴵᴾᵘᵉʳ³²¹ⁿ'),None)
 UP=set('TV HD UHD IRIB KINO NESN US USA UK NBA NFL NHL MLB MLS WWE UFC AEW CBS NBC ABC FOX CW PBS ESPN BBC CNN MSNBC HBO AMC TNT TBS USA BET MTV VH1 CMT TLC HGTV DIY ION QVC HSN NHK RT DW CNBC FX FXX FXM IFC SEC ACC BTN B1G NCAA NCAAF NCAAB WNBA MILB AHL OHL WHL QMJHL CBC CTV TSN TVA RDS SN SN1 TVE TV3 ETB DAZN M+ F1 GP II III IV LA NY DC AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PPV UEFA FIFA NASCAR PGA LPGA ATP WTA AFL NRL CNN TYC ID OWN WGN KTLA BYU UFL NWSL IBJJF ESPN+ SN+ TSN+ P+ FLSP EWTN TBN TYT NPR AXS PPV'.split())-set('DE IN ME OR LA OK HI CO OH MA'.split())
 LOW=set('of the and a an in on at for to de del la las los el y e da do dos das vs'.split())
-COMMON=set('THE AND ONE TWO SIX TEN BOX MAX FUN ART NEW OUR MY ALL BIG RED SKY GO JOY SUN STAR MIX HIT HITS TOP POP OLD GOD WAR LIFE DE LA EL LOS LAS DA DO DI DU LE ET EN UND DER DIE DAS VON VAN DEN HET UNA UNO DOS TRE ZEE YES ON TO OF IN AT BY AN IS IT NO SI JA NA MI TU SU TE HER HIS KID KIDS CAR DOG CAT MOM DAD LOVE AMO MAS MÁS PER CON SIN SUR NOR OST WEST EST ZON ZONE GOLD KINO FILM HUB LAB CUP AUTO RAI RIA'.split())
+COMMON=set('AIR THE AND ONE TWO SIX TEN BOX MAX FUN ART NEW OUR MY ALL BIG RED SKY GO JOY SUN STAR MIX HIT HITS TOP POP OLD GOD WAR LIFE DE LA EL LOS LAS DA DO DI DU LE ET EN UND DER DIE DAS VON VAN DEN HET UNA UNO DOS TRE ZEE YES ON TO OF IN AT BY AN IS IT NO SI JA NA MI TU SU TE HER HIS KID KIDS CAR DOG CAT MOM DAD LOVE AMO MAS MÁS PER CON SIN SUR NOR OST WEST EST ZON ZONE GOLD KINO FILM HUB LAB CUP AUTO RAI RIA'.split())
 def tcase(s):
     if re.search(r'[a-z]',s): return s
     out=[]
@@ -39,8 +39,11 @@ def event_info(name):
     m1=re.match(r'^(.+?)\s*@\s*[A-Z][a-z]{2}\s+\d+\s+\d{1,2}:\d{2}(?:\s*[AP]M)?\s*:\s*(.+?)\s*$',raw)
     if m1: return clean_ev(m1.group(1)), re.sub(r'\s{2,}',' ',m1.group(2))
     if re.search(r'(?i)no event|\(2098-',raw):
-        lab=re.findall(r'[A-Z]{2}:\s*([^|]+?)\s*$',raw) or re.findall(r'\(([^)]+)\)',raw) or [raw.split('|')[0]]
-        return 'Sem evento agendado', tcase(re.sub(r'^[A-Z]{2}:\s*','',lab[0]).strip(' -'))
+        lab=re.findall(r'[A-Z]{2}:\s*([^|]+?)\s*$',raw) or [x for x in re.findall(r'\(([^)]+)\)',raw) if not re.fullmatch(r'[A-Z]{2}|\d{4}-.*',x)] or [raw.split('|')[0]]
+        l=re.sub(r'(?i)\s*-?\s*no event streaming( now)?\s*-?','',re.sub(r'^[A-Z]{2}:\s*','',lab[0])).strip(' -')
+        return 'Sem evento agendado', tcase(l)
+    me=re.match(r'^\s*ENDED\s*\|\s*([^|]+)',raw,re.I)
+    if me: return 'Terminado · '+clean_ev(me.group(1)), ''
     m=re.match(r'^\s*[A-Z]{2}\s*\(([^)]+)\)\s*\|\s*(.+?)\s*(\(\d{4}-\d\d-\d\d[^)]*\))?\s*$',raw)   # US (ESPN+ 056) | title (date)
     if m: return clean_ev(m.group(2)), m.group(1)
     m=re.match(r'^\s*\(([^)]+)\)\s*\|\s*(.+?)\s*(\(\d{4}-\d\d-\d\d[^)]*\))?\s*$',raw)          # (FLSP 021) | title

@@ -54,6 +54,15 @@ for k,e in EX['cand'].items():
     if k not in out: out[k]=(e,[k])
 for r in json.load(open('all.json')):
     if r['id'] and r['id'] not in out and r['name'] in out and r['id']!='OutTV.ca': out[r['id']]=(out[r['name']][0],[r['name']])
+# canais que perderam o tvg-id ou mudaram de nome: recupera a associacao pelo numero do stream
+import os
+_mapa=json.load(open('mapa_streams.json')) if os.path.exists('mapa_streams.json') else {}
+_rec=0
+for r in json.load(open('all.json')):
+    k=r['id'] or r['name']; e=_mapa.get(r.get('sid',''))
+    if k and e and e in ch and k not in out and not (r['id'] and r['id'] in out):
+        out[k]=(e,[r['name'] or k]); _rec+=1
+print('associacoes recuperadas pelo numero do stream',_rec)
 for k in EX.get('drop',[]): out.pop(k,None)
 PH=[]; used=set(out)
 def cat2(g,n):
@@ -80,6 +89,20 @@ for x in M34+MA:
 json.dump({k:v[0] for k,v in out.items()},open('real_keys.json','w'),ensure_ascii=False)
 for k in EX.get('drop',[]):
     if k not in used: used.add(k); PH.append((k,k,'canal',strip_name(k),'',category('',k)))
+# canais novos ou com nome mudado desde a ultima associacao: reserva automatica
+from tipos import kind_of
+_nv=collections.Counter()
+for r in json.load(open('all.json')):
+    k=r['id'] or r['name']
+    if not k or k in used or (r['id'] and r['id'] in out) or r['name'] in out or r['name'] in used: continue
+    kd=kind_of(r); nm=r['name'] or r['title']
+    if kd=='cabecalho': continue
+    if kd=='evento':
+        t,s=event_info(nm); addph(r,'evento',fixb(t),fixb(s),'Desporto' if re.search(r'(?i)\bvs\b|PPV|SPORT|LEAGUE|PLAY|EVENT|FOOTBALL|SOCCER',r['group']+' '+nm+' '+t) and not r['group'].startswith('18|') else cat2(r['group'],nm))
+    elif kd=='radio': addph(r,'canal',strip_name(nm),'Rádio','Rádio')
+    else: addph(r,'canal',strip_name(nm),'24/7' if kd=='247' else '',cat2(r['group'],nm))
+    _nv[kd]+=1
+print('reservas para canais novos/renomeados',dict(_nv))
 HDRS=0
 for r in json.load(open('all.json')):
     nm=r['name'] or r['title'] or ''
@@ -91,7 +114,8 @@ print('cabecalhos',HDRS)
 _rows=json.load(open('all.json')); _ids=set(r['id'] for r in _rows if r['id']); _nm=collections.defaultdict(list)
 for r in _rows: _nm[r['name']].append(r)
 _all=set(out)|set(p[0] for p in PH)
-def _redund(k): return k not in _ids and (k not in _nm or all(r['id'] and r['id'] in _all for r in _nm[k]))
+_keep=set(OVK)|set(EX.get('bbc',{}))|set(EX.get('es',{}))|set(EX.get('bein',{}))
+def _redund(k): return k not in _keep and k not in _ids and (k not in _nm or all(r['id'] and r['id'] in _all for r in _nm[k]))
 _n0=len(out)+len(PH)
 out={k:v for k,v in out.items() if not _redund(k)}; PH=[p for p in PH if not _redund(p[0])]
 print('chaves redundantes removidas',_n0-len(out)-len(PH))
@@ -156,7 +180,7 @@ for raw in p.stdout:
             x=x.decode('utf-8','replace')
             if ANY.search(x): x=escape(tr(html.unescape(x),srb))
             return x
-        body='<title>'+_fx(tt)+'</title>'
+        body='<title>'+re.sub(r'\s+',' ',_fx(tt)).strip()+'</title>'
         if c:
             cg=cat(html.unescape(c.group(1).strip().decode('utf-8','replace')))
             if cg: body+='<category>'+cg+'</category>'

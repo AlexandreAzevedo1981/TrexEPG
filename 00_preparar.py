@@ -3,7 +3,7 @@ Uso: python3 00_preparar.py --epg epg_origem.xml.gz --m3u playlist1.m3u
 Cria: epg_ch.json, prog_counts.txt, all.json (sem URLs nem credenciais),
       pt.json, s.json, s4.json, w.json (listas usadas pelos scripts de associacao)."""
 import argparse, gzip, json, re, collections, html
-ap=argparse.ArgumentParser(); ap.add_argument('--epg',required=True); ap.add_argument('--m3u',default=None,help='playlist .m3u (se faltar, usa o all.json guardado)'); A=ap.parse_args()
+ap=argparse.ArgumentParser(); ap.add_argument('--epg',required=True); ap.add_argument('--m3u',required=True); A=ap.parse_args()
 # EPG: canais e numero de programas por canal
 ch={}; cnt=collections.Counter(); cur=None
 for l in gzip.open(A.epg,'rt',encoding='utf-8',errors='replace'):
@@ -19,15 +19,12 @@ for l in gzip.open(A.epg,'rt',encoding='utf-8',errors='replace'):
 json.dump(list(ch.values()),open('epg_ch.json','w'),ensure_ascii=False)
 open('prog_counts.txt','w').write(''.join(f'{n:7d} {k}\n' for k,n in sorted(cnt.items())))
 # Playlist (a M3U nunca e alterada)
-import os, sys
-if not A.m3u or not os.path.exists(A.m3u) or os.path.getsize(A.m3u)<1000 or '#EXTINF' not in open(A.m3u,encoding='utf-8',errors='replace').read(5000):
-    if A.m3u: print('Aviso: playlist invalida ou vazia, a usar o all.json guardado')
-    print('canais EPG',len(ch),'| playlist: all.json guardado'); sys.exit(0)
 L=open(A.m3u,encoding='utf-8',errors='replace').read().splitlines(); rows=[]
-for l in L:
+for i,l in enumerate(L):
     if l.startswith('#EXTINF'):
         a=dict(re.findall(r'([\w-]+)="([^"]*)"',l))
-        rows.append(dict(id=a.get('tvg-id',''),name=a.get('tvg-name',''),title=l.rsplit(',',1)[-1].strip(),group=a.get('group-title',''),logo=a.get('tvg-logo','')))
+        s=re.search(r'/(\d+)(?:\.\w+)?\s*$',L[i+1]) if i+1<len(L) else None   # so o numero do stream, sem credenciais
+        rows.append(dict(id=a.get('tvg-id',''),name=a.get('tvg-name',''),title=l.rsplit(',',1)[-1].strip(),group=a.get('group-title',''),logo=a.get('tvg-logo',''),sid=s.group(1) if s else ''))
 json.dump(rows,open('all.json','w'),ensure_ascii=False)
 base=lambda r:{k:r[k] for k in ('id','name','title','group')}
 S1=('4K','US|','NA|','24/7','CA|','ES|'); S4=('DE|','AT|','IT|','NL|')
