@@ -2,8 +2,12 @@ name: Atualizar EPG
 
 on:
   schedule:
-    - cron: '23 4 * * *'      # todos os dias às 04:23 UTC (04:23 em Lisboa no inverno, 05:23 no verão)
+    - cron: '23 4,10,16,22 * * *'   # 4 vezes por dia (UTC): se uma falhar, a seguinte recupera
   workflow_dispatch:           # botão "Run workflow" para correr à mão
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -13,9 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -27,7 +31,7 @@ jobs:
           EPG_URL: ${{ vars.EPG_URL }}
         run: |
           URL="${EPG_URL:-https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz}"
-          curl -fL --retry 5 --retry-delay 30 -o epg_origem.xml.gz "$URL"
+          curl -fL --retry 8 --retry-delay 60 --retry-all-errors --connect-timeout 30 -o epg_origem.xml.gz "$URL"
           gzip -t epg_origem.xml.gz
 
       - name: Descarregar a playlist (opcional, segredo M3U_URL)
@@ -54,9 +58,10 @@ jobs:
           gh release view epg >/dev/null 2>&1 || gh release create epg --title "EPG playlist1" --notes "EPG atualizado automaticamente todos os dias."
           gh release upload epg EPG_playlist1.xml.gz --clobber
 
-      - name: Registar a atualização (mantém o agendamento ativo)
+      - name: Registar a atualização (1 vez por dia, mantém o agendamento ativo)
         run: |
           rm -f playlist.m3u epg_origem.xml.gz EPG_tmp.xml.gz
+          if grep -q "$(date -u +%F)" ultima_atualizacao.txt 2>/dev/null; then echo "Já registado hoje"; exit 0; fi
           date -u +"%Y-%m-%d %H:%M UTC" > ultima_atualizacao.txt
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
