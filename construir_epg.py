@@ -121,12 +121,15 @@ out={k:v for k,v in out.items() if not _redund(k)}; PH=[p for p in PH if not _re
 print('chaves redundantes removidas',_n0-len(out)-len(PH))
 need=collections.defaultdict(list)
 for k,(e,_) in out.items(): need[e].append(k)
+# a origem pode retirar canais de um dia para o outro: nao para, esses ficam com reserva ate voltarem
+_falta=sorted(set(e for e,_ in out.values() if e not in ch))
+if _falta: print('AVISO:',len(_falta),'canais ja nao existem na origem (ficam com reserva):',', '.join(_falta[:60]))
 print('canais com EPG real',len(out),'| reservas',len(PH),collections.Counter(p[2] for p in PH))
 fix=lambda u:re.sub(r'(format=image/png)\.pt$',r'\1',u)
 w=gzip.open(ARGS.saida,'wt',encoding='utf-8',compresslevel=9)
 w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="EPG playlist1">\n')
 for k,(e,names) in sorted(out.items(),key=lambda t:t[0].lower()):
-    c=ch[e]; x=f'<channel id={quoteattr(k)}>'
+    c=ch.get(e) or {'names':[],'icons':[]}; x=f'<channel id={quoteattr(k)}>'
     # o display-name tem de ser igual ao tvg-name da playlist (o Televizo associa por ele); a versao em letras latinas vai a seguir
     for n in dict.fromkeys([k]+list(names)+[tr(n) for n in names]): x+=f'<display-name>{escape(n)}</display-name>'
     ic=fix(c['icons'][0]) if c['icons'] and c['icons'][0] else logo.get(k)
@@ -152,7 +155,7 @@ def lis(s):
     return d.strftime('%Y%m%d%H%M%S ')+d.strftime('%z')
 TT=re.compile(rb'<title[^>]*>(.*?)</title>',re.S); SB=re.compile(rb'<sub-title[^>]*>(.*?)</sub-title>',re.S); CT=re.compile(rb'<category[^>]*>(.*?)</category>',re.S); DS=re.compile(rb'<desc[^>]*>(.*?)</desc>',re.S)
 needb={k.encode():[quoteattr(x).encode() for x in v] for k,v in need.items()}
-buf=None; n=0; drop=0; wrote=set(); IV=collections.defaultdict(list)
+buf=None; n=0; drop=0; _mau=0; wrote=set(); IV=collections.defaultdict(list)
 TRX=re.compile('[\u0370-\uFFFF]')
 for raw in p.stdout:
     if buf is None:
@@ -162,10 +165,13 @@ for raw in p.stdout:
         cid=m.group(1)
         if b'&' in cid: cid=html.unescape(cid.decode()).encode()
         if cid not in needb: continue
-        a=RS.search(raw).group(1); b=RE_.search(raw).group(1)
+        a=RS.search(raw); b=RE_.search(raw)
+        if not a or not b: _mau+=1; continue
+        a=a.group(1); b=b.group(1)
         if cid.endswith(b'.lu'): a=a[:14]+b' +0000'; b=b[:14]+b' +0000'
         srb=cid.endswith((b'.rs',b'.ba',b'.hr',b'.mk',b'.me'))
-        skip=utc(b)<=CUTD or utc(a)>=INICIO+dt.timedelta(days=ARGS.dias)
+        try: skip=utc(b)<=CUTD or utc(a)>=INICIO+dt.timedelta(days=ARGS.dias) or utc(b)<=utc(a)
+        except Exception: _mau+=1; continue      # horario invalido na origem
         if skip: drop+=1
         buf=[raw]; keys=needb[cid]
         if b'</programme>' not in raw: continue
@@ -213,5 +219,5 @@ for k,(e,names) in out.items():
             nxt=min(b,dt.datetime(a.year,a.month,a.day)+dt.timedelta(days=1))
             w.write(f'<programme start="{a:%Y%m%d%H%M%S} +0000" stop="{nxt:%Y%m%d%H%M%S} +0000" channel={ka}>{body}</programme>\n'); m+=1; g+=1
             a=nxt
-print('blocos de preenchimento',g)
+print('blocos de preenchimento',g,'| programas com horario invalido ignorados',_mau)
 w.write('</tv>\n'); w.close(); print('programas reais',n,'(antigos removidos',drop,') | reserva',m)

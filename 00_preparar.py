@@ -8,7 +8,9 @@ ap=argparse.ArgumentParser(); ap.add_argument('--epg',required=True); ap.add_arg
 ch={}; cnt=collections.Counter(); cur=None
 for l in gzip.open(A.epg,'rt',encoding='utf-8',errors='replace'):
     if '<channel ' in l:
-        cur=html.unescape(re.search(r'id="([^"]*)"',l).group(1)); ch[cur]={'id':cur,'names':[],'icons':[]}
+        m=re.search(r'id="([^"]*)"',l)
+        if not m: cur=None; continue
+        cur=html.unescape(m.group(1)); ch[cur]={'id':cur,'names':[],'icons':[]}
     elif cur and '<display-name' in l:
         m=re.search(r'>(.*?)</display-name>',l); m and ch[cur]['names'].append(html.unescape(m.group(1)))
     elif cur and '<icon' in l:
