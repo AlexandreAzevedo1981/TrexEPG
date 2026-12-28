@@ -64,6 +64,12 @@ for r in json.load(open('all.json')):
         out[k]=(e,[r['name'] or k]); _rec+=1
 print('associacoes recuperadas pelo numero do stream',_rec)
 for k in EX.get('drop',[]): out.pop(k,None)
+# correcoes verificadas (mandam sobre tudo o resto); valor null = sem guia, fica com reserva
+_nome={}
+for r in json.load(open('all.json')): _nome.setdefault(r['id'] or r['name'],r['name'])
+for k,e in EX.get('fix',{}).items():
+    if e and e in ch: out[k]=(e,[_nome.get(k) or k])
+    elif not e: out.pop(k,None)
 PH=[]; used=set(out)
 def cat2(g,n):
     if g.startswith('18|'): return 'Adultos'
@@ -114,7 +120,7 @@ print('cabecalhos',HDRS)
 _rows=json.load(open('all.json')); _ids=set(r['id'] for r in _rows if r['id']); _nm=collections.defaultdict(list)
 for r in _rows: _nm[r['name']].append(r)
 _all=set(out)|set(p[0] for p in PH)
-_keep=set(OVK)|set(EX.get('bbc',{}))|set(EX.get('es',{}))|set(EX.get('bein',{}))
+_keep=set(EX.get('fix',{}))|set(OVK)|set(EX.get('bbc',{}))|set(EX.get('es',{}))|set(EX.get('bein',{}))
 def _redund(k): return k not in _keep and k not in _ids and (k not in _nm or all(r['id'] and r['id'] in _all for r in _nm[k]))
 _n0=len(out)+len(PH)
 out={k:v for k,v in out.items() if not _redund(k)}; PH=[p for p in PH if not _redund(p[0])]
@@ -156,6 +162,7 @@ def lis(s):
 TT=re.compile(rb'<title[^>]*>(.*?)</title>',re.S); SB=re.compile(rb'<sub-title[^>]*>(.*?)</sub-title>',re.S); CT=re.compile(rb'<category[^>]*>(.*?)</category>',re.S); DS=re.compile(rb'<desc[^>]*>(.*?)</desc>',re.S)
 needb={k.encode():[quoteattr(x).encode() for x in v] for k,v in need.items()}
 buf=None; n=0; drop=0; _mau=0; wrote=set(); IV=collections.defaultdict(list)
+DESVIO={k.encode():v for k,v in EX.get('desvio',{}).items()}
 TRX=re.compile('[\u0370-\uFFFF]')
 for raw in p.stdout:
     if buf is None:
@@ -168,7 +175,11 @@ for raw in p.stdout:
         a=RS.search(raw); b=RE_.search(raw)
         if not a or not b: _mau+=1; continue
         a=a.group(1); b=b.group(1)
-        if cid.endswith(b'.lu'): a=a[:14]+b' +0000'; b=b[:14]+b' +0000'
+        # erros de hora da propria origem: .lu e parte dos .rs (os marcados +0100) vem 1 h atrasados; DESVIO = casos isolados (minutos a somar)
+        dv=-60 if cid.endswith(b'.lu') or (cid.endswith(b'.rs') and b'+0000' not in a) else DESVIO.get(cid,0)
+        if dv:
+            try: a,b=[(utc(z)+dt.timedelta(minutes=dv)).strftime('%Y%m%d%H%M%S +0000').encode() for z in (a,b)]
+            except Exception: _mau+=1; continue
         srb=cid.endswith((b'.rs',b'.ba',b'.hr',b'.mk',b'.me'))
         try: skip=utc(b)<=CUTD or utc(a)>=INICIO+dt.timedelta(days=ARGS.dias) or utc(b)<=utc(a)
         except Exception: _mau+=1; continue      # horario invalido na origem
