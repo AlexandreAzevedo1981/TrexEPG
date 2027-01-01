@@ -42,11 +42,18 @@ jobs:
             curl -fL --retry 3 -A "Mozilla/5.0" -o playlist.m3u "$M3U_URL" || echo "Playlist não descarregada, uso a guardada"
           fi
 
+      - name: Descarregar a edição anterior (memória das horas já apagadas na origem)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download epg -p EPG_playlist1.xml.gz -O anterior.xml.gz --clobber || echo "Sem edição anterior"
+          gzip -t anterior.xml.gz || rm -f anterior.xml.gz
+
       - name: Construir o EPG
         run: |
           if [ -f playlist.m3u ]; then M3U="--m3u playlist.m3u"; else M3U=""; fi
           python3 00_preparar.py --epg epg_origem.xml.gz $M3U
-          python3 construir_epg.py --epg epg_origem.xml.gz --saida EPG_tmp.xml.gz
+          python3 construir_epg.py --epg epg_origem.xml.gz --saida EPG_tmp.xml.gz --anterior anterior.xml.gz
           python3 compactar.py EPG_tmp.xml.gz EPG_playlist1.xml.gz
           gzip -t EPG_playlist1.xml.gz
           python3 -c "import gzip,xml.etree.ElementTree as E; [0 for _ in E.iterparse(gzip.open('EPG_playlist1.xml.gz'))]; print('XML valido')"
@@ -60,7 +67,7 @@ jobs:
 
       - name: Registar a atualização (1 vez por dia, mantém o agendamento ativo)
         run: |
-          rm -f playlist.m3u epg_origem.xml.gz EPG_tmp.xml.gz
+          rm -f playlist.m3u epg_origem.xml.gz EPG_tmp.xml.gz anterior.xml.gz
           if grep -q "$(date -u +%F)" ultima_atualizacao.txt 2>/dev/null; then echo "Já registado hoje"; exit 0; fi
           date -u +"%Y-%m-%d %H:%M UTC" > ultima_atualizacao.txt
           git config user.name "github-actions"
