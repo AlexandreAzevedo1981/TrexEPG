@@ -3,6 +3,7 @@ ap=argparse.ArgumentParser(description='Constroi o EPG ajustado a playlist (nao 
 ap.add_argument('--epg',required=True,help='EPG de origem (.xml.gz)')
 ap.add_argument('--saida',default='EPG_playlist1.xml.gz')
 ap.add_argument('--inicio',default=None,help='AAAA-MM-DD (por defeito: hoje)')
+ap.add_argument('--anterior',default=None,help='EPG publicado antes: preenche com programas reais as horas que a origem ja apagou')
 ap.add_argument('--dias',type=int,default=15,help='dias cobertos pelas reservas')
 ARGS=ap.parse_args()
 INICIO=dt.datetime.strptime(ARGS.inicio,'%Y-%m-%d') if ARGS.inicio else dt.datetime.combine(dt.date.today(),dt.time())
@@ -217,18 +218,54 @@ for k,disp,kind,t,s,c in PH:
         a=S+dt.timedelta(days=d); b=a+dt.timedelta(days=1)
         w.write(f'<programme start="{a:%Y%m%d%H%M%S} +0000" stop="{b:%Y%m%d%H%M%S} +0000" channel={ka}>{body}</programme>\n'); m+=1
 END=INICIO+dt.timedelta(days=ARGS.dias); MIN=dt.timedelta(minutes=30); g=0
+# 1) falhas de cada canal com guia real
+FAL={}; RES={}
 for k,(e,names) in out.items():
-    ka=quoteattr(k); nm=tr(strip_name(names[0] or k))
-    body=f'<title>{escape(nm)}</title><category>{escape(category("",names[0] or k))}</category>'
-    ivs=sorted(IV.get(e.encode(),[])); cur=S; gaps=[]
-    for x,y in ivs:
+    nm=tr(strip_name(names[0] or k))
+    RES[k]=f'<title>{escape(nm)}</title><category>{escape(category("",names[0] or k))}</category>'
+    cur=S; gaps=[]
+    for x,y in sorted(IV.get(e.encode(),[])):
         if x-cur>=MIN: gaps.append((cur,x))
         if y>cur: cur=y
     if END-cur>=MIN: gaps.append((cur,END))
+    if gaps: FAL[k]=gaps
+# 2) memoria: programas reais da edicao anterior que caem nessas falhas
+MEM={}; rec=0
+if ARGS.anterior and os.path.exists(ARGS.anterior):
+    INI={e:set(x for x,_ in v) for e,v in IV.items()}; ok={}; tot={}
+    PL=re.compile(r'<programme start="([^"]+)" stop="([^"]+)" channel="([^"]*)">(.*?)</programme>')
+    try:
+        with gzip.open(ARGS.anterior,'rt',encoding='utf-8') as fa:
+            for l in fa:
+                for pa,pb,pk,corpo in PL.findall(l):
+                    k=html.unescape(pk)
+                    if k not in FAL: continue
+                    x=utc(pa.encode()); y=utc(pb.encode())
+                    if y<=S or corpo.split('</title>')[0]==RES[k].split('</title>')[0]: continue      # antigo ou reserva
+                    if any(x<b and y>a for a,b in FAL[k]): MEM.setdefault(k,[]).append((x,y,corpo))
+                    else:
+                        tot[k]=tot.get(k,0)+1
+                        if x in INI.get(out[k][0].encode(),()): ok[k]=ok.get(k,0)+1
+        # se o canal mudou de guia, os horarios antigos nao batem certo: nao se aproveita
+        for k in list(MEM):
+            if tot.get(k,0)>=3 and ok.get(k,0)<.3*tot[k]: del MEM[k]
+    except Exception as ex: print('AVISO: edicao anterior ignorada:',ex); MEM={}
+# 3) escreve: primeiro a memoria, depois a reserva no que ainda faltar
+for k,gaps in FAL.items():
+    ka=quoteattr(k); body=RES[k]; resto=[]; ant=sorted(MEM.get(k,()),key=lambda z:z[:2])
     for a,b in gaps:
+        cur=a
+        for x,y,corpo in ant:
+            x=max(x,cur); y=min(y,b)
+            if y-x<dt.timedelta(minutes=3): continue
+            if x-cur>=MIN: resto.append((cur,x))
+            w.write(f'<programme start="{x:%Y%m%d%H%M%S} +0000" stop="{y:%Y%m%d%H%M%S} +0000" channel={ka}>{corpo}</programme>\n'); rec+=1; cur=y
+        if b-cur>=MIN: resto.append((cur,b))
+    for a,b in resto:
         while a<b:
             nxt=min(b,dt.datetime(a.year,a.month,a.day)+dt.timedelta(days=1))
             w.write(f'<programme start="{a:%Y%m%d%H%M%S} +0000" stop="{nxt:%Y%m%d%H%M%S} +0000" channel={ka}>{body}</programme>\n'); m+=1; g+=1
             a=nxt
+print('programas recuperados da edicao anterior',rec,'em',len(MEM),'canais')
 print('blocos de preenchimento',g,'| programas com horario invalido ignorados',_mau)
 w.write('</tv>\n'); w.close(); print('programas reais',n,'(antigos removidos',drop,') | reserva',m)
