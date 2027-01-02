@@ -1,8 +1,8 @@
 """Descarrega guias publicos com mais dias do que a origem principal, para a pasta extra/.
 Tudo aqui e opcional: se um site falhar, avisa e segue; o EPG e construido na mesma com o que houver.
-Uso: python3 fontes_extra.py [--dias 6]"""
+Uso: python3 fontes_extra.py [--dias 10]"""
 import argparse, concurrent.futures as cf, datetime as dt, gzip, os, shutil, urllib.request
-ap=argparse.ArgumentParser(); ap.add_argument('--dias',type=int,default=6); ap.add_argument('--pasta',default='extra'); A=ap.parse_args()
+ap=argparse.ArgumentParser(); ap.add_argument('--dias',type=int,default=10); ap.add_argument('--pasta',default='extra'); A=ap.parse_args()
 shutil.rmtree(A.pasta,ignore_errors=True); os.makedirs(A.pasta)
 hoje=dt.datetime.now(dt.timezone.utc).date()
 F=[]
@@ -17,8 +17,14 @@ for o in 'nos.pt vodafone.pt m3upt.pt movistar.es orange.es sky.uk virgin-media.
     F.append((f'rv-{o}.xml.gz',RV.format(o)))
 for n,u in (('talk-us','US_guide'),('talklocal-us','US_local_guide'),('talkfree-us','FreeTV_guide'),('talksport-us','Sports_guide'),('talk-mx','Latino_guide')): F.append((n+'.xml.gz',f'https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/{u}.xml.gz'))
 F.append(('dm-es.xml.gz','https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml'))
-# 3) paises sem as fontes acima
-for p in 'al ba bg cz dk fi gr hr hu me mk no ro rs se si tr'.split():
+# 14 dias na Alemanha, Austria e Suica
+for p in 'de at ch'.split(): F.append((f'zt-{p}.xml.gz',f'https://raw.githubusercontent.com/Fellfresse/Zattoo-EPG/master/zattoo_{p}_epg.xml.gz'))
+F.append(('gr-gr.xml.gz','https://raw.githubusercontent.com/p3tr0s/greek-epg/epg/greece.xml.gz'))
+F.append(('fz-fr.xml.gz','https://raw.githubusercontent.com/Fazzani/grab/master/merge.xml.gz'))
+F.append(('nz-nz.xml.gz','https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/nz/epg.xml.gz'))
+for p in 'RU VN PH ID JP TW HK'.split(): F.append((f'pw-{p.lower()}.xml.gz',f'https://epg.pw/xmltv/epg_{p}.xml.gz'))
+# 3) restantes paises (Espanha e EUA ja estao cobertos acima)
+for p in 'al am ar at au ba be bg bo br by ca ch cl co cr cz de dk do ec eg fi fr ge gh gr gt hk hn hr hu id il in it lt lu lv me mk mt mx my ni nl no nz pa pe pl pt py ro rs ru sa se sg si sv th tr tw ug uk uy ve vn za'.split():
     F.append((f'org-{p}.xml.gz',f'https://iptv-epg.org/files/epg-{p}.xml.gz'))
 def puxa(f):
     nome,url=f; dst=os.path.join(A.pasta,nome)
