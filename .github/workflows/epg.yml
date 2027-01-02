@@ -2,7 +2,7 @@ name: Atualizar EPG
 
 on:
   schedule:
-    - cron: '17 5,13,21 * * *'   # 3 vezes por dia, de 8 em 8 horas (UTC). O GitHub costuma atrasar ate 45 min: pronto perto das 6h, 14h e 22h de Lisboa (7h, 15h e 23h no verao)
+    - cron: '17 4,16 * * *'   # 2 vezes por dia, de 12 em 12 horas (UTC). Com o atraso habitual do GitHub fica pronto perto das 5h15 e 17h15 de Lisboa (6h15 e 18h15 no verao)
   workflow_dispatch:           # botão "Run workflow" para correr à mão
 
 concurrency:
@@ -70,13 +70,14 @@ jobs:
           gh release view epg >/dev/null 2>&1 || gh release create epg --title "EPG playlist1" --notes "EPG atualizado automaticamente todos os dias."
           gh release upload epg EPG_playlist1.xml.gz --clobber
 
-      - name: Registar a atualização (1 vez por dia, mantém o agendamento ativo)
+      - name: Registar a atualização (mantém o agendamento ativo)
         run: |
           rm -rf extra playlist.m3u epg_origem.xml.gz EPG_tmp.xml.gz anterior.xml.gz
-          if grep -q "$(date -u +%F)" ultima_atualizacao.txt 2>/dev/null; then echo "Já registado hoje"; exit 0; fi
-          date -u +"%Y-%m-%d %H:%M UTC" > ultima_atualizacao.txt
+          grep -q "$(date -u +%F)" ultima_atualizacao.txt 2>/dev/null || date -u +"%Y-%m-%d %H:%M UTC" > ultima_atualizacao.txt
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add ultima_atualizacao.txt
+          [ -f ligacoes_novas.json ] && git add ligacoes_novas.json || true
+          git diff --cached --quiet && { echo "Nada a registar"; exit 0; }
           git commit -m "EPG atualizado $(date -u +%F)" || true
           git push || true
