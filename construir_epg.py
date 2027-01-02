@@ -4,9 +4,8 @@ ap.add_argument('--epg',required=True,help='EPG de origem (.xml.gz)')
 ap.add_argument('--saida',default='EPG_playlist1.xml.gz')
 ap.add_argument('--inicio',default=None,help='AAAA-MM-DD (por defeito: hoje)')
 ap.add_argument('--anterior',default=None,help='EPG publicado antes: preenche com programas reais as horas que a origem ja apagou')
-ap.add_argument('--dias',type=int,default=10,help='dias de guia (hoje incluido); cada canal vai ate onde as fontes chegarem')
+ap.add_argument('--dias',type=int,default=15,help='maximo de dias de guia (hoje incluido); cada canal vai ate onde a origem chegar')
 ap.add_argument('--dias-reserva',type=int,default=3,help='dias de reserva nos canais sem guia nenhum')
-ap.add_argument('--extra',default=None,help='pasta com guias de mais dias (fontes_extra.py); so prolongam canais cujo horario coincide')
 ap.add_argument('--agora',default=None,help='AAAA-MM-DDTHH:MM em UTC, so para testes')
 ARGS=ap.parse_args()
 INICIO=dt.datetime.strptime(ARGS.inicio,'%Y-%m-%d') if ARGS.inicio else dt.datetime.combine(dt.date.today(),dt.time())
@@ -74,14 +73,9 @@ for r in json.load(open('all.json')): _nome.setdefault(r['id'] or r['name'],r['n
 for k,e in EX.get('fix',{}).items():
     if e and e in ch: out[k]=(e,[_nome.get(k) or k])
     elif not e: out.pop(k,None)
-# canais ainda sem guia: procura o mesmo nome, no mesmo pais, na origem e nas fontes extra (ligar.py)
-import glob
-def grupos_extra():
-    G=collections.defaultdict(list)
-    for f in sorted(glob.glob(os.path.join(ARGS.extra,'*.gz'))): G[os.path.basename(f).split('__')[0].replace('.xml.gz','')].append(f)
-    return G
-TEM_EXTRA=bool(ARGS.extra and os.path.isdir(ARGS.extra)); NOVAS={}
-if TEM_EXTRA:
+# canais ainda sem guia: procura o mesmo nome, no mesmo pais, na origem (ligar.py)
+NOVAS={}
+if os.path.exists('ligar.py'):
     try:
         from ligar import ligar
         from tipos import kind_of
@@ -93,7 +87,7 @@ if TEM_EXTRA:
         _ag=(ARGS.agora or dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M')); _ag=re.sub(r'\D','',_ag)[:12]
         _nm={}
         for r in _sem: _nm.setdefault(r['id'] or r['name'],r['name'])
-        for k,v in ligar(_sem,ch,_cont,grupos_extra(),_ag,_fora).items():
+        for k,v in ligar(_sem,ch,_cont,{},_ag,_fora).items():
             g_,i_,_=v[0]; NOVAS[k]=[_nm[k],g_ or 'origem',i_]; out[k]=(f'@{g_}|{i_}' if g_ else i_,[_nm[k]])
         json.dump(NOVAS,open('ligacoes_novas.json','w'),ensure_ascii=False,indent=0)
     except Exception as ex: print('AVISO: ligacao por nome ignorada:',type(ex).__name__,ex)
@@ -243,130 +237,43 @@ for raw in p.stdout:
     buf=None
 S=INICIO; END=INICIO+dt.timedelta(days=ARGS.dias)
 AGORA=dt.datetime.strptime(ARGS.agora,'%Y-%m-%dT%H:%M') if ARGS.agora else dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
-# ---- mais dias: cada canal das fontes extra so e usado se o horario E os titulos coincidirem com os do guia que ja temos ----
-CHX=re.compile(rb'<channel[^>]*\bid="([^"]*)"[^>]*>(.*?)</channel>',re.S); DNX=re.compile(rb'<display-name[^>]*>(.*?)</display-name>',re.S)
-def nomec(t):
-    t=unicodedata.normalize('NFKD',html.unescape(t)).lower().replace('+','plus')
-    return re.sub(r'[^a-z0-9]','',re.sub(r'\b(uhd|fhd|hd|sd|4k)\b','',re.sub(r'[._]',' ',t)))
 Q15=dt.timedelta(minutes=15); EPOCA=dt.datetime(2020,1,1)
-def le_extra(fs,so=None):
-    P=collections.defaultdict(dict); NM=collections.defaultdict(set)
-    for f in fs:
-        try:
-            with gzip.open(f) as h:
-                resto=b''
-                while True:
-                    z=h.read(1<<22); resto+=z; ps=resto.split(b'</programme>'); resto=ps.pop()
-                    for q in ps:
-                        if b'<channel' in q:
-                            for c,z2 in CHX.findall(q):
-                                for y2 in DNX.findall(z2): NM[c].add(nomec(y2.decode('utf-8','replace')))
-                        i=q.find(b'<programme')
-                        if i<0: continue
-                        q=q[i:]; cab=q[:q.find(b'>')]; c=rx.search(cab); a=RS.search(cab); b=RE_.search(cab)
-                        if not (c and a and b) or (so is not None and c.group(1) not in so): continue
-                        try: x,y=utc(a.group(1)),utc(b.group(1))
-                        except Exception: continue
-                        if y<=S or x>=END or y<=x or y-x>dt.timedelta(hours=10): continue
-                        P[c.group(1)][x]=(y,q)
-                    if not z: break
-        except Exception as ex: print('AVISO: fonte extra ignorada:',f,ex)
-    return P,NM
+PL=re.compile(r'<programme start="([^"]+)" stop="([^"]+)" channel="([^"]*)">(.*?)</programme>')
+def titulo(corpo): return impressao(corpo[7:].split('</title>')[0])
 def data_trocada():
-    """Guias que a origem publica com a data errada em 1 dia (ex.: canais .es em janeiro de 2027, 1 dia atrasados).
-    So conta a comparacao com guias de operadores (rv, dm, talk); quando a origem se corrige, isto deixa de atuar sozinho."""
-    T=collections.defaultdict(list); M={}; D1=dt.timedelta(days=1); TOL=dt.timedelta(minutes=5)
-    for e,v in PROG.items():
-        for x,_,_,t in v:
-            if t: T[((x-EPOCA)//Q15,t)].append((e,x))
-    for g,fs in grupos_extra().items():
-        if not g.startswith(('rv-','dm-','talk')): continue
-        for c,pr in le_extra(fs)[0].items():
-            C=collections.defaultdict(set)
-            for y,(_,q) in pr.items():
-                t=impressao((TT.search(q) or SB.search(q) or [b'',b''])[1].decode('utf-8','replace'))
+    """Guias que a origem passa a publicar com a data errada em 1 dia (ex.: canais .es em janeiro de 2027).
+    Compara com a edicao anterior, que tem os mesmos dias com a data certa; so corrige quando e um erro geral do pais. Se a origem se corrigir, isto deixa de atuar."""
+    T=collections.defaultdict(list); chave={}; D1=dt.timedelta(days=1); TOL=dt.timedelta(minutes=5)
+    for k,(e,_) in out.items(): chave.setdefault(e.encode(),k)
+    de={k:e for e,k in chave.items() if PROG.get(e)}
+    for e in de.values():
+        for x,_,_,t in PROG[e]:
+            if t: T[(e,(x-EPOCA)//Q15,t)].append(x)
+    M=collections.defaultdict(lambda:{-1:set(),0:set(),1:set()}); ANT=collections.Counter()
+    with gzip.open(ARGS.anterior,'rt',encoding='utf-8') as fa:
+        for l in fa:
+            for pa,pb,pk,corpo in PL.findall(l):
+                e=de.get(html.unescape(pk)); t=titulo(corpo) if e else ''
                 if not t: continue
+                y=utc(pa.encode()); ANT[e]+=1
                 for sh in (-1,0,1):
                     x=y-sh*D1; b=(x-EPOCA)//Q15
                     for j in (b-1,b,b+1):
-                        for e,x2 in T.get((j,t),()):
-                            if abs(x2-x)<=TOL: C[(e,sh)].add(x2)
-            for (e,sh),z in C.items():
-                m=M.setdefault(e,{-1:0,0:0,1:0}); m[sh]=max(m[sh],len(z))
+                        for x2 in T.get((e,j,t),()):
+                            if abs(x2-x)<=TOL: M[e][sh].add(x2)
     R={}; cc=lambda e:e.rsplit(b'.',1)[-1]; tot=collections.Counter(); mal=collections.Counter()
     for lim in ('pais','canal'):
-        for e,m in M.items():
-            sh=max((-1,1),key=lambda z:m[z]); k=m[sh]; dias=max(1,len(PROG[e]))
-            if max(k,m[0])<10 or max(k,m[0])<.3*dias: continue
-            if lim=='pais': tot[(cc(e))]+=1; mal[(cc(e),sh)]+=k>1.6*m[0]
-            elif mal[(cc(e),sh)]>.25*tot[cc(e)] and tot[cc(e)]>=10:      # erro geral do pais
+        for e,z in M.items():
+            m={s_:len(v) for s_,v in z.items()}; sh=max((-1,1),key=lambda q:m[q]); k=m[sh]; base=max(1,min(len(PROG[e]),ANT[e]))
+            if max(k,m[0])<10 or max(k,m[0])<.3*base: continue
+            if lim=='pais': tot[cc(e)]+=1; mal[(cc(e),sh)]+=k>1.6*m[0]
+            elif mal[(cc(e),sh)]>.25*tot[cc(e)] and tot[cc(e)]>=10:
                 if k>1.1*m[0]: R[e]=sh
-            elif k>3*m[0] and k>.5*dias: R[e]=sh                          # canal isolado: so com prova muito forte
     return R
-def estende():
-    grupos=grupos_extra()
-    IDX=collections.defaultdict(list); FIM={}; INIC={}; NOME=collections.defaultdict(set)
-    for e,v in TI.items():
-        for x,t in v.items():
-            if t: IDX[((x-EPOCA)//Q15,t)].append((e,x))
-        FIM[e]=max(y for _,y in IV[e]); INIC[e]=min(v)
-        es=e.decode('utf-8','replace'); base,_,cc=es.rpartition('.'); cc=re.sub(r'(_locals)?\d*$','',cc); zs=[base]+ch.get(es,{}).get('names',[])
-        if es[:1]=='@': cc=re.split(r'[-.]',es[1:].split('|')[0])[-1]; zs=[strip_name(z) for z in out[need[es][0]][1]]
-        for z in zs: NOME[e].add((cc,nomec(z)))
-    TOL=dt.timedelta(minutes=12); BEST={}
-    for g,fs in grupos.items():
-        P,NM=le_extra(fs); usados=0; pais=re.split(r'[-.]',g)[-1]
-        for c,pr in P.items():
-            imp={x:impressao((TT.search(q) or SB.search(q) or [b'',b''])[1].decode('utf-8','replace')) for x,(y,q) in pr.items()}
-            ini=min(imp); fim=max(y for y,_ in pr.values()); V=collections.Counter(); EX0=collections.Counter(); DIF=collections.defaultdict(set)
-            for x,t in imp.items():
-                if not t: continue
-                b=(x-EPOCA)//Q15; viu={}
-                for j in (b-1,b,b+1):
-                    for e,x2 in IDX.get((j,t),()):
-                        if abs(x2-x)<=TOL: viu[e]=viu.get(e) or x2==x
-                for e,cert in viu.items():
-                    V[e]+=1; DIF[e].add(t)
-                    if cert: EX0[e]+=1
-            nomes=NM.get(c,())
-            for e,v in V.items():
-                if v<5 or len(DIF[e])<3 or fim<=FIM[e]+dt.timedelta(hours=1): continue
-                com=sum(1 for x in imp if INIC[e]<=x<FIM[e]); meus=sum(1 for x in TI[e] if ini<=x<fim); base=max(com,meus)
-                igual=any((pais,z) in NOME[e] for z in nomes if z)
-                # mesmo canal = 65% dos titulos a mesma hora; com o mesmo nome e pais chega 35%
-                if v<(.35 if igual else .65)*base: continue
-                nota=(round(v/base,1),min(fim,END),EX0[e]/base)
-                if e not in BEST or nota>BEST[e][0]: BEST[e]=(nota,[(x,y,q) for x,(y,q) in sorted(pr.items()) if y>FIM[e]],g); usados+=1
-        print(f'  {g}: {len(P)} canais, {usados} aproveitaveis')
-        del P
-    nx=0; U=collections.Counter()
-    for e,(nota,pr,g) in BEST.items():
-        cur=FIM[e]; srb=srb_de(e); novo=False
-        for x,y,q in pr:
-            x=max(x,cur)
-            if y-x<dt.timedelta(minutes=3): continue
-            body,_=corpo_de(q,srb)
-            if body.startswith('<title></title>'): continue
-            A,B=[d.replace(tzinfo=dt.timezone.utc).astimezone(LIS).strftime('%Y%m%d%H%M%S %z') for d in (x,y)]
-            for k in needb[e]: w.write(f'<programme start="{A}" stop="{B}" channel={k.decode()}>{body}</programme>\n'); nx+=1
-            IV[e].append((x,y)); cur=y; novo=True
-        if novo: U[g]+=1
-    print('canais prolongados',sum(U.values()),'| programas acrescentados',nx,'|',dict(U))
-# programas dos canais ligados por nome a uma fonte extra
-def srb_de(e): return e.endswith((b'.rs',b'.ba',b'.hr',b'.mk',b'.me')) or bool(re.match(rb'@[a-z0-9]+-(rs|ba|hr|mk|me)\|',e))
-if NOVAS:
-    _g=collections.defaultdict(set)
-    for e in needb:
-        if e[:1]==b'@': a_,_,b_=e[1:].partition(b'|'); _g[a_.decode()].add(b_)
-    for g_,ids in _g.items():
-        for c,pr in le_extra(grupos_extra()[g_],ids)[0].items():
-            e=b'@'+g_.encode()+b'|'+c; cur=None
-            for x,(y,q) in sorted(pr.items()):
-                if cur and x<cur: x=cur
-                if y-x<dt.timedelta(minutes=2): continue
-                body,tit=corpo_de(q,srb_de(e))
-                if not body.startswith('<title></title>'): PROG[e].append((x,y,body,tit)); cur=y
-TROCA=data_trocada() if TEM_EXTRA else {}
+TROCA={}
+if ARGS.anterior and os.path.exists(ARGS.anterior):
+    try: TROCA=data_trocada()
+    except Exception as ex: print('AVISO: verificacao da data ignorada:',type(ex).__name__,ex)
 if TROCA: print('guias com a data errada em 1 dia na origem, corrigidos:',len(TROCA),dict(collections.Counter((e.rsplit(b'.',1)[-1].decode(),v) for e,v in TROCA.items())))
 fl=lambda d:d.replace(tzinfo=dt.timezone.utc).astimezone(LIS).strftime('%Y%m%d%H%M%S %z')
 for cid,v in PROG.items():
@@ -377,7 +284,6 @@ for cid,v in PROG.items():
         IV[cid].append((ua,ub)); TI[cid][ua]=tit; A=fl(ua); B=fl(ub)
         for k in needb[cid]: w.write(f'<programme start="{A}" stop="{B}" channel={k.decode()}>{body}</programme>\n'); n+=1
 PROG.clear()
-if TEM_EXTRA: estende()
 m=0
 for k,disp,kind,t,s,c in PH:
     ka=quoteattr(k); body=f'<title>{escape(tr(t+(" · "+s if s and s.lower() not in t.lower() else "")))}</title><category>{escape(c)}</category>'
@@ -386,7 +292,7 @@ for k,disp,kind,t,s,c in PH:
         w.write(f'<programme start="{a:%Y%m%d%H%M%S} +0000" stop="{b:%Y%m%d%H%M%S} +0000" channel={ka}>{body}</programme>\n'); m+=1
 MIN=dt.timedelta(minutes=30); g=0
 # 1) falhas de cada canal com guia real
-FAL={}; RES={}
+FAL={}; RES={}; LIM={}
 for k,(e,names) in out.items():
     nm=tr(strip_name(names[0] or k))
     RES[k]=f'<title>{escape(nm)}</title><category>{escape(category("",names[0] or k))}</category>'
@@ -395,20 +301,20 @@ for k,(e,names) in out.items():
         if x-cur>=MIN: gaps.append((cur,x))
         if y>cur: cur=y
     if END-cur>=MIN: gaps.append((cur,END))
-    if gaps: FAL[k]=gaps
+    if gaps: FAL[k]=gaps; LIM[k]=cur if cur>S else AGORA+dt.timedelta(hours=24)
 # 2) memoria: programas reais da edicao anterior que caem nessas falhas
 MEM={}; rec=0
 if ARGS.anterior and os.path.exists(ARGS.anterior):
     ok={}; tot={}
-    PL=re.compile(r'<programme start="([^"]+)" stop="([^"]+)" channel="([^"]*)">(.*?)</programme>')
     try:
         with gzip.open(ARGS.anterior,'rt',encoding='utf-8') as fa:
             for l in fa:
                 for pa,pb,pk,corpo in PL.findall(l):
                     k=html.unescape(pk)
-                    if k not in FAL or out[k][0].encode() in TROCA: continue
+                    if k not in FAL: continue
                     x=utc(pa.encode()); y=utc(pb.encode())
                     if y<=S or corpo.split('</title>')[0]==RES[k].split('</title>')[0]: continue      # antigo ou reserva
+                    if x>=LIM[k]: continue                     # a memoria so tapa falhas dentro dos dias da origem
                     if any(x<b and y>a for a,b in FAL[k]): MEM.setdefault(k,[]).append((x,y,corpo))
                     else:
                         tot[k]=tot.get(k,0)+1
