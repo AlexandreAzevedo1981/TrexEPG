@@ -1,9 +1,4 @@
 {
-"AWealthofEntertainment.us": [
-"US| AWE HD",
-"ww-us",
-"ch_1fwrbcx00p"
-],
 "US| MY27 KDFI DALLAS": [
 "US| MY27 KDFI DALLAS",
 "origem",
@@ -14,15 +9,10 @@
 "origem",
 "KTXA-DT.us_locals1"
 ],
-"US| CMT MUSIC": [
-"US| CMT MUSIC",
-"ww-us",
-"ch_a9ww47eyb0"
-],
 "DiscoveryFamily.us": [
 "US| DISCOVERY FAMILY HD",
-"rv-directv.us",
-"DiscoveryFamily.us@SD"
+"origem",
+"Discovery.Family.Channel.HD.us2"
 ],
 "US-Discovery Channel (US) - Eastern Feed": [
 "US| DISCOVERY HD",
@@ -31,23 +21,13 @@
 ],
 "DiscoveryLife.us": [
 "US| DISCOVERY LIFE HD",
-"rv-directv.us",
-"DiscoveryLife.us@SD"
+"origem",
+"Discovery.Life.Channel.us2"
 ],
 "EEntertainment.us": [
 "US| E! ENTERTAINMENT HD",
 "origem",
 "E!.Entertainment.Television.HD.us2"
-],
-"FamilyEntertainment.us": [
-"US| FETV",
-"rv-directv.us",
-"FETV.us@SD"
-],
-"US-ABC HD Boston": [
-"US| ABC HD",
-"rv-xfinity.us",
-"ABC.us"
 ],
 "US| STORY TV": [
 "US| STORY TV",
@@ -59,675 +39,70 @@
 "origem",
 "Dabl.us2"
 ],
-"US-FX Movie Channel": [
-"US| FXM HD",
-"talk-us",
-"I258.14988.schedulesdirect.org"
-],
 "FYI.us": [
 "US| FYI HD",
-"rv-directv.us",
-"FYI.us@East"
-],
-"GetTV.us": [
-"US| GET TV",
-"talkfree-us",
-"d54dae14466b380a18d261ff2048e25e.Roku"
+"origem",
+"FYI.Channel.HD.us2"
 ],
 "Hallmark.us": [
 "US| HALLMARK HD",
 "origem",
 "Hallmark.Channel.HD.us2"
 ],
-"HeroesAndIconsTV.us": [
-"US| HEROES & ICONS",
-"rv-directv.us",
-"HeroesAndIcons.us@SD"
-],
-"HGTV.us": [
-"US| HGTV HD",
-"rv-directv.us",
-"HGTV.us@East"
-],
-"US| HGTV WEST HD": [
-"US| HGTV WEST HD",
-"ww-us",
-"ch_e3b5hp60nw"
-],
-"US| HSN": [
-"US| HSN",
-"rv-directv.us",
-"HSN.us@SD"
-],
-"US| BRAVESVISION": [
-"US| BRAVESVISION",
-"ww-us",
-"ch_k7f69mv8b6"
-],
-"US-Lifetime Movies - East": [
-"US| LIFETIME MOVIE NETWORK HD",
-"rv-directv.us",
-"LifetimeMovies.us@East"
-],
-"US| MAV TV HD": [
-"US| MAV TV HD",
-"talk-us",
-"I214.61036.schedulesdirect.org"
-],
 "MilitaryHistory.us": [
 "US| MILITARY HISTORY",
-"ww-us",
-"ch_wbkt0g1ma1"
-],
-"MTV2.us": [
-"US| MTV 2 HD",
-"rv-directv.us",
-"MTV2.us@East"
-],
-"MTV.us": [
-"US| MTV HD",
-"rv-directv.us",
-"MTV.us@East"
-],
-"US| MUSIC CHOICE '70's": [
-"US| MUSIC CHOICE '70's",
-"ww-us",
-"ch_7zmdrx1z4k"
-],
-"US| MUSIC CHOICE CLASSIC COUNTRY": [
-"US| MUSIC CHOICE CLASSIC COUNTRY",
-"ww-us",
-"ch_yp164vhvba"
-],
-"US| MUSIC CHOICE HIP-HOP AND R&B": [
-"US| MUSIC CHOICE HIP-HOP AND R&B",
-"ww-us",
-"ch_qbvjwr5y1k"
-],
-"US| MUSIC CHOICE POP HITS": [
-"US| MUSIC CHOICE POP HITS",
-"ww-us",
-"ch_fb38d4yws7"
-],
-"US| MUSIC CHOICE JAZZ": [
-"US| MUSIC CHOICE JAZZ",
-"ww-us",
-"ch_53paw2c2xg"
+"origem",
+"Military.History.Channel.us2"
 ],
 "OutsideTV.us": [
 "US| OUTSIDE TV HD",
-"talk-us",
-"I390.80651.gracenote.com"
-],
-"US-Oprah Winfrey Network USA Eastern": [
-"US| OWN HD",
-"rv-directv.us",
-"OWN.us@East"
-],
-"Oxygen.us": [
-"US| OXYGEN HD",
-"rv-directv.us",
-"Oxygen.us@East"
-],
-"RedBullTV.us": [
-"US| RED BULL TV HD",
-"talkfree-us",
-"c5e8a74546771de365652cd053f73351.Roku"
-],
-"US-ReelzChannel": [
-"US| REELZ HD",
-"rv-directv.us",
-"Reelz.us@SD"
+"origem",
+"Outside.Television.HD.us2"
 ],
 "RetroTV.us": [
 "US| RETRO TV",
-"ww-us",
-"ch_2yt8fb2fvv"
-],
-"Showtime.us": [
-"US| SHOWTIME BET HD",
-"talk-us",
-"I548.20622.schedulesdirect.org"
-],
-"SmithsonianChannel.us": [
-"US| SMITHSONIAN CHANNEL HD",
-"rv-directv.us",
-"SmithsonianChannel.us@East"
-],
-"US-Turner Classic Movies USA": [
-"US| TCM HD",
-"ww-us",
-"ch_pbb440ecdf"
-],
-"tmc-us-pacific": [
-"US| TCM WEST HD",
-"ww-us",
-"ch_1v7zs6b9n1"
+"origem",
+"RETRO.us2"
 ],
 "US| THE BLAZE HD": [
 "US| THE BLAZE HD",
 "origem",
 "Blaze.TV.us2"
 ],
-"US| WGN9": [
-"US| WGN9",
-"talklocal-us",
-"I9.1.20455.gracenote.com"
-],
-"TYTNetwork.us": [
-"US| TYT NETWORK HD",
-"talkfree-us",
-"USBA30002142.SamsungTVPlus"
-],
 "ca.KTLA Los Angeles, CA": [
 "US| KTLA LOS ANGELES HD",
 "origem",
 "KTLA-DT.us_locals1"
 ],
-"CheddarNews.us": [
-"US| CHEDDAR NEWS HD",
-"rv-directv.us",
-"CheddarNews.us@SD"
-],
-"US-Fox Business": [
-"US| FOX BUSINESS NETWORK HD",
-"rv-directv.us",
-"FoxBusinessNetwork.us@SD"
-],
 "FoxNews.us": [
 "US| FOX NEWS HD",
-"rv-directv.us",
-"FoxNewsChannel.us@SD"
-],
-"US| LIVENOW FROM FOX": [
-"US| LIVENOW FROM FOX",
-"talkfree-us",
-"f9c0d48b540a55dcb98b04d2cc8abf25.Roku"
-],
-"US| NBC SN HD": [
-"US| NBC SN HD",
-"ww-us",
-"ch_28fwh6023s"
-],
-"US| NECN HD": [
-"US| NECN HD",
-"ww-us",
-"ch_s9200hs3td"
-],
-"US| SPECTRUM NEWS 13": [
-"US| SPECTRUM NEWS 13",
-"ww-us",
-"ch_0xjw838v70"
-],
-"US| AMERICA TV": [
-"US| AMERICA TV",
-"talksport-us",
-"Amrica.ligamx"
-],
-"US| SPECTRUM NEWS 1 WISCONSIN": [
-"US| SPECTRUM NEWS 1 WISCONSIN",
-"ww-us",
-"ch_ht02q1hrxt"
-],
-"US-New England Sports Network Plus": [
-"US| NESN PLUS HD",
-"rv-directv.us",
-"NESNPlus.us@SD"
-],
-"US| MASN": [
-"US| MASN",
-"rv-directv.us",
-"MASN.us@SD"
-],
-"US| FLORACING": [
-"US| FLORACING",
-"ww-us",
-"ch_h8f1rgkxtg"
-],
-"SpectrumSportsNet.us": [
-"US| SPECTRUM SPORTSNET",
-"rv-directv.us",
-"SpectrumSportsNet.us@SD"
-],
-"FoxSports2.us": [
-"US| FOX SPORTS 2 HD",
-"rv-directv.us",
-"FoxSports2.us@HD"
-],
-"US| DETROIT SPORTSNET": [
-"US| DETROIT SPORTSNET",
-"ww-us",
-"ch_w7km874scc"
-],
-"US| MLB STRIKE ZONE HD": [
-"US| MLB STRIKE ZONE HD",
-"ww-us",
-"ch_pdwrev8h1y"
-],
-"US| MSG HD": [
-"US| MSG HD",
-"ww-us",
-"ch_c7jwe8qems"
-],
-"US| NBC SPORTS NETWORK": [
-"US| NBC SPORTS NETWORK",
-"talk-us",
-"I619.194412.schedulesdirect.org"
-],
-"US| NBC SPORTS CHICAGO": [
-"US| NBC SPORTS CHICAGO",
-"talklocal-us",
-"I62.2.62338.gracenote.com"
-],
-"US| VSIN": [
-"US| VSIN",
-"ww-us",
-"ch_te9fx04ydr"
-],
-"US| MAV TV": [
-"US| MAV TV",
-"talk-us",
-"I214.61036.schedulesdirect.org"
-],
-"US| HBCU GO": [
-"US| HBCU GO",
-"talkfree-us",
-"128535.Plex"
+"origem",
+"Fox.News.Channel.HD.us2"
 ],
 "US| A-Z CLASSIC FLIX": [
 "US| A-Z CLASSIC FLIX",
 "origem",
 "a-z.Classic.Flix.us"
 ],
-"US| MOREMAX HD": [
-"US| MOREMAX HD",
-"talk-us",
-"I517.59373.schedulesdirect.org"
-],
-"US-MeTV": [
-"US| MeTV",
-"rv-directv.us",
-"MeTV.us@SD"
-],
-"US| DOVE CHANNEL": [
-"US| DOVE CHANNEL",
-"talkfree-us",
-"110480.SamsungTVPlus"
-],
-"US| SHOWTIME HD": [
-"US| SHOWTIME HD",
-"ww-us",
-"ch_avgj03ny2f"
-],
-"US| SHOWTIME EAST HD": [
-"US| SHOWTIME EAST HD",
-"ww-us",
-"ch_avgj03ny2f"
-],
-"StartTV.us": [
-"US| START TV",
-"rv-directv.us",
-"StartTV.us@SD"
-],
-"StarzKidsFamily.us": [
-"US| STARZ KIDS & FAMILY HD",
-"rv-directv.us",
-"StarzKidsFamily.us@East"
-],
-"PRIME| 6ABC PHILADELPHIA ᴿᴬᵂ": [
-"PRIME| 6ABC PHILADELPHIA ᴿᴬᵂ",
-"talkfree-us",
-"6d055d4b94c95e159e110e96c06c00df.Roku"
-],
-"PRIME| ABC7 BAY AREA ᴿᴬᵂ": [
-"PRIME| ABC7 BAY AREA ᴿᴬᵂ",
-"talkfree-us",
-"f99ba08f0a86593eb59a754e57720d85.Roku"
-],
-"PRIME| ABC7 CHICAGO ᴿᴬᵂ": [
-"PRIME| ABC7 CHICAGO ᴿᴬᵂ",
-"talkfree-us",
-"a480d18b23c655d38e2f2bf7275c02cb.Roku"
-],
-"PRIME| ABC7 LOS ANGELES ᴿᴬᵂ": [
-"PRIME| ABC7 LOS ANGELES ᴿᴬᵂ",
-"talkfree-us",
-"b2062b2fb08950e3bab5c093d53b0e81.Roku"
-],
-"PRIME| ABC7 NEW YORK ᴿᴬᵂ": [
-"PRIME| ABC7 NEW YORK ᴿᴬᵂ",
-"talkfree-us",
-"65f1e34427ef5d61a2db61cb9a2819d0.Roku"
-],
-"PRIME| ABC11 NORTH CAROLINA ᴿᴬᵂ": [
-"PRIME| ABC11 NORTH CAROLINA ᴿᴬᵂ",
-"talkfree-us",
-"ce021f67f6595e8a8a8cca45a5561440.Roku"
-],
-"PRIME| ABC13 HOUSTON ᴿᴬᵂ": [
-"PRIME| ABC13 HOUSTON ᴿᴬᵂ",
-"talkfree-us",
-"a29b3851293f5dab92a694af758f3822.Roku"
-],
 "PRIME| ABC CHARLESTON NEWS (WCIV.2) ᴿᴬᵂ": [
 "PRIME| ABC CHARLESTON NEWS (WCIV.2) ᴿᴬᵂ",
 "origem",
 "WCIV-DT.us_locals1"
-],
-"PRIME| ACCORDING TO JIM ᴿᴬᵂ": [
-"PRIME| ACCORDING TO JIM ᴿᴬᵂ",
-"talkfree-us",
-"52bd91c09770a78d5c3c840735edd608.Roku"
-],
-"PRIME| ACTION NEWS JAX (CBS47 / FOX30) ᴿᴬᵂ": [
-"PRIME| ACTION NEWS JAX (CBS47 / FOX30) ᴿᴬᵂ",
-"talkfree-us",
-"127883.SamsungTVPlus"
-],
-"PRIME| ALFRED HITCHCOCK PRESENTS ᴿᴬᵂ": [
-"PRIME| ALFRED HITCHCOCK PRESENTS ᴿᴬᵂ",
-"talkfree-us",
-"562b0413f28e57899e3542b71ae5443a.Roku"
-],
-"PRIME| ALL-OUT ALASKA ᴿᴬᵂ": [
-"PRIME| ALL-OUT ALASKA ᴿᴬᵂ",
-"talkfree-us",
-"4fa77475640f5ab63700634c235d89a5.Roku"
-],
-"PRIME| AMAZON LIVE ᴿᴬᵂ": [
-"PRIME| AMAZON LIVE ᴿᴬᵂ",
-"talkfree-us",
-"59f34ca303a95065f9c740f1763db945.Roku"
-],
-"PRIME| AMERICAN GLADIATORS ᴿᴬᵂ": [
-"PRIME| AMERICAN GLADIATORS ᴿᴬᵂ",
-"talkfree-us",
-"cf7c191b9f2a4207cf119fb095e965e7.Roku"
-],
-"PRIME| AMERICAN NINJA WARRIOR ᴿᴬᵂ": [
-"PRIME| AMERICAN NINJA WARRIOR ᴿᴬᵂ",
-"talkfree-us",
-"eec9d131b4095083a23c485d804c8b2d.Roku"
-],
-"PRIME| AX MEN ᴿᴬᵂ": [
-"PRIME| AX MEN ᴿᴬᵂ",
-"talkfree-us",
-"363db0b37f315e52b2ba9e1015f417b5.Roku"
-],
-"PRIME| BAD GIRLS CLUB ᴿᴬᵂ": [
-"PRIME| BAD GIRLS CLUB ᴿᴬᵂ",
-"talkfree-us",
-"c43c911ff23d5f29bad3ae4cfa1ee819.Roku"
-],
-"PRIME| BARGAIN HUNT ᴿᴬᵂ": [
-"PRIME| BARGAIN HUNT ᴿᴬᵂ",
-"talkfree-us",
-"95f8b0c975d1ed29578b6d499928cbd1.Roku"
-],
-"PRIME| BEACH DAY ᴿᴬᵂ": [
-"PRIME| BEACH DAY ᴿᴬᵂ",
-"talkfree-us",
-"b8637b6b2271dc627cb560d5acfb2c94.Roku"
-],
-"PRIME| BLOOMBERG TV+ ᴿᴬᵂ": [
-"PRIME| BLOOMBERG TV+ ᴿᴬᵂ",
-"talkfree-us",
-"14755.Tubi"
-],
-"PRIME| BOSTON 25 NEWS (FOX) ᴿᴬᵂ": [
-"PRIME| BOSTON 25 NEWS (FOX) ᴿᴬᵂ",
-"talkfree-us",
-"bf6c0073422758408e9336eaefbf77db.Roku"
-],
-"PRIME| BUZZFEED UNSOLVED ᴿᴬᵂ": [
-"PRIME| BUZZFEED UNSOLVED ᴿᴬᵂ",
-"talkfree-us",
-"151996.SamsungTVPlus"
-],
-"PRIME| CAR CHASE ᴿᴬᵂ": [
-"PRIME| CAR CHASE ᴿᴬᵂ",
-"talkfree-us",
-"ee0ec655d6fccfc994733e99447ca989.Roku"
 ],
 "PRIME| CBS HOUSTON NEWS (KHOU 11) ᴿᴬᵂ": [
 "PRIME| CBS HOUSTON NEWS (KHOU 11) ᴿᴬᵂ",
 "origem",
 "KHOU-DT.us_locals1"
 ],
-"PRIME| CBS NEWS BAY AREA ᴿᴬᵂ": [
-"PRIME| CBS NEWS BAY AREA ᴿᴬᵂ",
-"talkfree-us",
-"8a5a455185bb504694df6689035f6f14.Roku"
-],
-"PRIME| CBS NEWS BOSTON ᴿᴬᵂ": [
-"PRIME| CBS NEWS BOSTON ᴿᴬᵂ",
-"talkfree-us",
-"73a2f0c10aa1523dabb9d1e470425566.Roku"
-],
-"PRIME| CBS NEWS CHICAGO ᴿᴬᵂ": [
-"PRIME| CBS NEWS CHICAGO ᴿᴬᵂ",
-"talkfree-us",
-"8fec7a48bdc959d7b1a91d27e3ffbb0b.Roku"
-],
-"PRIME| CBS NEWS COLORADO ᴿᴬᵂ": [
-"PRIME| CBS NEWS COLORADO ᴿᴬᵂ",
-"talkfree-us",
-"50e00e5cbec45dbfa5fcbd1f7122d19b.Roku"
-],
-"PRIME| CBS NEWS DETROIT ᴿᴬᵂ": [
-"PRIME| CBS NEWS DETROIT ᴿᴬᵂ",
-"talkfree-us",
-"4dae849c49ba5724bc485566e89fd46a.Roku"
-],
-"PRIME| CBS NEWS LOS ANGELES ᴿᴬᵂ": [
-"PRIME| CBS NEWS LOS ANGELES ᴿᴬᵂ",
-"talkfree-us",
-"e3fa9982ac3c555298eb72fcb3ffd8a4.Roku"
-],
-"PRIME| CBS NEWS MINNESOTA ᴿᴬᵂ": [
-"PRIME| CBS NEWS MINNESOTA ᴿᴬᵂ",
-"talkfree-us",
-"fa83022cd5f654938a558ec37b93d752.Roku"
-],
-"PRIME| CBS NEWS NEW YORK ᴿᴬᵂ": [
-"PRIME| CBS NEWS NEW YORK ᴿᴬᵂ",
-"talkfree-us",
-"41d5a59655975c379aff0ea4c729313e.Roku"
-],
-"PRIME| CBS NEWS PHILADELPHIA ᴿᴬᵂ": [
-"PRIME| CBS NEWS PHILADELPHIA ᴿᴬᵂ",
-"talkfree-us",
-"78a1b45133495e54a0a1377b8e828789.Roku"
-],
-"PRIME| CBS NEWS PITTSBURGH ᴿᴬᵂ": [
-"PRIME| CBS NEWS PITTSBURGH ᴿᴬᵂ",
-"talkfree-us",
-"15e9b249ce4d508b88972380003f9032.Roku"
-],
 "PRIME| CBS WASHINGTON DC NEWS (WUSA 9) ᴿᴬᵂ": [
 "PRIME| CBS WASHINGTON DC NEWS (WUSA 9) ᴿᴬᵂ",
 "origem",
 "WUSA-DT.us_locals1"
 ],
-"PRIME| CINE DE ORO ᴿᴬᵂ": [
-"PRIME| CINE DE ORO ᴿᴬᵂ",
-"talkfree-us",
-"123883.SamsungTVPlus"
-],
-"PRIME| CINE RETRO ᴿᴬᵂ": [
-"PRIME| CINE RETRO ᴿᴬᵂ",
-"talkfree-us",
-"123878.SamsungTVPlus"
-],
-"PRIME| COLD CASE FILES ᴿᴬᵂ": [
-"PRIME| COLD CASE FILES ᴿᴬᵂ",
-"talkfree-us",
-"a3b243e7a1ea5ac99bb3e5560721d1f6.Roku"
-],
-"PRIME| COMO DICE EL DICHO ᴿᴬᵂ": [
-"PRIME| COMO DICE EL DICHO ᴿᴬᵂ",
-"talkfree-us",
-"123877.SamsungTVPlus"
-],
-"PRIME| COPS EN ESPAÑOL ᴿᴬᵂ": [
-"PRIME| COPS EN ESPAÑOL ᴿᴬᵂ",
-"talkfree-us",
-"5b18fd4082c85d698f6f71702d82be28.Roku"
-],
-"PRIME| CRIMEN ᴿᴬᵂ": [
-"PRIME| CRIMEN ᴿᴬᵂ",
-"talkfree-us",
-"6732499ce40c4a0008bb9894.PlutoTV"
-],
-"PRIME| CSI ᴿᴬᵂ": [
-"PRIME| CSI ᴿᴬᵂ",
-"talkfree-us",
-"5efbd29e4aa26700076c0d06.PlutoTV"
-],
-"PRIME| DANCE MOMS ᴿᴬᵂ": [
-"PRIME| DANCE MOMS ᴿᴬᵂ",
-"talkfree-us",
-"c10210ce87bb56669714df0d2de5b442.Roku"
-],
-"PRIME| DEAL ZONE ᴿᴬᵂ": [
-"PRIME| DEAL ZONE ᴿᴬᵂ",
-"talkfree-us",
-"963c9d482c88568c9ff66b8fd07e9ad3.Roku"
-],
-"PRIME| DIVORCE COURT ᴿᴬᵂ": [
-"PRIME| DIVORCE COURT ᴿᴬᵂ",
-"talkfree-us",
-"75abc51f2ac655c7af92ff6043f4259e.Roku"
-],
-"PRIME| DOVE TV ᴿᴬᵂ": [
-"PRIME| DOVE TV ᴿᴬᵂ",
-"ww-us",
-"ch_0amqrcmwn5"
-],
-"PRIME| DUCK DYNASTY ᴿᴬᵂ": [
-"PRIME| DUCK DYNASTY ᴿᴬᵂ",
-"talkfree-us",
-"34d90b2ece59551f9bd3257d7d132c25.Roku"
-],
-"PRIME| EARTHDAY 365 ᴿᴬᵂ": [
-"PRIME| EARTHDAY 365 ᴿᴬᵂ",
-"talkfree-us",
-"0a4f2ecbb9d3f127aa5fc5f31be22842.Roku"
-],
-"PRIME| ET ᴿᴬᵂ": [
-"PRIME| ET ᴿᴬᵂ",
-"talkfree-us",
-"110291.SamsungTVPlus"
-],
-"PRIME| EXTREME EXPEDITIONS ᴿᴬᵂ": [
-"PRIME| EXTREME EXPEDITIONS ᴿᴬᵂ",
-"talkfree-us",
-"6ad7a07e13fe741bc260bfe0.PlutoTV"
-],
-"PRIME| EXTREME LIVING ᴿᴬᵂ": [
-"PRIME| EXTREME LIVING ᴿᴬᵂ",
-"talkfree-us",
-"687995812bc843a56232473877273766.Roku"
-],
-"PRIME| EXTREME MAKEOVER: HOME EDITION ᴿᴬᵂ": [
-"PRIME| EXTREME MAKEOVER: HOME EDITION ᴿᴬᵂ",
-"talkfree-us",
-"66e4580584a7e0cdc04e8e451f637999.Roku"
-],
-"PRIME| FEAR FACTOR USA ᴿᴬᵂ": [
-"PRIME| FEAR FACTOR USA ᴿᴬᵂ",
-"talkfree-us",
-"670602.Tubi"
-],
-"PRIME| FGTEEV ᴿᴬᵂ": [
-"PRIME| FGTEEV ᴿᴬᵂ",
-"talkfree-us",
-"e63d49e8acd7557596d091b3fa262999.Roku"
-],
-"PRIME| FOX 2 DETROIT ᴿᴬᵂ": [
-"PRIME| FOX 2 DETROIT ᴿᴬᵂ",
-"talkfree-us",
-"150393.Tubi"
-],
-"PRIME| GALANES ᴿᴬᵂ": [
-"PRIME| GALANES ᴿᴬᵂ",
-"talkfree-us",
-"124016.SamsungTVPlus"
-],
-"PRIME| GENERAL HOSPITAL ᴿᴬᵂ": [
-"PRIME| GENERAL HOSPITAL ᴿᴬᵂ",
-"talkfree-us",
-"4b60ec5efcacd29014e53227575a3bdc.Roku"
-],
-"PRIME| GHOST HUNTERS ᴿᴬᵂ": [
-"PRIME| GHOST HUNTERS ᴿᴬᵂ",
-"talkfree-us",
-"e3a9171a7b9155ca89ba9f7f3e1a6bde.Roku"
-],
-"PRIME| GRANDES PAREJAS ᴿᴬᵂ": [
-"PRIME| GRANDES PAREJAS ᴿᴬᵂ",
-"talkfree-us",
-"124017.SamsungTVPlus"
-],
-"PRIME| HERSPHERE ᴿᴬᵂ": [
-"PRIME| HERSPHERE ᴿᴬᵂ",
-"talkfree-us",
-"1b5062d4ed345baeaceb0f0777057d2e.Roku"
-],
-"PRIME| HISTORY HIT CHANNEL ᴿᴬᵂ": [
-"PRIME| HISTORY HIT CHANNEL ᴿᴬᵂ",
-"talkfree-us",
-"134889.Plex"
-],
-"PRIME| HISTORY UNTOLD ᴿᴬᵂ": [
-"PRIME| HISTORY UNTOLD ᴿᴬᵂ",
-"talkfree-us",
-"23673ceb115736cb37eaca850d54d61e.Roku"
-],
-"PRIME| HOME CRASHERS ᴿᴬᵂ": [
-"PRIME| HOME CRASHERS ᴿᴬᵂ",
-"talkfree-us",
-"e52ec5f13f5b82dc44611384f2f6e89a.Roku"
-],
-"PRIME| HOMEFUL ᴿᴬᵂ": [
-"PRIME| HOMEFUL ᴿᴬᵂ",
-"talkfree-us",
-"9c7a717f25a15b9997c6e3fd5f43a1a6.Roku"
-],
-"PRIME| HSN ᴿᴬᵂ": [
-"PRIME| HSN ᴿᴬᵂ",
-"rv-directv.us",
-"HSN.us@SD"
-],
-"PRIME| HUNTER X HUNTER ᴿᴬᵂ": [
-"PRIME| HUNTER X HUNTER ᴿᴬᵂ",
-"talkfree-us",
-"195039.SamsungTVPlus"
-],
-"PRIME| I  (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ": [
-"PRIME| I  (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ",
-"talkfree-us",
-"2d1c01b8e6728d4b59d89bf3dba04ba9.Roku"
-],
-"PRIME| INSIDE EDITION ᴿᴬᵂ": [
-"PRIME| INSIDE EDITION ᴿᴬᵂ",
-"talkfree-us",
-"d4a795f8590d54218069b495d273ac5a.Roku"
-],
 "PRIME| IN TOUCH + ᴿᴬᵂ": [
 "PRIME| IN TOUCH + ᴿᴬᵂ",
 "origem",
 "In.Touch.+.us"
-],
-"PRIME| JAJAJA ᴿᴬᵂ": [
-"PRIME| JAJAJA ᴿᴬᵂ",
-"talkfree-us",
-"124018.SamsungTVPlus"
-],
-"PRIME| JAMIE OLIVER ᴿᴬᵂ": [
-"PRIME| JAMIE OLIVER ᴿᴬᵂ",
-"talkfree-us",
-"8fd0bc4f08285a12abb872f0b2e320d4.Roku"
 ],
 "PRIME| JEWISH LIFE TELEVISION ᴿᴬᵂ": [
 "PRIME| JEWISH LIFE TELEVISION ᴿᴬᵂ",
@@ -736,338 +111,63 @@
 ],
 "PRIME| KIRO SEATTLE (CBS) ᴿᴬᵂ": [
 "PRIME| KIRO SEATTLE (CBS) ᴿᴬᵂ",
-"talkfree-us",
-"127886.SamsungTVPlus"
-],
-"PRIME| LAS 3 MARIAS ᴿᴬᵂ": [
-"PRIME| LAS 3 MARIAS ᴿᴬᵂ",
-"talkfree-us",
-"124022.SamsungTVPlus"
-],
-"PRIME| LASSIE ᴿᴬᵂ": [
-"PRIME| LASSIE ᴿᴬᵂ",
-"talkfree-us",
-"8c36c765b4415db78a85078c37df4a5f.Roku"
-],
-"PRIME| LEAVE IT TO BEAVER ᴿᴬᵂ": [
-"PRIME| LEAVE IT TO BEAVER ᴿᴬᵂ",
-"talkfree-us",
-"227141061ce994a5401122a76c090f34.Roku"
-],
-"PRIME| LET'S MAKE A DEAL ᴿᴬᵂ": [
-"PRIME| LET'S MAKE A DEAL ᴿᴬᵂ",
-"talkfree-us",
-"ffe5d9e0480d1c5e1dcead3abd966ac7.Roku"
-],
-"PRIME| LIFE BELOW ZERO ᴿᴬᵂ": [
-"PRIME| LIFE BELOW ZERO ᴿᴬᵂ",
-"talkfree-us",
-"c8b9f1b78fa5123c38738c9ffb7505fd.Roku"
-],
-"PRIME| LITTLE HOUSE ON THE PRAIRIE ᴿᴬᵂ": [
-"PRIME| LITTLE HOUSE ON THE PRAIRIE ᴿᴬᵂ",
-"talkfree-us",
-"54478298594f574c88887ed70a086267.Roku"
-],
-"PRIME| LOCALISH ᴿᴬᵂ": [
-"PRIME| LOCALISH ᴿᴬᵂ",
-"talkfree-us",
-"118952.SamsungTVPlus"
-],
-"PRIME| LOCKED UP ABROAD ᴿᴬᵂ": [
-"PRIME| LOCKED UP ABROAD ᴿᴬᵂ",
-"talkfree-us",
-"a20a03eb61316e9e6bcbb480c35a579d.Roku"
-],
-"PRIME| MEATEATER ᴿᴬᵂ": [
-"PRIME| MEATEATER ᴿᴬᵂ",
-"talkfree-us",
-"e2dc03a4dcf7653c5f3655ead48ae0ac.Roku"
-],
-"PRIME| MILITARY HEROES ᴿᴬᵂ": [
-"PRIME| MILITARY HEROES ᴿᴬᵂ",
-"talkfree-us",
-"126439.SamsungTVPlus"
-],
-"PRIME| MLB ᴿᴬᵂ": [
-"PRIME| MLB ᴿᴬᵂ",
-"talkfree-us",
-"f66d13a590735b3999c5255b6aabb851.Roku"
-],
-"PRIME| MODERN MARVELS ᴿᴬᵂ": [
-"PRIME| MODERN MARVELS ᴿᴬᵂ",
-"talkfree-us",
-"f2ad636c723a58b78276ee28f5edba58.Roku"
-],
-"PRIME| MOREMAX EAST ᴿᴬᵂ": [
-"PRIME| MOREMAX EAST ᴿᴬᵂ",
-"talk-us",
-"I517.59373.schedulesdirect.org"
-],
-"PRIME| MURDER, SHE WROTE ᴿᴬᵂ": [
-"PRIME| MURDER, SHE WROTE ᴿᴬᵂ",
-"talkfree-us",
-"56b8909fc7e75f2fabd2abc22a256020.Roku"
-],
-"PRIME| MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ": [
-"PRIME| MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ",
-"talkfree-us",
-"113781.SamsungTVPlus"
+"origem",
+"KIRO-DT.us_locals1"
 ],
 "PRIME| NASCAR ᴿᴬᵂ": [
 "PRIME| NASCAR ᴿᴬᵂ",
 "origem",
 "Nascar.us"
 ],
-"PRIME| NATURESCAPE ᴿᴬᵂ": [
-"PRIME| NATURESCAPE ᴿᴬᵂ",
-"talkfree-us",
-"5812bd9f249444e05d09cc4e.PlutoTV"
-],
 "PRIME| NBA ᴿᴬᵂ": [
 "PRIME| NBA ᴿᴬᵂ",
-"talkfree-us",
-"7c274e1b0ad35b2cbaebd850422f1af2.Roku"
-],
-"PRIME| NBC 4 NEW YORK NEWS ᴿᴬᵂ": [
-"PRIME| NBC 4 NEW YORK NEWS ᴿᴬᵂ",
-"talkfree-us",
-"f389d9e365a5526b93b076fbb73a8160.Roku"
-],
-"PRIME| NBC 4 WASHINGTON NEWS ᴿᴬᵂ": [
-"PRIME| NBC 4 WASHINGTON NEWS ᴿᴬᵂ",
-"talkfree-us",
-"021707311e0b595597f97a389e0051e6.Roku"
-],
-"PRIME| NBC 5 CHICAGO NEWS ᴿᴬᵂ": [
-"PRIME| NBC 5 CHICAGO NEWS ᴿᴬᵂ",
-"talkfree-us",
-"9c0ccaa28c0b50f28ad27aaf2f224cf5.Roku"
-],
-"PRIME| NBC 6 SOUTH FLORIDA NEWS ᴿᴬᵂ": [
-"PRIME| NBC 6 SOUTH FLORIDA NEWS ᴿᴬᵂ",
-"talkfree-us",
-"122de661427a5a90803487fdfb2a1aab.Roku"
-],
-"PRIME| NBC 7 SAN DIEGO NEWS ᴿᴬᵂ": [
-"PRIME| NBC 7 SAN DIEGO NEWS ᴿᴬᵂ",
-"talkfree-us",
-"9668f239bcb05bad9a25803ea2df5d24.Roku"
-],
-"PRIME| NBC 10 BOSTON NEWS ᴿᴬᵂ": [
-"PRIME| NBC 10 BOSTON NEWS ᴿᴬᵂ",
-"talkfree-us",
-"5ff5d4ad0db2591994479ff4c7573b26.Roku"
-],
-"PRIME| NBC 10 PHILADELPHIA NEWS ᴿᴬᵂ": [
-"PRIME| NBC 10 PHILADELPHIA NEWS ᴿᴬᵂ",
-"talkfree-us",
-"80734e4fe58c5bf08ee466c51d97b956.Roku"
+"origem",
+"NBA.TV.HD.us2"
 ],
 "PRIME| NBC ATLANTA NEWS (11ALIVE WXIA) ᴿᴬᵂ": [
 "PRIME| NBC ATLANTA NEWS (11ALIVE WXIA) ᴿᴬᵂ",
 "origem",
 "WXIA-DT.us_locals1"
 ],
-"PRIME| NBC BAY AREA NEWS ᴿᴬᵂ": [
-"PRIME| NBC BAY AREA NEWS ᴿᴬᵂ",
-"talkfree-us",
-"047f1ce93f9451a8884d57a2ef4884b7.Roku"
-],
-"PRIME| NBC CONNECTICUT NEWS ᴿᴬᵂ": [
-"PRIME| NBC CONNECTICUT NEWS ᴿᴬᵂ",
-"talkfree-us",
-"e309cdf1e5d95670a3d5bbe4e6aa064b.Roku"
-],
-"PRIME| NBC LX HOME ᴿᴬᵂ": [
-"PRIME| NBC LX HOME ᴿᴬᵂ",
-"talkfree-us",
-"c37101187ab95eec8640657f6ae2a322.Roku"
-],
 "PRIME| NHRA ᴿᴬᵂ": [
 "PRIME| NHRA ᴿᴬᵂ",
-"talkfree-us",
-"129130.SamsungTVPlus"
-],
-"PRIME| NYPD BLUE ᴿᴬᵂ": [
-"PRIME| NYPD BLUE ᴿᴬᵂ",
-"talkfree-us",
-"546a82f751540cf69e2f5a2f5af375ee.Roku"
-],
-"PRIME| OUTERSPHERE ᴿᴬᵂ": [
-"PRIME| OUTERSPHERE ᴿᴬᵂ",
-"talkfree-us",
-"e6d36fc89adf1de07aa090ec5669e0ca.Roku"
-],
-"PRIME| PERFORM ᴿᴬᵂ": [
-"PRIME| PERFORM ᴿᴬᵂ",
-"talkfree-us",
-"123424.SamsungTVPlus"
-],
-"PRIME| PLACES & SPACES ᴿᴬᵂ": [
-"PRIME| PLACES & SPACES ᴿᴬᵂ",
-"talkfree-us",
-"65506c44c9535b3787d255f333e7b1f7.Roku"
-],
-"PRIME| POKÉMON ᴿᴬᵂ": [
-"PRIME| POKÉMON ᴿᴬᵂ",
-"talkfree-us",
-"cb52a20719394e05a8273177247b3768.Roku"
-],
-"PRIME| QELLO CONCERTS BY STINGRAY ᴿᴬᵂ": [
-"PRIME| QELLO CONCERTS BY STINGRAY ᴿᴬᵂ",
-"talkfree-us",
-"USBD3500024YB.SamsungTVPlus"
-],
-"PRIME| REBELDE ᴿᴬᵂ": [
-"PRIME| REBELDE ᴿᴬᵂ",
-"talkfree-us",
-"124006.SamsungTVPlus"
-],
-"PRIME| RIFFTRAX ᴿᴬᵂ": [
-"PRIME| RIFFTRAX ᴿᴬᵂ",
-"talkfree-us",
-"126941.SamsungTVPlus"
-],
-"PRIME| ROVR PETS ᴿᴬᵂ": [
-"PRIME| ROVR PETS ᴿᴬᵂ",
-"talkfree-us",
-"140393.SamsungTVPlus"
-],
-"PRIME| RUSTIC RETREATS ᴿᴬᵂ": [
-"PRIME| RUSTIC RETREATS ᴿᴬᵂ",
-"talkfree-us",
-"3a8f6e5ed09e2d1f2f4977ee022223b6.Roku"
-],
-"PRIME| SAVED BY THE BELL ᴿᴬᵂ": [
-"PRIME| SAVED BY THE BELL ᴿᴬᵂ",
-"talkfree-us",
-"05a58f8f0d1b55999a9ab0e9caae8a47.Roku"
-],
-"PRIME| SCIENCE IS AMAZING ᴿᴬᵂ": [
-"PRIME| SCIENCE IS AMAZING ᴿᴬᵂ",
-"talkfree-us",
-"cc7c474f22c9a6b9019fc8c4ad9d44ab.Roku"
-],
-"PRIME| SHOWTIME ᴿᴬᵂ": [
-"PRIME| SHOWTIME ᴿᴬᵂ",
-"ww-us",
-"ch_avgj03ny2f"
-],
-"PRIME| STARGATE ᴿᴬᵂ": [
-"PRIME| STARGATE ᴿᴬᵂ",
-"talkfree-us",
-"11c7c3660c6b6f18a21838fd404a7a1d.Roku"
-],
-"PRIME| STAR TREK ᴿᴬᵂ": [
-"PRIME| STAR TREK ᴿᴬᵂ",
-"talkfree-us",
-"5efbd39f8c4ce900075d7698.PlutoTV"
-],
-"PRIME| SUPERNANNY ᴿᴬᵂ": [
-"PRIME| SUPERNANNY ᴿᴬᵂ",
-"talkfree-us",
-"f7ce2bfb2d0c8a552861920b69df6c22.Roku"
-],
-"PRIME| SURVIVOR ᴿᴬᵂ": [
-"PRIME| SURVIVOR ᴿᴬᵂ",
-"talkfree-us",
-"38f074c80d4c0a6208a8c50257f41d0f.Roku"
+"origem",
+"NHRA.TV.us"
 ],
 "PRIME| TEEN WOLF ᴿᴬᵂ": [
 "PRIME| TEEN WOLF ᴿᴬᵂ",
-"talkfree-us",
-"6a15c9cfee864509203dd2af.PlutoTV"
-],
-"PRIME| TELEMUNDO NOTICIAS CALIFORNIA ᴿᴬᵂ": [
-"PRIME| TELEMUNDO NOTICIAS CALIFORNIA ᴿᴬᵂ",
-"talkfree-us",
-"65790feacbd0d60008fac87a.PlutoTV"
-],
-"PRIME| THE CHALLENGE ᴿᴬᵂ": [
-"PRIME| THE CHALLENGE ᴿᴬᵂ",
-"talkfree-us",
-"e64d0ca363b1e9e5475da2559a97f6b5.Roku"
-],
-"PRIME| THE DICK VAN DYKE SHOW ᴿᴬᵂ": [
-"PRIME| THE DICK VAN DYKE SHOW ᴿᴬᵂ",
-"talkfree-us",
-"b84d4953c086589c9d5202b7895552a7.Roku"
-],
-"PRIME| THE INCREDIBLE DR. POL ᴿᴬᵂ": [
-"PRIME| THE INCREDIBLE DR. POL ᴿᴬᵂ",
-"talkfree-us",
-"160649.SamsungTVPlus"
-],
-"PRIME| THE LONE RANGER ᴿᴬᵂ": [
-"PRIME| THE LONE RANGER ᴿᴬᵂ",
-"talkfree-us",
-"04526117859e505aac16c1b7b248894e.Roku"
-],
-"PRIME| THE PRACTICE ᴿᴬᵂ": [
-"PRIME| THE PRACTICE ᴿᴬᵂ",
-"talkfree-us",
-"6f3c26dab03826c9fdb44e0e61932e68.Roku"
-],
-"PRIME| THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ": [
-"PRIME| THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ",
-"talkfree-us",
-"4ad47ace83b25065955adca3f8e9bdcf.Roku"
+"origem",
+"WOLF-DT.us_locals1"
 ],
 "PRIME| THIS OLD HOUSE MAKERS CHANNEL ᴿᴬᵂ": [
 "PRIME| THIS OLD HOUSE MAKERS CHANNEL ᴿᴬᵂ",
-"talkfree-us",
-"2f7855ad196b57fc8e1dcb9cb74ea161.Roku"
-],
-"PRIME| TO CATCH A SMUGGLER ᴿᴬᵂ": [
-"PRIME| TO CATCH A SMUGGLER ᴿᴬᵂ",
-"talkfree-us",
-"aa09e1b0f36f5ea8954d49dc254c2fa2.Roku"
-],
-"PRIME| TORQUE ᴿᴬᵂ": [
-"PRIME| TORQUE ᴿᴬᵂ",
-"talkfree-us",
-"5bb5fc612a5e580f8a5832fa3b7089e7.Roku"
-],
-"PRIME| TYLER PERRY'S LOVE THY NEIGHBOR ᴿᴬᵂ": [
-"PRIME| TYLER PERRY'S LOVE THY NEIGHBOR ᴿᴬᵂ",
-"talkfree-us",
-"c6f4945dee0671cc7404eb126591c52e.Roku"
-],
-"PRIME| ULTIMATE BUILDS ᴿᴬᵂ": [
-"PRIME| ULTIMATE BUILDS ᴿᴬᵂ",
-"talkfree-us",
-"fa260a468e26b32825790251aa57cc73.Roku"
+"origem",
+"This.Old.House.Makers.Dummy.us"
 ],
 "PRIME| WFTV ORLANDO (ABC) ᴿᴬᵂ": [
 "PRIME| WFTV ORLANDO (ABC) ᴿᴬᵂ",
-"talkfree-us",
-"127880.SamsungTVPlus"
+"origem",
+"WFTV-DT.us_locals1"
 ],
 "PRIME| WHIO DAYTON (CBS) ᴿᴬᵂ": [
 "PRIME| WHIO DAYTON (CBS) ᴿᴬᵂ",
-"talkfree-us",
-"127884.SamsungTVPlus"
-],
-"PRIME| WIPEOUT ᴿᴬᵂ": [
-"PRIME| WIPEOUT ᴿᴬᵂ",
-"talkfree-us",
-"113735.SamsungTVPlus"
+"origem",
+"WHIO-DT.us_locals1"
 ],
 "PRIME| WPXI PITTSBURGH (NBC) ᴿᴬᵂ": [
 "PRIME| WPXI PITTSBURGH (NBC) ᴿᴬᵂ",
-"talkfree-us",
-"e38d66dbb4e05f9690f6c573417fc231.Roku"
+"origem",
+"WPXI-DT.us_locals1"
 ],
 "PRIME| WSB ATLANTA (ABC) ᴿᴬᵂ": [
 "PRIME| WSB ATLANTA (ABC) ᴿᴬᵂ",
-"talkfree-us",
-"69f8d2659a475342b88db93b63f755d0.Roku"
+"origem",
+"WSB-LD.us_locals1"
 ],
 "PRIME| WSOC CHARLOTTE (ABC) ᴿᴬᵂ": [
 "PRIME| WSOC CHARLOTTE (ABC) ᴿᴬᵂ",
-"talkfree-us",
-"2b91bedf0bf25b7e83c05291634da59a.Roku"
+"origem",
+"WSOC-DT.us_locals1"
 ],
 "TV| A3 NEW YORK 02 WCBS CBS NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": [
 "TV| A3 NEW YORK 02 WCBS CBS NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ",
@@ -1724,11 +824,6 @@
 "origem",
 "WTRF-DT.us_locals1"
 ],
-"TV| 50 CENT ACTION CHANNEL ᴿᴬᵂ": [
-"TV| 50 CENT ACTION CHANNEL ᴿᴬᵂ",
-"ww-us",
-"ch_3z5f268966"
-],
 "TV| A3 NEW YORK 02 WCBS CBS ᴿᴬᵂ": [
 "TV| A3 NEW YORK 02 WCBS CBS ᴿᴬᵂ",
 "origem",
@@ -1749,265 +844,35 @@
 "origem",
 "WABC-DT.us_locals1"
 ],
-"TV| ABC7 NEW YORK ᴿᴬᵂ": [
-"TV| ABC7 NEW YORK ᴿᴬᵂ",
-"talkfree-us",
-"65f1e34427ef5d61a2db61cb9a2819d0.Roku"
-],
-"TV| ABC LOCALISH ᴿᴬᵂ": [
-"TV| ABC LOCALISH ᴿᴬᵂ",
-"talk-us",
-"I1178.35892.gracenote.com"
-],
-"TV| AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ": [
-"TV| AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ",
-"talkfree-us",
-"20a6aa8be0f3aff9d50f3daf3dfe6ba8.Roku"
-],
-"TV| AMERICA'S GOT TALENT ᴿᴬᵂ": [
-"TV| AMERICA'S GOT TALENT ᴿᴬᵂ",
-"talkfree-us",
-"3580b15015379c4256440b0e119d46ed.Roku"
-],
 "TV| AMERICAN HEROES ᴿᴬᵂ": [
 "TV| AMERICAN HEROES ᴿᴬᵂ",
-"rv-directv.us",
-"AmericanHeroesChannel.us@SD"
-],
-"TV| AX MEN ᴿᴬᵂ": [
-"TV| AX MEN ᴿᴬᵂ",
-"talkfree-us",
-"363db0b37f315e52b2ba9e1015f417b5.Roku"
-],
-"TV| BEACH DAY ᴿᴬᵂ": [
-"TV| BEACH DAY ᴿᴬᵂ",
-"talkfree-us",
-"b8637b6b2271dc627cb560d5acfb2c94.Roku"
-],
-"TV| BIG 12 ᴿᴬᵂ": [
-"TV| BIG 12 ᴿᴬᵂ",
-"rv-directv.us",
-"Big12.us@SD"
-],
-"TV| CAR CHASE CHANNEL ᴿᴬᵂ": [
-"TV| CAR CHASE CHANNEL ᴿᴬᵂ",
-"ww-us",
-"ch_7ctdhk3d3z"
-],
-"TV| CHEDDAR NEWS ᴿᴬᵂ": [
-"TV| CHEDDAR NEWS ᴿᴬᵂ",
-"rv-directv.us",
-"CheddarNews.us@SD"
-],
-"TV| COLD CASE FILES ᴿᴬᵂ": [
-"TV| COLD CASE FILES ᴿᴬᵂ",
-"talkfree-us",
-"a3b243e7a1ea5ac99bb3e5560721d1f6.Roku"
+"origem",
+"American.Heroes.Channel.HD.us2"
 ],
 "TV| DAYSTAR ᴿᴬᵂ": [
 "TV| DAYSTAR ᴿᴬᵂ",
 "origem",
 "Daystar.us"
 ],
-"TV| DEAL ZONE ᴿᴬᵂ": [
-"TV| DEAL ZONE ᴿᴬᵂ",
-"talkfree-us",
-"963c9d482c88568c9ff66b8fd07e9ad3.Roku"
-],
 "TV| DISCOVERY LIFE ᴿᴬᵂ": [
 "TV| DISCOVERY LIFE ᴿᴬᵂ",
-"rv-directv.us",
-"DiscoveryLife.us@SD"
+"origem",
+"Discovery.Life.Channel.us2"
 ],
 "TV| DISCOVERY ᴿᴬᵂ": [
 "TV| DISCOVERY ᴿᴬᵂ",
 "origem",
 "Discovery.Channel.HD.us2"
 ],
-"TV| DOVE TV ᴿᴬᵂ": [
-"TV| DOVE TV ᴿᴬᵂ",
-"ww-us",
-"ch_0amqrcmwn5"
-],
-"TV| DRAFTKINGS ᴿᴬᵂ": [
-"TV| DRAFTKINGS ᴿᴬᵂ",
-"talkfree-us",
-"5976983fa00953dab911a0ebea932943.Roku"
-],
-"TV| DUCK DYNASTY ᴿᴬᵂ": [
-"TV| DUCK DYNASTY ᴿᴬᵂ",
-"talkfree-us",
-"34d90b2ece59551f9bd3257d7d132c25.Roku"
-],
-"TV| EBONY TV ᴿᴬᵂ": [
-"TV| EBONY TV ᴿᴬᵂ",
-"talkfree-us",
-"d0c6ac240cb8529992ee3340e5b7f102.Roku"
-],
-"TV| ESPN+ 2 ᴿᴬᵂ": [
-"TV| ESPN+ 2 ᴿᴬᵂ",
-"rv-directv.us",
-"ESPNPlus2.us@SD"
-],
-"TV| ESPN+ 3 ᴿᴬᵂ": [
-"TV| ESPN+ 3 ᴿᴬᵂ",
-"rv-directv.us",
-"ESPNPlus3.us@SD"
-],
-"TV| ESPN+ 4 ᴿᴬᵂ": [
-"TV| ESPN+ 4 ᴿᴬᵂ",
-"rv-directv.us",
-"ESPNPlus4.us@SD"
-],
-"TV| ESPN+ 5 ᴿᴬᵂ": [
-"TV| ESPN+ 5 ᴿᴬᵂ",
-"rv-directv.us",
-"ESPNPlus5.us@SD"
-],
-"TV| ESPN+ 6 ᴿᴬᵂ": [
-"TV| ESPN+ 6 ᴿᴬᵂ",
-"rv-directv.us",
-"ESPNPlus6.us@SD"
-],
-"TV| ESPN+ 7 ᴿᴬᵂ": [
-"TV| ESPN+ 7 ᴿᴬᵂ",
-"rv-directv.us",
-"ESPNPlus7.us@SD"
-],
-"TV| FOX BUSINESS NETWORK ᴿᴬᵂ": [
-"TV| FOX BUSINESS NETWORK ᴿᴬᵂ",
-"rv-directv.us",
-"FoxBusinessNetwork.us@SD"
-],
-"TV| FOX SPORTS 2 ᴿᴬᵂ": [
-"TV| FOX SPORTS 2 ᴿᴬᵂ",
-"rv-directv.us",
-"FoxSports2.us@HD"
-],
 "TV| FYI ᴿᴬᵂ": [
 "TV| FYI ᴿᴬᵂ",
-"rv-directv.us",
-"FYI.us@East"
-],
-"TV| GALAVISION ᴿᴬᵂ": [
-"TV| GALAVISION ᴿᴬᵂ",
-"rv-xfinity.us",
-"Galavision.us"
-],
-"TV| GEM SHOPPING NETWORK ᴿᴬᵂ": [
-"TV| GEM SHOPPING NETWORK ᴿᴬᵂ",
-"talk-us",
-"I1081.26643.gracenote.com"
-],
-"TV| HERSPHERE ᴿᴬᵂ": [
-"TV| HERSPHERE ᴿᴬᵂ",
-"talkfree-us",
-"1b5062d4ed345baeaceb0f0777057d2e.Roku"
-],
-"TV| HGTV ᴿᴬᵂ": [
-"TV| HGTV ᴿᴬᵂ",
-"rv-directv.us",
-"HGTV.us@East"
-],
-"TV| I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ": [
-"TV| I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ",
-"talkfree-us",
-"2d1c01b8e6728d4b59d89bf3dba04ba9.Roku"
+"origem",
+"FYI.Channel.HD.us2"
 ],
 "TV| IN TOUCH + ᴿᴬᵂ": [
 "TV| IN TOUCH + ᴿᴬᵂ",
 "origem",
 "In.Touch.+.us"
-],
-"TV| JAMIE OLIVER ᴿᴬᵂ": [
-"TV| JAMIE OLIVER ᴿᴬᵂ",
-"talkfree-us",
-"8fd0bc4f08285a12abb872f0b2e320d4.Roku"
-],
-"TV| LET'S MAKE A DEAL ᴿᴬᵂ": [
-"TV| LET'S MAKE A DEAL ᴿᴬᵂ",
-"talkfree-us",
-"ffe5d9e0480d1c5e1dcead3abd966ac7.Roku"
-],
-"TV| LIONSGATE COLLECTION ᴿᴬᵂ": [
-"TV| LIONSGATE COLLECTION ᴿᴬᵂ",
-"ww-us",
-"ch_6e27c35bnc"
-],
-"TV| MASN2 ᴿᴬᵂ": [
-"TV| MASN2 ᴿᴬᵂ",
-"rv-directv.us",
-"MASN2.us@SD"
-],
-"TV| MASN ᴿᴬᵂ": [
-"TV| MASN ᴿᴬᵂ",
-"rv-directv.us",
-"MASN.us@SD"
-],
-"TV| MEATEATER ᴿᴬᵂ": [
-"TV| MEATEATER ᴿᴬᵂ",
-"talkfree-us",
-"e2dc03a4dcf7653c5f3655ead48ae0ac.Roku"
-],
-"TV| METV ᴿᴬᵂ": [
-"TV| METV ᴿᴬᵂ",
-"rv-directv.us",
-"MeTV.us@SD"
-],
-"TV| MILITARY HEROES ᴿᴬᵂ": [
-"TV| MILITARY HEROES ᴿᴬᵂ",
-"talkfree-us",
-"126439.SamsungTVPlus"
-],
-"TV| MLB STRIKE ZONE ᴿᴬᵂ": [
-"TV| MLB STRIKE ZONE ᴿᴬᵂ",
-"ww-us",
-"ch_pdwrev8h1y"
-],
-"TV| MODERN MARVELS ᴿᴬᵂ": [
-"TV| MODERN MARVELS ᴿᴬᵂ",
-"talkfree-us",
-"f2ad636c723a58b78276ee28f5edba58.Roku"
-],
-"TV| MOTO GP ᴿᴬᵂ": [
-"TV| MOTO GP ᴿᴬᵂ",
-"talkfree-us",
-"a95f55f07381e71ee254ec15c5c7cbb5.Roku"
-],
-"TV| MSG SPORTSNET ᴿᴬᵂ": [
-"TV| MSG SPORTSNET ᴿᴬᵂ",
-"rv-directv.us",
-"MSGSportsnet.us@SD"
-],
-"TV| MTV2 ᴿᴬᵂ": [
-"TV| MTV2 ᴿᴬᵂ",
-"rv-directv.us",
-"MTV2.us@East"
-],
-"TV| MTV WEST ᴿᴬᵂ": [
-"TV| MTV WEST ᴿᴬᵂ",
-"rv-directv.us",
-"MTV.us@West"
-],
-"TV| MTV ᴿᴬᵂ": [
-"TV| MTV ᴿᴬᵂ",
-"rv-directv.us",
-"MTV.us@East"
-],
-"TV| NAT GEO WILD ᴿᴬᵂ": [
-"TV| NAT GEO WILD ᴿᴬᵂ",
-"rv-xfinity.us",
-"National.Geographic.Wild.HD.us2"
-],
-"TV| NBA FAST CHANNEL ᴿᴬᵂ": [
-"TV| NBA FAST CHANNEL ᴿᴬᵂ",
-"talkfree-us",
-"171941.SamsungTVPlus"
-],
-"TV| NESN PLUS ᴿᴬᵂ": [
-"TV| NESN PLUS ᴿᴬᵂ",
-"rv-directv.us",
-"NESNPlus.us@SD"
 ],
 "TV| NEW YORK, NY WEDW PBS 49 A3 ᴿᴬᵂ": [
 "TV| NEW YORK, NY WEDW PBS 49 A3 ᴿᴬᵂ",
@@ -2024,95 +889,10 @@
 "origem",
 "WNJN-DT.us_locals1"
 ],
-"TV| OWN ᴿᴬᵂ": [
-"TV| OWN ᴿᴬᵂ",
-"rv-directv.us",
-"OWN.us@East"
-],
-"TV| PLAYERS TV ᴿᴬᵂ": [
-"TV| PLAYERS TV ᴿᴬᵂ",
-"rv-directv.us",
-"PlayersTV.us@SD"
-],
-"TV| RED BULL TV ᴿᴬᵂ": [
-"TV| RED BULL TV ᴿᴬᵂ",
-"talkfree-us",
-"c5e8a74546771de365652cd053f73351.Roku"
-],
 "TV| SCIENCE ᴿᴬᵂ": [
 "TV| SCIENCE ᴿᴬᵂ",
-"rv-xfinity.us",
-"SCIENCE.us"
-],
-"TV| SCIENTOLOGY NETWORK ᴿᴬᵂ": [
-"TV| SCIENTOLOGY NETWORK ᴿᴬᵂ",
-"ww-us",
-"ch_5syz70tjx9"
-],
-"TV| SMITHSONIAN CHANNEL ᴿᴬᵂ": [
-"TV| SMITHSONIAN CHANNEL ᴿᴬᵂ",
-"rv-directv.us",
-"SmithsonianChannel.us@East"
-],
-"TV| SPECTRUM SPORTSNET ᴿᴬᵂ": [
-"TV| SPECTRUM SPORTSNET ᴿᴬᵂ",
-"rv-directv.us",
-"SpectrumSportsNet.us@SD"
-],
-"TV| STADIUM STREAM ᴿᴬᵂ": [
-"TV| STADIUM STREAM ᴿᴬᵂ",
-"talkfree-us",
-"113991.SamsungTVPlus"
-],
-"TV| START TV ᴿᴬᵂ": [
-"TV| START TV ᴿᴬᵂ",
-"rv-directv.us",
-"StartTV.us@SD"
-],
-"TV| STARZ KIDS & FAMILY ᴿᴬᵂ": [
-"TV| STARZ KIDS & FAMILY ᴿᴬᵂ",
-"rv-directv.us",
-"StarzKidsFamily.us@East"
-],
-"TV| TCM ᴿᴬᵂ": [
-"TV| TCM ᴿᴬᵂ",
-"ww-us",
-"ch_pbb440ecdf"
-],
-"TV| THE FIRST 48 ᴿᴬᵂ": [
-"TV| THE FIRST 48 ᴿᴬᵂ",
-"talkfree-us",
-"US3300011V9.SamsungTVPlus"
-],
-"TV| THE MASKED SINGER ᴿᴬᵂ": [
-"TV| THE MASKED SINGER ᴿᴬᵂ",
-"talkfree-us",
-"650666.Tubi"
-],
-"TV| THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ": [
-"TV| THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ",
-"talkfree-us",
-"4ad47ace83b25065955adca3f8e9bdcf.Roku"
-],
-"TV| TORQUE BY HISTORY ᴿᴬᵂ": [
-"TV| TORQUE BY HISTORY ᴿᴬᵂ",
-"talkfree-us",
-"6aab1ef220ec28a21adca712.PlutoTV"
-],
-"TV| UNIVISION EAST ᴿᴬᵂ": [
-"TV| UNIVISION EAST ᴿᴬᵂ",
-"rv-xfinity.us",
-"Univision.us"
-],
-"TV| WILLOW 2 ᴿᴬᵂ": [
-"TV| WILLOW 2 ᴿᴬᵂ",
-"talk-us",
-"I626.100316.schedulesdirect.org"
-],
-"TV| WILLOW ᴿᴬᵂ": [
-"TV| WILLOW ᴿᴬᵂ",
-"rv-directv.us",
-"Willow.us@SD"
+"origem",
+"Science.Channel.HD.us2"
 ],
 "US| ABC  2 (KQTV ) ST JOSEPH": [
 "US| ABC  2 (KQTV ) ST JOSEPH",
@@ -2129,70 +909,15 @@
 "origem",
 "WSFL-DT.us_locals1"
 ],
-"US| TELEMUNDO": [
-"US| TELEMUNDO",
-"rv-directv.us",
-"Telemundo.us@East"
-],
-"US| TELEMUNDO (EAST)": [
-"US| TELEMUNDO (EAST)",
-"rv-directv.us",
-"Telemundo.us@East"
-],
-"US| CHEERS": [
-"US| CHEERS",
-"talkfree-us",
-"6a28827ef4a627f3b07df1ea.PlutoTV"
-],
-"US| WESTERN TV": [
-"US| WESTERN TV",
-"talkfree-us",
-"5e8df4bc16e34700077e77d3.PlutoTV"
-],
-"APTN.ca": [
-"CA| APTN HD",
-"ww-ca",
-"ch_t5rkewmtgd"
-],
-"ca.CP24 (CablePulse 24)": [
-"CA| CP24 HD",
-"ww-ca",
-"ch_9hjmnx8fqh"
-],
-"CA| TLN": [
-"CA| TLN",
-"ww-ca",
-"ch_bw8733acrx"
-],
-"CTVDrama.ca": [
-"CA| CTV DRAMA HD",
-"ww-ca",
-"ch_h59qrjmsjz"
-],
 "CKVR.ca": [
 "CA| CTV 2 BARRIE HD",
 "origem",
 "CTV.Two.-.Barrie.ca2"
 ],
-"ca.CTV News Channel": [
-"CA| CTV NEWS HD",
-"ww-ca",
-"ch_gj2qbbvvjy"
-],
 "ca.Fox News": [
 "CA| FOX NEWS HD",
 "origem",
 "Fox.News.Channel.ca2"
-],
-"CA| JOYTV (BC) HD": [
-"CA| JOYTV (BC) HD",
-"ww-ca",
-"ch_x8xz3bfp9s"
-],
-"HGTV.ca": [
-"CA| HGTV HD",
-"ww-ca",
-"ch_8m6sjdwfck"
 ],
 "Smithsonian.ca": [
 "CA| SMITHSONIAN HD",
@@ -2206,63 +931,13 @@
 ],
 "Makeful.ca": [
 "CA| MAKEFUL HD",
-"ww-ca",
-"ch_z03rjxkakj"
-],
-"ca.Turner Classic Movies Canada": [
-"CA| TCM HD",
-"ww-ca",
-"ch_91bjgy4391"
-],
-"AddikTV.ca": [
-"CA| ADDIK TV HD",
-"ww-ca",
-"ch_3zr4mjcx0b"
-],
-"CPAC.ca": [
-"CA| CPAC HD FRENCH",
-"ww-ca",
-"ch_5h8qyjg25j"
-],
-"LeCanalNouvelles.ca": [
-"CA| LCN HD",
-"ww-ca",
-"ch_1ejhy5n4ke"
-],
-"CA| MA TV HD": [
-"CA| MA TV HD",
-"ww-ca",
-"ch_mjh8vj56q0"
-],
-"CA| PLANETE+ CANADA": [
-"CA| PLANETE+ CANADA",
-"ww-ca",
-"ch_f3fy0n6mdh"
-],
-"RDS.ca": [
-"CA| RDS HD",
-"ww-ca",
-"ch_enwrcrqkak"
-],
-"RDSInfo.ca": [
-"CA| RDS INFO HD",
-"ww-ca",
-"ch_z6gtppkt03"
-],
-"ca.RDS Info": [
-"CA| RDS INFO",
-"ww-ca",
-"ch_z6gtppkt03"
+"origem",
+"Makeful.TV.SD.ca2"
 ],
 "SeriesPlus.ca": [
 "CA| SERIES PLUS HD",
-"ww-ca",
-"ch_ms0hjc0f7b"
-],
-"TeleQuebec.ca": [
-"CA| ICI TELE QUEBEC HD",
-"ww-ca",
-"ch_r8ywrge6bh"
+"origem",
+"Canal.Séries.Plus.HD.ca2"
 ],
 "ca.CTV2 Ottawa, ON": [
 "CA| CTV 2 OTTAWA",
@@ -2274,630 +949,25 @@
 "origem",
 "CTV.Two.-.Toronto.ca2"
 ],
-"PRIME| HGTV ᴿᴬᵂ": [
-"PRIME| HGTV ᴿᴬᵂ",
-"rv-directv.us",
-"HGTV.us@East"
-],
-"CA| STINGRAY CLASSICA": [
-"CA| STINGRAY CLASSICA",
-"ww-ca",
-"ch_e2sketv6dc"
-],
-"CA| STINGRAY DJAZZ": [
-"CA| STINGRAY DJAZZ",
-"ww-ca",
-"ch_m9a8thkkp1"
-],
-"CA| STINGRAY FESTIVAL 4K": [
-"CA| STINGRAY FESTIVAL 4K",
-"ww-ca",
-"ch_kwgfybvb09"
-],
-"CA| STINGRAY NOW 4K": [
-"CA| STINGRAY NOW 4K",
-"ww-ca",
-"ch_2jwfspezmt"
-],
-"CA| ATN DD INDIA": [
-"CA| ATN DD INDIA",
-"ww-ca",
-"ch_ncezvwfy82"
-],
-"CA| MEGA COSMOS": [
-"CA| MEGA COSMOS",
-"ww-ca",
-"ch_p21y74ngc0"
-],
-"FR| LIGUE 1+ 2 HD": [
-"FR| LIGUE 1+ 2 HD",
-"ww-fr",
-"ch_v0gep2wze1"
-],
-"FR| LIGUE 1+ 3 HD": [
-"FR| LIGUE 1+ 3 HD",
-"ww-fr",
-"ch_1f643fbxxx"
-],
-"FR| LIGUE 1+ 4 HD": [
-"FR| LIGUE 1+ 4 HD",
-"ww-fr",
-"ch_464pmr5fwd"
-],
-"FR| LIGUE 1+ 5 HD": [
-"FR| LIGUE 1+ 5 HD",
-"ww-fr",
-"ch_893jcfcm74"
-],
-"FR| LIGUE 1+ 6 HD": [
-"FR| LIGUE 1+ 6 HD",
-"ww-fr",
-"ch_jgmn7xfhg6"
-],
-"FR| LIGUE 1+ 7 HD": [
-"FR| LIGUE 1+ 7 HD",
-"ww-fr",
-"ch_7espps7jp9"
-],
-"FR| LIGUE 1+ 8 HD": [
-"FR| LIGUE 1+ 8 HD",
-"ww-fr",
-"ch_78rp397eab"
-],
-"FR| LIGUE 1+ 9 HD": [
-"FR| LIGUE 1+ 9 HD",
-"ww-fr",
-"ch_gx4wvfv1sg"
-],
-"FR| EUROSPORT 360 1": [
-"FR| EUROSPORT 360 1",
-"ww-fr",
-"ch_p6f8pfy44n"
-],
-"FR| EUROSPORT 360 2": [
-"FR| EUROSPORT 360 2",
-"ww-fr",
-"ch_tfgr8wk115"
-],
-"FR| EUROSPORT 360 3": [
-"FR| EUROSPORT 360 3",
-"ww-fr",
-"ch_91qwf9ztk7"
-],
-"FR| EUROSPORT 360 4": [
-"FR| EUROSPORT 360 4",
-"ww-fr",
-"ch_3yp16efs0r"
-],
-"FR| EUROSPORT 360 5": [
-"FR| EUROSPORT 360 5",
-"ww-fr",
-"ch_wtqm0ckf1j"
-],
-"FR| EUROSPORT 360 6": [
-"FR| EUROSPORT 360 6",
-"ww-fr",
-"ch_m36zazxhvm"
-],
-"FR| EUROSPORT 360 7": [
-"FR| EUROSPORT 360 7",
-"ww-fr",
-"ch_kxb44jk17p"
-],
-"FR| EUROSPORT 360 8": [
-"FR| EUROSPORT 360 8",
-"ww-fr",
-"ch_49eya2amxj"
-],
-"PL| POLSAT SPORT EXTRA 2": [
-"PL| POLSAT SPORT EXTRA 2",
-"ww-pl",
-"ch_z2agmrazdt"
-],
-"PL| POLSAT SPORT EXTRA 3": [
-"PL| POLSAT SPORT EXTRA 3",
-"ww-pl",
-"ch_55c8ty0rws"
-],
-"PL| POLSAT SPORT EXTRA 4": [
-"PL| POLSAT SPORT EXTRA 4",
-"ww-pl",
-"ch_6wjr9p11rn"
-],
-"PL| CANAL+ 360": [
-"PL| CANAL+ 360",
-"ww-pl",
-"ch_qnaayy1b34"
-],
-"IT| SKY SPORT 258": [
-"IT| SKY SPORT 258",
-"ww-it",
-"ch_ph4ftf28bz"
-],
-"IT| SKY SPORT 259": [
-"IT| SKY SPORT 259",
-"ww-it",
-"ch_3bm7t9vna9"
-],
-"IT| DAZN ZONA IT HD": [
-"IT| DAZN ZONA IT HD",
-"org-it",
-"ZONADAZN.it"
-],
-"GR| ERT SPORTS 2": [
-"GR| ERT SPORTS 2",
-"gr-gr",
-"ertsports2.gr"
-],
 "BG| NOVA SPORT HD": [
 "BG| NOVA SPORT HD",
 "origem",
 "Нова.Спорт.bg"
-],
-"ES| EL CLUB DE LA COMEDIA SD": [
-"ES| EL CLUB DE LA COMEDIA SD",
-"dm-es",
-"El club de la comedia"
 ],
 "CanalDecasa.es": [
 "ES| CANAL DECASA 4K/UHD",
 "origem",
 "Decasa.es"
 ],
-"ES| 1+1 INTERNACIONAL ᴿᴬᵂ": [
-"ES| 1+1 INTERNACIONAL ᴿᴬᵂ",
-"rv-movistar.es",
-"1Plus1International.ua@SD"
-],
-"BBCFood.es": [
-"ES| BBC FOOD FHD ᴿᴬᵂ",
-"rv-movistar.es",
-"BBFOO"
-],
-"BBCHistory.es": [
-"ES| BBC HISTORY FHD ᴿᴬᵂ",
-"rv-orange.es",
-"11279"
-],
-"ES| TELEMADRID INT. ᴿᴬᵂ": [
-"ES| TELEMADRID INT. ᴿᴬᵂ",
-"rv-movistar.es",
-"TelemadridINT.es@SD"
-],
-"ES| ENFAMILIA HD ᴿᴬᵂ": [
-"ES| ENFAMILIA HD ᴿᴬᵂ",
-"dm-es",
-"En Familia (Rakuten TV)"
-],
-"ES| M+ DEPORTES 4 HD ᴿᴬᵂ": [
-"ES| M+ DEPORTES 4 HD ᴿᴬᵂ",
-"rv-movistar.es",
-"Deportes4porMovistarPlus.es@SD"
-],
-"ES| M+ DEPORTES 5 HD ᴿᴬᵂ": [
-"ES| M+ DEPORTES 5 HD ᴿᴬᵂ",
-"rv-movistar.es",
-"Deportes5porMovistarPlus.es@SD"
-],
-"ES| M+ DEPORTES 6 HD ᴿᴬᵂ": [
-"ES| M+ DEPORTES 6 HD ᴿᴬᵂ",
-"rv-movistar.es",
-"Deportes6porMovistarPlus.es@SD"
-],
-"ES| FIGHT TIME HD ᴿᴬᵂ": [
-"ES| FIGHT TIME HD ᴿᴬᵂ",
-"dm-es",
-"Fight Time"
-],
-"ES| TL NOVELAS HD": [
-"ES| TL NOVELAS HD",
-"dm-es",
-"tlnovelas"
-],
-"ES-C| 1+1 INTERNACIONAL ᴿᴬᵂ": [
-"ES-C| 1+1 INTERNACIONAL ᴿᴬᵂ",
-"rv-movistar.es",
-"1Plus1International.ua@SD"
-],
-"ES-C| BBC FOOD ᴿᴬᵂ": [
-"ES-C| BBC FOOD ᴿᴬᵂ",
-"rv-movistar.es",
-"BBFOO"
-],
-"ES-C| BBC HISTORY ᴿᴬᵂ": [
-"ES-C| BBC HISTORY ᴿᴬᵂ",
-"rv-orange.es",
-"11279"
-],
-"ES-C| TELEMADRID INT. ᴿᴬᵂ": [
-"ES-C| TELEMADRID INT. ᴿᴬᵂ",
-"rv-movistar.es",
-"TelemadridINT.es@SD"
-],
-"ES-C| M+ LALIGA TV 4 ᴿᴬᵂ": [
-"ES-C| M+ LALIGA TV 4 ᴿᴬᵂ",
-"rv-movistar.es",
-"LaLigaTV4porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ DEPORTES 4 ᴿᴬᵂ": [
-"ES-C| M+ DEPORTES 4 ᴿᴬᵂ",
-"rv-movistar.es",
-"Deportes4porMovistarPlus.es@SD"
-],
-"ES-C| M+ DEPORTES 5 ᴿᴬᵂ": [
-"ES-C| M+ DEPORTES 5 ᴿᴬᵂ",
-"rv-movistar.es",
-"Deportes5porMovistarPlus.es@SD"
-],
-"ES-C| M+ DEPORTES 6 ᴿᴬᵂ": [
-"ES-C| M+ DEPORTES 6 ᴿᴬᵂ",
-"rv-movistar.es",
-"Deportes6porMovistarPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 5 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 5 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones5porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 6 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 6 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones6porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 7 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 7 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones7porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 8 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 8 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones8porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 9 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 9 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones9porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 10 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 10 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones10porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 11 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 11 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones11porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 12 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 12 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones12porMovistarPlusPlus.es@SD"
-],
-"ES-C| M+ LIGA DE CAMPEONES 13 ᴿᴬᵂ": [
-"ES-C| M+ LIGA DE CAMPEONES 13 ᴿᴬᵂ",
-"rv-movistar.es",
-"LigadeCampeones13porMovistarPlusPlus.es@SD"
-],
-"ES-AV| BEMADTV ᴿᴬᵂ": [
-"ES-AV| BEMADTV ᴿᴬᵂ",
-"rv-orange.es",
-"BeMad.es@SD"
-],
-"ES-AV| ENFAMILIA ᴿᴬᵂ": [
-"ES-AV| ENFAMILIA ᴿᴬᵂ",
-"dm-es",
-"En Familia (Rakuten TV)"
-],
-"ES-AV| FIGHTTIME ᴿᴬᵂ": [
-"ES-AV| FIGHTTIME ᴿᴬᵂ",
-"dm-es",
-"Fight Time"
-],
-"ES-AV| TDP ᴿᴬᵂ": [
-"ES-AV| TDP ᴿᴬᵂ",
-"rv-orange.es",
-"Teledeporte.es@SD"
-],
-"TY| CINES VERDI TV ᴿᴬᵂ": [
-"TY| CINES VERDI TV ᴿᴬᵂ",
-"rv-orange.es",
-"CinesVerdi.es@SD"
-],
-"TY| MOTORVISION TV ᴿᴬᵂ": [
-"TY| MOTORVISION TV ᴿᴬᵂ",
-"dm-es",
-"Motorvision"
-],
-"TY| POCOYÓ ᴿᴬᵂ": [
-"TY| POCOYÓ ᴿᴬᵂ",
-"rv-orange.es",
-"11176"
-],
-"TY| RED BULL TV ᴿᴬᵂ": [
-"TY| RED BULL TV ᴿᴬᵂ",
-"dm-es",
-"Red Bull TV"
-],
-"TY| RUNTIME ACCIÓN ᴿᴬᵂ": [
-"TY| RUNTIME ACCIÓN ᴿᴬᵂ",
-"rv-orange.es",
-"RuntimeAccion.es@SD"
-],
-"TY| RUNTIME CLÁSICOS ᴿᴬᵂ": [
-"TY| RUNTIME CLÁSICOS ᴿᴬᵂ",
-"dm-es",
-"RunTime Clásicos"
-],
-"TY| RUNTIME COMEDIA ᴿᴬᵂ": [
-"TY| RUNTIME COMEDIA ᴿᴬᵂ",
-"rv-orange.es",
-"RuntimeComedia.es@SD"
-],
-"TY| RUNTIME CRIMEN ᴿᴬᵂ": [
-"TY| RUNTIME CRIMEN ᴿᴬᵂ",
-"rv-orange.es",
-"RuntimeCrimen.es@SD"
-],
-"TY| RUNTIME ROMANCE ᴿᴬᵂ": [
-"TY| RUNTIME ROMANCE ᴿᴬᵂ",
-"rv-orange.es",
-"RuntimeRomance.es@SD"
-],
-"TY| TV MELILLA ᴿᴬᵂ": [
-"TY| TV MELILLA ᴿᴬᵂ",
-"rv-orange.es",
-"11214"
-],
-"ES| RUNTIME ACCIÓN HD": [
-"ES| RUNTIME ACCIÓN HD",
-"rv-orange.es",
-"RuntimeAccion.es@SD"
-],
-"ES| RUNTIME CLÁSICO HD": [
-"ES| RUNTIME CLÁSICO HD",
-"rv-orange.es",
-"11097"
-],
-"ES| RUNTIME COMEDIA HD": [
-"ES| RUNTIME COMEDIA HD",
-"rv-orange.es",
-"RuntimeComedia.es@SD"
-],
-"ES| RUNTIME SERIES HD": [
-"ES| RUNTIME SERIES HD",
-"rv-orange.es",
-"RuntimeSeries.es@SD"
-],
-"ES| RUNTIME THRILLER/TERROR HD": [
-"ES| RUNTIME THRILLER/TERROR HD",
-"rv-orange.es",
-"RuntimeThriller.es@SD"
-],
-"ES| ENFAMILIA FHD": [
-"ES| ENFAMILIA FHD",
-"dm-es",
-"En Familia (Rakuten TV)"
-],
-"ES| ENFAMILIA HD": [
-"ES| ENFAMILIA HD",
-"dm-es",
-"En Familia (Rakuten TV)"
-],
-"ES| KIDZ HD": [
-"ES| KIDZ HD",
-"dm-es",
-"Kidz"
-],
-"ES| ENFAMILIA SD": [
-"ES| ENFAMILIA SD",
-"dm-es",
-"En Familia (Rakuten TV)"
-],
-"ES| LALIGA TV BAR HEVC": [
-"ES| LALIGA TV BAR HEVC",
-"dm-es",
-"LaLiga TV BAR"
-],
-"ES| M.LALIGA 4 FHD [LIVEEVENT]": [
-"ES| M.LALIGA 4 FHD [LIVEEVENT]",
-"rv-orange.es",
-"LaLigaTV3porMovistarPlusPlus.es@SD"
-],
-"ES| LALIGA TV BAR HD": [
-"ES| LALIGA TV BAR HD",
-"dm-es",
-"LaLiga TV BAR"
-],
-"ES| M.LALIGA 4 HD [LIVEEVENT]": [
-"ES| M.LALIGA 4 HD [LIVEEVENT]",
-"rv-orange.es",
-"LaLigaTV3porMovistarPlusPlus.es@SD"
-],
-"ES| M.LALIGA 4 SD [LIVEEVENT]": [
-"ES| M.LALIGA 4 SD [LIVEEVENT]",
-"rv-orange.es",
-"LaLigaTV3porMovistarPlusPlus.es@SD"
-],
-"ES| M. LIGA DE CAMPEONES 5 ᴴᴰ": [
-"ES| M. LIGA DE CAMPEONES 5 ᴴᴰ",
-"rv-orange.es",
-"LigadeCampeones4porMovistarPlusPlus.es@SD"
-],
-"ES| M. LIGA DE CAMPEONES 5 SD": [
-"ES| M. LIGA DE CAMPEONES 5 SD",
-"rv-orange.es",
-"LigadeCampeones4porMovistarPlusPlus.es@SD"
-],
-"ES| M. LIGA DE CAMPEONES 5 ᴿᴬᵂ": [
-"ES| M. LIGA DE CAMPEONES 5 ᴿᴬᵂ",
-"rv-orange.es",
-"LigadeCampeones4porMovistarPlusPlus.es@SD"
-],
-"ES| M+ BALONCESTO ᴴᴰ": [
-"ES| M+ BALONCESTO ᴴᴰ",
-"rv-movistar.es",
-"MBALCT"
-],
-"ES| M+ BALONCESTO 2 ᴴᴰ": [
-"ES| M+ BALONCESTO 2 ᴴᴰ",
-"rv-movistar.es",
-"MBALC2"
-],
-"ES| M+ BALONCESTO 3 ᴴᴰ": [
-"ES| M+ BALONCESTO 3 ᴴᴰ",
-"rv-movistar.es",
-"MBALC3"
-],
-"ES| M+ BALONCESTO 4 ᴴᴰ": [
-"ES| M+ BALONCESTO 4 ᴴᴰ",
-"dm-es",
-"M+ Baloncesto 4"
-],
-"ES| M+ BALONCESTO 5 ᴴᴰ": [
-"ES| M+ BALONCESTO 5 ᴴᴰ",
-"dm-es",
-"M+ Baloncesto 5"
-],
-"ES| M+ BALONCESTO SD": [
-"ES| M+ BALONCESTO SD",
-"rv-movistar.es",
-"MBALCT"
-],
-"ES| M+ BALONCESTO 2 SD": [
-"ES| M+ BALONCESTO 2 SD",
-"rv-movistar.es",
-"MBALC2"
-],
-"ES| M+ BALONCESTO 3 SD": [
-"ES| M+ BALONCESTO 3 SD",
-"rv-movistar.es",
-"MBALC3"
-],
-"ES| M+ BALONCESTO 4 SD": [
-"ES| M+ BALONCESTO 4 SD",
-"dm-es",
-"M+ Baloncesto 4"
-],
-"ES| M+ BALONCESTO 5 SD": [
-"ES| M+ BALONCESTO 5 SD",
-"dm-es",
-"M+ Baloncesto 5"
-],
-"ES| M+ BALONCESTO ᴿᴬᵂ": [
-"ES| M+ BALONCESTO ᴿᴬᵂ",
-"rv-movistar.es",
-"MBALCT"
-],
-"ES| M+ BALONCESTO 2 ᴿᴬᵂ": [
-"ES| M+ BALONCESTO 2 ᴿᴬᵂ",
-"rv-movistar.es",
-"MBALC2"
-],
-"ES| M+ BALONCESTO 3 ᴿᴬᵂ": [
-"ES| M+ BALONCESTO 3 ᴿᴬᵂ",
-"rv-movistar.es",
-"MBALC3"
-],
-"ES| M+ BALONCESTO 4 ᴿᴬᵂ": [
-"ES| M+ BALONCESTO 4 ᴿᴬᵂ",
-"dm-es",
-"M+ Baloncesto 4"
-],
-"ES| M+ BALONCESTO 5 ᴿᴬᵂ": [
-"ES| M+ BALONCESTO 5 ᴿᴬᵂ",
-"dm-es",
-"M+ Baloncesto 5"
-],
-"ES| DAZN BALONCESTO ᴴᴰ": [
-"ES| DAZN BALONCESTO ᴴᴰ",
-"rv-movistar.es",
-"DAZBA"
-],
-"ES| DAZN BALONCESTO 2 ᴴᴰ": [
-"ES| DAZN BALONCESTO 2 ᴴᴰ",
-"rv-movistar.es",
-"DAZB2"
-],
-"ES| DAZN BALONCESTO 3 ᴴᴰ": [
-"ES| DAZN BALONCESTO 3 ᴴᴰ",
-"rv-movistar.es",
-"DAZB3"
-],
-"ES| DAZN BALONCESTO SD": [
-"ES| DAZN BALONCESTO SD",
-"rv-movistar.es",
-"DAZBA"
-],
-"ES| DAZN BALONCESTO 2 SD": [
-"ES| DAZN BALONCESTO 2 SD",
-"rv-movistar.es",
-"DAZB2"
-],
-"ES| DAZN BALONCESTO 3 SD": [
-"ES| DAZN BALONCESTO 3 SD",
-"rv-movistar.es",
-"DAZB3"
-],
-"ES| DAZN BALONCESTO ᴿᴬᵂ": [
-"ES| DAZN BALONCESTO ᴿᴬᵂ",
-"rv-movistar.es",
-"DAZBA"
-],
-"ES| DAZN BALONCESTO 2 ᴿᴬᵂ": [
-"ES| DAZN BALONCESTO 2 ᴿᴬᵂ",
-"rv-movistar.es",
-"DAZB2"
-],
-"ES| DAZN BALONCESTO 3 ᴿᴬᵂ": [
-"ES| DAZN BALONCESTO 3 ᴿᴬᵂ",
-"rv-movistar.es",
-"DAZB3"
-],
-"ES| DAZN MOTOGP FHD": [
-"ES| DAZN MOTOGP FHD",
-"rv-orange.es",
-"11229"
-],
-"ES| DAZN MOTOGP HD": [
-"ES| DAZN MOTOGP HD",
-"rv-orange.es",
-"11229"
-],
-"ES| DAZN MOTOGP SD": [
-"ES| DAZN MOTOGP SD",
-"rv-orange.es",
-"11229"
-],
-"ES| DAZN HD [ LIVEEVENT]": [
-"ES| DAZN HD [ LIVEEVENT]",
-"dm-es",
-"DE | DAZN"
-],
-"ES| DAZN 5": [
-"ES| DAZN 5",
-"dm-es",
-"PT | DAZN 5"
-],
-"ES| FOX SPORTS 2 HD": [
-"ES| FOX SPORTS 2 HD",
-"dm-es",
-"FOX SPORTS 2"
-],
-"ES| FOX SPORTS 3 HD": [
-"ES| FOX SPORTS 3 HD",
-"dm-es",
-"FOX SPORTS 3"
-],
 "ES| ONETORO FHD": [
 "ES| ONETORO FHD",
-"dm-es",
-"Onetoro"
+"origem",
+"OneToro.TV.es"
 ],
 "ES| ONETORO FHD (BK)": [
 "ES| ONETORO FHD (BK)",
-"dm-es",
-"Onetoro"
+"origem",
+"OneToro.TV.es"
 ],
 "ES| EL TORO FHD": [
 "ES| EL TORO FHD",
@@ -2906,8 +976,8 @@
 ],
 "ES| ONETORO HD": [
 "ES| ONETORO HD",
-"dm-es",
-"Onetoro"
+"origem",
+"OneToro.TV.es"
 ],
 "ES| EL TORO HD": [
 "ES| EL TORO HD",
@@ -2916,138 +986,18 @@
 ],
 "ES| ONETORO SD": [
 "ES| ONETORO SD",
-"dm-es",
-"Onetoro"
+"origem",
+"OneToro.TV.es"
 ],
 "ES| EL TORO SD": [
 "ES| EL TORO SD",
 "origem",
 "El.Toro.TV.es"
 ],
-"ES| FLOOXER FHD": [
-"ES| FLOOXER FHD",
-"dm-es",
-"Flooxer"
-],
-"ES| FLOOXER HD": [
-"ES| FLOOXER HD",
-"dm-es",
-"Flooxer"
-],
-"ES| FLOOXER SD": [
-"ES| FLOOXER SD",
-"dm-es",
-"Flooxer"
-],
-"ES| TV GIRONA": [
-"ES| TV GIRONA",
-"dm-es",
-"TV Girona"
-],
-"ES| TV GIRONA HD": [
-"ES| TV GIRONA HD",
-"dm-es",
-"TV Girona"
-],
-"ES| LA 8 BIERZO": [
-"ES| LA 8 BIERZO",
-"dm-es",
-"La 8 Bierzo"
-],
-"ES| LA 8 SALAMANCA": [
-"ES| LA 8 SALAMANCA",
-"dm-es",
-"La 8 Salamanca"
-],
-"DE| SKY CINEMA PREMIEREN +24 HEVC": [
-"DE| SKY CINEMA PREMIEREN +24 HEVC",
-"ww-de",
-"ch_6fcbzj7k24"
-],
-"DE| WDR HD Köln HD": [
-"DE| WDR HD Köln HD",
-"zt-de",
-"wdr-koeln"
-],
-"DE| MDR THÜRINGEN HD": [
-"DE| MDR THÜRINGEN HD",
-"zt-de",
-"mdr-thueringen"
-],
-"DE| NDR NIEDERSACHSEN HD": [
-"DE| NDR NIEDERSACHSEN HD",
-"zt-de",
-"ndr-niedersachsen"
-],
-"DE| NDR MECKLENBURG-VORPOMMERN HD": [
-"DE| NDR MECKLENBURG-VORPOMMERN HD",
-"zt-de",
-"ndr-mv"
-],
-"DE| NDR HAMBURG HD": [
-"DE| NDR HAMBURG HD",
-"zt-de",
-"ndr-hamburg"
-],
-"DE| WDR DORTMUND HD": [
-"DE| WDR DORTMUND HD",
-"zt-de",
-"wdr-dortmund"
-],
-"DE| SWR BW HD": [
-"DE| SWR BW HD",
-"zt-de",
-"swr-fernsehen-bw"
-],
-"DE| HGTV FHD": [
-"DE| HGTV FHD",
-"zt-de",
-"hgtv_de"
-],
-"DE| SKY CINEMA PREMIEREN +24 HD": [
-"DE| SKY CINEMA PREMIEREN +24 HD",
-"ww-de",
-"ch_6fcbzj7k24"
-],
-"DE| SKY CINEMA PREMIEREN +24 FHD*": [
-"DE| SKY CINEMA PREMIEREN +24 FHD*",
-"ww-de",
-"ch_6fcbzj7k24"
-],
-"DE| SKY CINEMA PREMIEREN +24 FHD": [
-"DE| SKY CINEMA PREMIEREN +24 FHD",
-"ww-de",
-"ch_6fcbzj7k24"
-],
-"WaidwerkTV.de": [
-"DE| WAIDWERK FHD",
-"ww-de",
-"ch_4va5h642nz"
-],
-"PRIME| HELL'S KITCHEN ᴿᴬᵂ": [
-"PRIME| HELL'S KITCHEN ᴿᴬᵂ",
-"talkfree-us",
-"182246.SamsungTVPlus"
-],
-"PRIME| INSPECTOR GADGET ᴿᴬᵂ": [
-"PRIME| INSPECTOR GADGET ᴿᴬᵂ",
-"talkfree-us",
-"5c39abf0f5066308b08d741a5e98671b.Roku"
-],
 "PRIME| LOVE THE PLANET ᴿᴬᵂ": [
 "PRIME| LOVE THE PLANET ᴿᴬᵂ",
 "origem",
 "Love.The.Planet.us"
-],
-"PRIME| MOVIESPHERE BY LIONSGATE ᴿᴬᵂ": [
-"PRIME| MOVIESPHERE BY LIONSGATE ᴿᴬᵂ",
-"talkfree-us",
-"e1192d17771c5a059930192d439957ee.Roku"
-],
-"PRIME| NARUTO ᴿᴬᵂ": [
-"PRIME| NARUTO ᴿᴬᵂ",
-"talkfree-us",
-"222085.SamsungTVPlus"
 ],
 "PRIME| STRONGMAN CHAMPIONS LEAGUE ᴿᴬᵂ": [
 "PRIME| STRONGMAN CHAMPIONS LEAGUE ᴿᴬᵂ",
@@ -3059,515 +1009,15 @@
 "origem",
 "Terra.Mater.Wild.us"
 ],
-"DE| CLIPMYHORSE.TV HD": [
-"DE| CLIPMYHORSE.TV HD",
-"ww-de",
-"ch_7cq1pgkek6"
-],
-"DE| MS GOLF 1 HD": [
-"DE| MS GOLF 1 HD",
-"ww-de",
-"ch_kndgrs8kzn"
-],
-"DE| MS GOLF 2 HD": [
-"DE| MS GOLF 2 HD",
-"ww-de",
-"ch_h39h2myqa9"
-],
-"DE| RED BULL TV ᴴᴰ": [
-"DE| RED BULL TV ᴴᴰ",
-"zt-de",
-"red_bull_tv_dach_int"
-],
-"DE| RED BULL TV SD": [
-"DE| RED BULL TV SD",
-"zt-de",
-"red_bull_tv_dach_int"
-],
-"DE| RED BULL TV ᴿᴬᵂ": [
-"DE| RED BULL TV ᴿᴬᵂ",
-"zt-de",
-"red_bull_tv_dach_int"
-],
-"SW| M6 HD SUISSE": [
-"SW| M6 HD SUISSE",
-"zt-ch",
-"m6-suisse"
-],
 "SW| SWR TV HD": [
 "SW| SWR TV HD",
 "origem",
 "SWR.ch"
 ],
-"AUS| KRONE HIT TV FHD": [
-"AUS| KRONE HIT TV FHD",
-"zt-at",
-"kronehit_tv_at"
-],
-"AT| ARCADIA WORLD HD": [
-"AT| ARCADIA WORLD HD",
-"ww-at",
-"ch_qr3dezy5dn"
-],
-"AT| BLOOMBERG TV": [
-"AT| BLOOMBERG TV",
-"zt-at",
-"bloomberg-europe"
-],
-"AT| K19": [
-"AT| K19",
-"ww-at",
-"ch_qza0bwf3t9"
-],
-"KroneTV.at": [
-"AT| KRONE.TV",
-"zt-at",
-"krone_tv_at"
-],
-"KT1.at": [
-"AT| KT 1",
-"ww-at",
-"ch_qfgdq8zk4w"
-],
-"AT| LAOLA1.TV HD": [
-"AT| LAOLA1.TV HD",
-"ww-at",
-"ch_dt7m57zbef"
-],
-"AT| MAGENTA HD": [
-"AT| MAGENTA HD",
-"ww-at",
-"ch_51pd3rh5xq"
-],
-"AT| ORF 2 BURGENLAND HD": [
-"AT| ORF 2 BURGENLAND HD",
-"zt-at",
-"orf2_burgenland_at"
-],
-"AT| ORF 2 EUROPE": [
-"AT| ORF 2 EUROPE",
-"ww-at",
-"ch_cyh0mypevg"
-],
-"AT| ORF 2 KÄRNTEN HD": [
-"AT| ORF 2 KÄRNTEN HD",
-"zt-at",
-"orf2_kaernten_at"
-],
-"AT| ORF 2 NÖ HD": [
-"AT| ORF 2 NÖ HD",
-"ww-at",
-"ch_1dvr53fvd0"
-],
-"AT| ORF 2 OBERÖSTERREICH HD": [
-"AT| ORF 2 OBERÖSTERREICH HD",
-"zt-at",
-"orf2_oberoesterreich_at"
-],
-"AT| ORF 2 SALZBURG HD": [
-"AT| ORF 2 SALZBURG HD",
-"zt-at",
-"orf2_salzburg_at"
-],
-"AT| ORF 2 STEIERMARK HD": [
-"AT| ORF 2 STEIERMARK HD",
-"zt-at",
-"orf2_steiermark_at"
-],
-"AT| ORF 2 TIROL HD": [
-"AT| ORF 2 TIROL HD",
-"zt-at",
-"orf2_tirol_at"
-],
-"AT| ORF 2 VORARLBERG HD": [
-"AT| ORF 2 VORARLBERG HD",
-"zt-at",
-"orf2vorarlberg"
-],
-"AT| ORF 2 WIEN HD": [
-"AT| ORF 2 WIEN HD",
-"ww-at",
-"ch_nn5t980n9z"
-],
-"AT| QVC STYLE": [
-"AT| QVC STYLE",
-"zt-at",
-"qvc_beauty_de"
-],
-"R9.at": [
-"AT| R9 HD",
-"zt-at",
-"r9_at"
-],
-"AT| RAI 2": [
-"AT| RAI 2",
-"zt-at",
-"rai2_int_it"
-],
-"AT| RAI 3": [
-"AT| RAI 3",
-"zt-at",
-"rai3_int_it"
-],
-"AT| SIXX AUSTRIA": [
-"AT| SIXX AUSTRIA",
-"ww-at",
-"ch_6s5q9a68ev"
-],
-"AT| SIXX AUSTRIA HD": [
-"AT| SIXX AUSTRIA HD",
-"ww-at",
-"ch_6s5q9a68ev"
-],
-"AT| SRF INFO HD": [
-"AT| SRF INFO HD",
-"zt-at",
-"sf-info-intl"
-],
-"AT| STREAMSTER.TV": [
-"AT| STREAMSTER.TV",
-"zt-at",
-"streamster_tv_at"
-],
-"AT| WNTV HD": [
-"AT| WNTV HD",
-"ww-at",
-"ch_j1hhwp4rkm"
-],
-"JOYN| ORF 2 BURGENLAND ᴿᴬᵂ": [
-"JOYN| ORF 2 BURGENLAND ᴿᴬᵂ",
-"zt-at",
-"orf2_burgenland_at"
-],
-"JOYN| ORF 2 KÄRNTEN ᴿᴬᵂ": [
-"JOYN| ORF 2 KÄRNTEN ᴿᴬᵂ",
-"zt-at",
-"orf2_kaernten_at"
-],
-"JOYN| ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ": [
-"JOYN| ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ",
-"zt-at",
-"orf2_niederoesterreich_at"
-],
-"JOYN| ORF 2 OBERÖSTERREICH ᴿᴬᵂ": [
-"JOYN| ORF 2 OBERÖSTERREICH ᴿᴬᵂ",
-"zt-at",
-"orf2_oberoesterreich_at"
-],
-"JOYN| ORF 2 SALZBURG ᴿᴬᵂ": [
-"JOYN| ORF 2 SALZBURG ᴿᴬᵂ",
-"zt-at",
-"orf2_salzburg_at"
-],
-"JOYN| ORF 2 STEIERMARK ᴿᴬᵂ": [
-"JOYN| ORF 2 STEIERMARK ᴿᴬᵂ",
-"zt-at",
-"orf2_steiermark_at"
-],
-"JOYN| ORF 2 TIROL ᴿᴬᵂ": [
-"JOYN| ORF 2 TIROL ᴿᴬᵂ",
-"zt-at",
-"orf2_tirol_at"
-],
-"JOYN| ORF 2 VORARLBERG ᴿᴬᵂ": [
-"JOYN| ORF 2 VORARLBERG ᴿᴬᵂ",
-"zt-at",
-"orf2vorarlberg"
-],
-"JOYN| BBC EARTH ᴿᴬᵂ": [
-"JOYN| BBC EARTH ᴿᴬᵂ",
-"zt-at",
-"bbc_earth_de"
-],
-"JOYN| BBC HISTORY ᴿᴬᵂ": [
-"JOYN| BBC HISTORY ᴿᴬᵂ",
-"zt-at",
-"bbc_history_de"
-],
-"JOYN| BBC LIFESTYLE ᴿᴬᵂ": [
-"JOYN| BBC LIFESTYLE ᴿᴬᵂ",
-"zt-at",
-"bbc_lifestyle_de"
-],
-"JOYN| BBC SERIES ᴿᴬᵂ": [
-"JOYN| BBC SERIES ᴿᴬᵂ",
-"zt-at",
-"bbc_series_de"
-],
-"JOYN| CURIOSITY NOW ᴿᴬᵂ": [
-"JOYN| CURIOSITY NOW ᴿᴬᵂ",
-"zt-at",
-"curiosity_now_de"
-],
-"JOYN| DAZN FAST ᴿᴬᵂ": [
-"JOYN| DAZN FAST ᴿᴬᵂ",
-"zt-at",
-"dazn_fast_de"
-],
-"JOYN| DAZN RISE ᴿᴬᵂ": [
-"JOYN| DAZN RISE ᴿᴬᵂ",
-"zt-at",
-"dazn_rise_de"
-],
-"JOYN| DEFA TV ᴿᴬᵂ": [
-"JOYN| DEFA TV ᴿᴬᵂ",
-"zt-at",
-"defa_tv_de"
-],
-"JOYN| FILMGOLD ᴿᴬᵂ": [
-"JOYN| FILMGOLD ᴿᴬᵂ",
-"zt-at",
-"filmgold_de"
-],
-"JOYN| HIMMLISCHES KINO ᴿᴬᵂ": [
-"JOYN| HIMMLISCHES KINO ᴿᴬᵂ",
-"zt-at",
-"himmlisches_kino_de"
-],
-"JOYN| KRONE.TV ᴿᴬᵂ": [
-"JOYN| KRONE.TV ᴿᴬᵂ",
-"zt-at",
-"krone_tv_at"
-],
-"JOYN| KRONEHIT TV ᴿᴬᵂ": [
-"JOYN| KRONEHIT TV ᴿᴬᵂ",
-"zt-at",
-"kronehit_tv_at"
-],
-"JOYN| LAOLA 1 ᴿᴬᵂ": [
-"JOYN| LAOLA 1 ᴿᴬᵂ",
-"ww-at",
-"ch_dt7m57zbef"
-],
-"JOYN| LT1 ᴿᴬᵂ": [
-"JOYN| LT1 ᴿᴬᵂ",
-"ww-at",
-"ch_dmaysb15q4"
-],
-"JOYN| MOVIEDOME FAMILY ᴿᴬᵂ": [
-"JOYN| MOVIEDOME FAMILY ᴿᴬᵂ",
-"zt-at",
-"moviedome_family_de"
-],
-"JOYN| NARUTO ᴿᴬᵂ": [
-"JOYN| NARUTO ᴿᴬᵂ",
-"zt-at",
-"naruto_de"
-],
-"JOYN| R9 ᴿᴬᵂ": [
-"JOYN| R9 ᴿᴬᵂ",
-"zt-at",
-"r9_at"
-],
-"JOYN| RED BULL TV ᴿᴬᵂ": [
-"JOYN| RED BULL TV ᴿᴬᵂ",
-"zt-at",
-"red_bull_tv_dach_int"
-],
-"JOYN| SPIEGEL TV ᴿᴬᵂ": [
-"JOYN| SPIEGEL TV ᴿᴬᵂ",
-"zt-at",
-"spiegel_tv_de"
-],
-"JOYN| SPIEGEL TV ACTION+CRIME ᴿᴬᵂ": [
-"JOYN| SPIEGEL TV ACTION+CRIME ᴿᴬᵂ",
-"zt-at",
-"spiegel_tv_action_and_crime_de"
-],
-"JOYN| SPIEGEL TV KONFLIKTE ᴿᴬᵂ": [
-"JOYN| SPIEGEL TV KONFLIKTE ᴿᴬᵂ",
-"zt-at",
-"spiegel_tv_konflikte_de"
-],
-"JOYN| STEIERMARK TV ᴿᴬᵂ": [
-"JOYN| STEIERMARK TV ᴿᴬᵂ",
-"zt-at",
-"steiermark_tv_at"
-],
-"JOYN| TALK? NOW! ᴿᴬᵂ": [
-"JOYN| TALK? NOW! ᴿᴬᵂ",
-"zt-at",
-"talk_now_de"
-],
-"JOYN| TERRA MATER WILD ᴿᴬᵂ": [
-"JOYN| TERRA MATER WILD ᴿᴬᵂ",
-"zt-at",
-"terra_mater_wild_de"
-],
-"JOYN| TOP FILME ᴿᴬᵂ": [
-"JOYN| TOP FILME ᴿᴬᵂ",
-"zt-at",
-"top_filme_de"
-],
-"JOYN| TOP SCI-FI ᴿᴬᵂ": [
-"JOYN| TOP SCI-FI ᴿᴬᵂ",
-"zt-at",
-"top_sci_fi_de"
-],
-"JOYN| TOP TRUE CRIME ᴿᴬᵂ": [
-"JOYN| TOP TRUE CRIME ᴿᴬᵂ",
-"zt-at",
-"top_true_crime_de"
-],
-"PLAY+| ORF 2 BURGENLAND ᴿᴬᵂ": [
-"PLAY+| ORF 2 BURGENLAND ᴿᴬᵂ",
-"zt-at",
-"orf2_burgenland_at"
-],
-"PLAY+| ORF 2 KÄRNTEN ᴿᴬᵂ": [
-"PLAY+| ORF 2 KÄRNTEN ᴿᴬᵂ",
-"zt-at",
-"orf2_kaernten_at"
-],
-"PLAY+| ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ": [
-"PLAY+| ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ",
-"zt-at",
-"orf2_niederoesterreich_at"
-],
-"PLAY+| ORF 2 OBERÖSTERREICH ᴿᴬᵂ": [
-"PLAY+| ORF 2 OBERÖSTERREICH ᴿᴬᵂ",
-"zt-at",
-"orf2_oberoesterreich_at"
-],
-"PLAY+| ORF 2 SALZBURG ᴿᴬᵂ": [
-"PLAY+| ORF 2 SALZBURG ᴿᴬᵂ",
-"zt-at",
-"orf2_salzburg_at"
-],
-"PLAY+| ORF 2 STEIERMARK ᴿᴬᵂ": [
-"PLAY+| ORF 2 STEIERMARK ᴿᴬᵂ",
-"zt-at",
-"orf2_steiermark_at"
-],
-"PLAY+| ORF 2 TIROL ᴿᴬᵂ": [
-"PLAY+| ORF 2 TIROL ᴿᴬᵂ",
-"zt-at",
-"orf2_tirol_at"
-],
-"PLAY+| ORF 2 VORARLBERG ᴿᴬᵂ": [
-"PLAY+| ORF 2 VORARLBERG ᴿᴬᵂ",
-"zt-at",
-"orf2vorarlberg"
-],
-"PLAY+| RBB BERLIN ᴿᴬᵂ": [
-"PLAY+| RBB BERLIN ᴿᴬᵂ",
-"zt-at",
-"rbb"
-],
-"PLAY+| RTL UP AUSTRIA ᴿᴬᵂ": [
-"PLAY+| RTL UP AUSTRIA ᴿᴬᵂ",
-"zt-at",
-"rtl_plus_at"
-],
-"PLAY+| RTLZWEI AUSTRIA ᴿᴬᵂ": [
-"PLAY+| RTLZWEI AUSTRIA ᴿᴬᵂ",
-"zt-at",
-"rtl2_austria"
-],
-"PLAY+| SAT.1 AUSTRIA ᴿᴬᵂ": [
-"PLAY+| SAT.1 AUSTRIA ᴿᴬᵂ",
-"ww-at",
-"ch_jj51tg708e"
-],
-"PLAY+| KABEL EINS DOKU AUSTRIA ᴿᴬᵂ": [
-"PLAY+| KABEL EINS DOKU AUSTRIA ᴿᴬᵂ",
-"ww-at",
-"ch_43bnb4hzbz"
-],
-"Biggs.pt": [
-"PT| BIGGS",
-"ww-pt",
-"ch_8a0hs8kphj"
-],
-"PT| BOMSOM TV": [
-"PT| BOMSOM TV",
-"ww-pt",
-"ch_kb01skx601"
-],
-"TV2000.it": [
-"IT| TV2000 UHD",
-"ww-it",
-"ch_9tnab3yvch"
-],
 "Giallo.it": [
 "IT| GIALLO UHD",
-"ww-it",
-"ch_7yfpt57xfs"
-],
-"IT| RAI SCUOLA 4K": [
-"IT| RAI SCUOLA 4K",
-"ww-it",
-"ch_kzaj8g6jds"
-],
-"IT| RAI SCUOLA UHD": [
-"IT| RAI SCUOLA UHD",
-"ww-it",
-"ch_kzaj8g6jds"
-],
-"IT| CLASS TV MODA": [
-"IT| CLASS TV MODA",
-"ww-it",
-"ch_h1qxktkx80"
-],
-"IT| K2": [
-"IT| K2",
-"ww-it",
-"ch_akcq16msgx"
-],
-"IT| FRISBEE": [
-"IT| FRISBEE",
-"ww-it",
-"ch_n4mpcax99q"
-],
-"Tgcom24.it": [
-"IT| TGCOM24",
-"ww-it",
-"ch_3p64ptttmg"
-],
-"IT| MEDIASET ITALIA (NA)": [
-"IT| MEDIASET ITALIA (NA)",
-"ww-it",
-"ch_eg4w291nqt"
-],
-"IT| RAI ITALIA HD (NA)": [
-"IT| RAI ITALIA HD (NA)",
-"ww-it",
-"ch_m0c4jqqk2p"
-],
-"IT| RAI SCUOLA HD": [
-"IT| RAI SCUOLA HD",
-"ww-it",
-"ch_kzaj8g6jds"
-],
-"IT| RAI ITALIA": [
-"IT| RAI ITALIA",
-"ww-it",
-"ch_m0c4jqqk2p"
-],
-"IT| ITALIAN FISHING TV": [
-"IT| ITALIAN FISHING TV",
-"ww-it",
-"ch_v495ac17fx"
-],
-"IT| TOP CALCIO 24": [
-"IT| TOP CALCIO 24",
-"ww-it",
-"ch_d8xwbmh6fx"
-],
-"IT| UNIRESAT HD": [
-"IT| UNIRESAT HD",
-"ww-it",
-"ch_rg1ft3fcqy"
-],
-"IT| PAROLE DI VITA HD": [
-"IT| PAROLE DI VITA HD",
-"ww-it",
-"ch_jjhefhqhny"
-],
-"IT| RADIO MONTE CARLO": [
-"IT| RADIO MONTE CARLO",
-"ww-it",
-"ch_v57crxw05j"
+"origem",
+"Giallo.TV.it"
 ],
 "slam.nl": [
 "NL| SLAM 4K",
@@ -3579,560 +1029,50 @@
 "origem",
 "Horse.&.Country.TV.nl"
 ],
-"NL| BREDANU": [
-"NL| BREDANU",
-"ww-nl",
-"ch_zrv2ra5ygt"
-],
-"NL| SRC TV": [
-"NL| SRC TV",
-"ww-nl",
-"ch_qp0w4e5szs"
-],
-"NL| DTV DEN BOSCH": [
-"NL| DTV DEN BOSCH",
-"ww-nl",
-"ch_5vtmq597me"
-],
-"NL| Omroep West": [
-"NL| Omroep West",
-"ww-nl",
-"ch_k1qfgwy451"
-],
 "T2| RTL TELEVISION ᴿᴬᵂ": [
 "T2| RTL TELEVISION ᴿᴬᵂ",
 "origem",
 "RTL.nl"
-],
-"T2| RTV HORIZON ᴿᴬᵂ": [
-"T2| RTV HORIZON ᴿᴬᵂ",
-"ww-nl",
-"ch_7cf3xqsnr5"
-],
-"T2| RTV PURMEREND ᴿᴬᵂ": [
-"T2| RTV PURMEREND ᴿᴬᵂ",
-"ww-nl",
-"ch_rbkew56msa"
-],
-"T2| 1ACHTERHOEK ᴿᴬᵂ": [
-"T2| 1ACHTERHOEK ᴿᴬᵂ",
-"ww-nl",
-"ch_r6wh45f8m4"
-],
-"T2| 1TWENTE ᴿᴬᵂ": [
-"T2| 1TWENTE ᴿᴬᵂ",
-"ww-nl",
-"ch_0ky5vptryb"
-],
-"T2| ALTENA TV ᴿᴬᵂ": [
-"T2| ALTENA TV ᴿᴬᵂ",
-"ww-nl",
-"ch_p6v4h9vhj1"
-],
-"T2| ATOS ᴿᴬᵂ": [
-"T2| ATOS ᴿᴬᵂ",
-"ww-nl",
-"ch_33n19nffqy"
-],
-"T2| BEEK TV ᴿᴬᵂ": [
-"T2| BEEK TV ᴿᴬᵂ",
-"ww-nl",
-"ch_nt8wtq9dae"
-],
-"T2| CENTRAAL TV ᴿᴬᵂ": [
-"T2| CENTRAAL TV ᴿᴬᵂ",
-"ww-nl",
-"ch_pa1w7aevvb"
 ],
 "T2| CNN TURK ᴿᴬᵂ": [
 "T2| CNN TURK ᴿᴬᵂ",
 "origem",
 "CNN.nl"
 ],
-"T2| DELTA TV ᴿᴬᵂ": [
-"T2| DELTA TV ᴿᴬᵂ",
-"ww-nl",
-"ch_wpfcx7nrs9"
-],
-"T2| EEMLAND 1 ᴿᴬᵂ": [
-"T2| EEMLAND 1 ᴿᴬᵂ",
-"ww-nl",
-"ch_zqpqy8hbk5"
-],
-"T2| GOUWESTAD TV ᴿᴬᵂ": [
-"T2| GOUWESTAD TV ᴿᴬᵂ",
-"ww-nl",
-"ch_v4ae2qyj52"
-],
-"T2| HAAGLANDEN TV ᴿᴬᵂ": [
-"T2| HAAGLANDEN TV ᴿᴬᵂ",
-"ww-nl",
-"ch_jpdd2xzsga"
-],
 "T2| HISTORY CHANNEL ᴿᴬᵂ": [
 "T2| HISTORY CHANNEL ᴿᴬᵂ",
 "origem",
 "HISTORY.nl"
-],
-"T2| HOITV ᴿᴬᵂ": [
-"T2| HOITV ᴿᴬᵂ",
-"ww-nl",
-"ch_ckraj5kvfa"
-],
-"T2| IDEAAL TV ᴿᴬᵂ": [
-"T2| IDEAAL TV ᴿᴬᵂ",
-"ww-nl",
-"ch_72reakw7g0"
-],
-"T2| IJMOND360 TV ᴿᴬᵂ": [
-"T2| IJMOND360 TV ᴿᴬᵂ",
-"ww-nl",
-"ch_kzwvmmw4vm"
-],
-"T2| LANGSTRAAT TV ᴿᴬᵂ": [
-"T2| LANGSTRAAT TV ᴿᴬᵂ",
-"ww-nl",
-"ch_24m832mpy4"
-],
-"T2| LINQ TV ᴿᴬᵂ": [
-"T2| LINQ TV ᴿᴬᵂ",
-"ww-nl",
-"ch_85x17m42r3"
-],
-"T2| LON-TV ᴿᴬᵂ": [
-"T2| LON-TV ᴿᴬᵂ",
-"ww-nl",
-"ch_2c4cjxbwnf"
-],
-"T2| MIDVLIET TV ᴿᴬᵂ": [
-"T2| MIDVLIET TV ᴿᴬᵂ",
-"ww-nl",
-"ch_y3y9ydjfgy"
-],
-"T2| NOOS TV ᴿᴬᵂ": [
-"T2| NOOS TV ᴿᴬᵂ",
-"ww-nl",
-"ch_hb3e1qf399"
-],
-"T2| OMROEP BERG EN DAL ᴿᴬᵂ": [
-"T2| OMROEP BERG EN DAL ᴿᴬᵂ",
-"ww-nl",
-"ch_9b5q6cdqz5"
-],
-"T2| OMROEP DELFT ᴿᴬᵂ": [
-"T2| OMROEP DELFT ᴿᴬᵂ",
-"ww-nl",
-"ch_44c1ske6ck"
-],
-"T2| OMROEP HORST AAN DE MAAS ᴿᴬᵂ": [
-"T2| OMROEP HORST AAN DE MAAS ᴿᴬᵂ",
-"ww-nl",
-"ch_rkkd4n0yrm"
-],
-"T2| OMROEP PEELRAND ᴿᴬᵂ": [
-"T2| OMROEP PEELRAND ᴿᴬᵂ",
-"ww-nl",
-"ch_n689xw8qm5"
-],
-"T2| OMROEP SÚDWEST ᴿᴬᵂ": [
-"T2| OMROEP SÚDWEST ᴿᴬᵂ",
-"ww-nl",
-"ch_cwg2a1paxw"
-],
-"T2| OMROEP ZVL ᴿᴬᵂ": [
-"T2| OMROEP ZVL ᴿᴬᵂ",
-"ww-nl",
-"ch_yj9v47vasg"
-],
-"T2| OOGTV ᴿᴬᵂ": [
-"T2| OOGTV ᴿᴬᵂ",
-"ww-nl",
-"ch_7rjevm7rca"
-],
-"T2| RN7 ᴿᴬᵂ": [
-"T2| RN7 ᴿᴬᵂ",
-"ww-nl",
-"ch_1s2r4kn69z"
-],
-"T2| SIRIS TV ᴿᴬᵂ": [
-"T2| SIRIS TV ᴿᴬᵂ",
-"ww-nl",
-"ch_kbj1gke2ky"
 ],
 "T2| SLAM! ᴿᴬᵂ": [
 "T2| SLAM! ᴿᴬᵂ",
 "origem",
 "SLAM!TV.nl"
 ],
-"T2| SOL2 ᴿᴬᵂ": [
-"T2| SOL2 ᴿᴬᵂ",
-"ww-nl",
-"ch_1efrc73eyw"
-],
-"T2| SRC TV ᴿᴬᵂ": [
-"T2| SRC TV ᴿᴬᵂ",
-"ww-nl",
-"ch_qp0w4e5szs"
-],
-"T2| STUDIO ALPHEN TV ᴿᴬᵂ": [
-"T2| STUDIO ALPHEN TV ᴿᴬᵂ",
-"ww-nl",
-"ch_bekqe1czxk"
-],
-"T2| STUDIO RHEDEN TV ᴿᴬᵂ": [
-"T2| STUDIO RHEDEN TV ᴿᴬᵂ",
-"ww-nl",
-"ch_c2drwfezzv"
-],
-"T2| TWENTE TV ᴿᴬᵂ": [
-"T2| TWENTE TV ᴿᴬᵂ",
-"ww-nl",
-"ch_8f25ctfwra"
-],
-"T2| ZO!34 ᴿᴬᵂ": [
-"T2| ZO!34 ᴿᴬᵂ",
-"ww-nl",
-"ch_ak3g8fe5e9"
-],
 "BE| NEWSMAX ᴿᴬᵂ": [
 "BE| NEWSMAX ᴿᴬᵂ",
 "origem",
 "Newsmax.TV.HD.be"
-],
-"BE| PLAY CRIME FHD": [
-"BE| PLAY CRIME FHD",
-"ww-be",
-"ch_yw625bb29g"
-],
-"BE| PLAY 4 FHD": [
-"BE| PLAY 4 FHD",
-"ww-be",
-"ch_d6jcvdrxp5"
-],
-"BE| PLAY 5 FHD": [
-"BE| PLAY 5 FHD",
-"ww-be",
-"ch_epkj823xvy"
-],
-"BE| VTM LIFE FHD": [
-"BE| VTM LIFE FHD",
-"ww-be",
-"ch_y9pfg3a383"
-],
-"BE| PLAYMORE CINEMA": [
-"BE| PLAYMORE CINEMA",
-"ww-be",
-"ch_qmdtnf6h6v"
-],
-"BE| PLAYMORE BLACK FHD": [
-"BE| PLAYMORE BLACK FHD",
-"ww-be",
-"ch_v8asb79qy7"
-],
-"BE| PLAYMORE KICKS FHD": [
-"BE| PLAYMORE KICKS FHD",
-"ww-be",
-"ch_h1bkry4res"
-],
-"BE| PLAY MORE CINEMA": [
-"BE| PLAY MORE CINEMA",
-"ww-be",
-"ch_qmdtnf6h6v"
-],
-"BE| PLAY CRIME": [
-"BE| PLAY CRIME",
-"ww-be",
-"ch_yw625bb29g"
-],
-"BE| PLAY MORE KICKS": [
-"BE| PLAY MORE KICKS",
-"ww-be",
-"ch_h1bkry4res"
-],
-"BE| VTM LIFE": [
-"BE| VTM LIFE",
-"ww-be",
-"ch_y9pfg3a383"
-],
-"BE| VTM LIFE HD": [
-"BE| VTM LIFE HD",
-"ww-be",
-"ch_y9pfg3a383"
-],
-"KanaalZ.be": [
-"BE| KANAAL Z HD",
-"ww-be",
-"ch_adbjt51xas"
-],
-"TVLimburg.be": [
-"BE| TV LIMBURG HD",
-"ww-be",
-"ch_4c91fcejfg"
 ],
 "BE| ECLIPS (VLAANDEREN)": [
 "BE| ECLIPS (VLAANDEREN)",
 "origem",
 "Eclips.TV.be"
 ],
-"BE| Radio 1": [
-"BE| Radio 1",
-"ww-be",
-"ch_ft9ygftqzf"
-],
-"BE| MENT TV": [
-"BE| MENT TV",
-"ww-be",
-"ch_j58n8w21jg"
-],
-"MentTV.be": [
-"BE| MENT TV",
-"ww-be",
-"ch_j58n8w21jg"
-],
-"PlaySports1.be": [
-"BE| PLAY SPORTS 1 HD",
-"ww-be",
-"ch_8ddgn2r9yq"
-],
-"PlaySports2.be": [
-"BE| PLAY SPORTS 2 HD",
-"ww-be",
-"ch_621m2rcedf"
-],
-"PlaySports3.be": [
-"BE| PLAY SPORTS 3 HD",
-"ww-be",
-"ch_9ar7j8ervb"
-],
-"PlaySports4.be": [
-"BE| PLAY SPORTS 4 HD",
-"ww-be",
-"ch_89bfkzkpsg"
-],
-"PlaySportsGolf.be": [
-"BE| PLAY SPORTS GOLF HD",
-"ww-be",
-"ch_v3mc0f1w1v"
-],
-"BE| PLAY SPORTS 1 HEVC": [
-"BE| PLAY SPORTS 1 HEVC",
-"ww-be",
-"ch_8ddgn2r9yq"
-],
-"BE| PLAY SPORTS 2 HEVC": [
-"BE| PLAY SPORTS 2 HEVC",
-"ww-be",
-"ch_621m2rcedf"
-],
-"BE| PLAY SPORTS 3 HEVC": [
-"BE| PLAY SPORTS 3 HEVC",
-"ww-be",
-"ch_9ar7j8ervb"
-],
-"BelRTL.be": [
-"BE| BEL RTL",
-"ww-be",
-"ch_zfn18fr3rr"
-],
-"BE| MATELE HD": [
-"BE| MATELE HD",
-"ww-be",
-"ch_drk6skfsvt"
-],
-"BX1.be": [
-"BE| TELE BRUXELLERS",
-"ww-be",
-"ch_an8aah2kx6"
-],
-"BE| RADIO CONTACT": [
-"BE| RADIO CONTACT",
-"ww-be",
-"ch_m3ryrxvb2f"
-],
-"TipikVision.be": [
-"BE| TIPIK VISION HD",
-"ww-be",
-"ch_ncrgq6xj12"
-],
-"BE| BRUZZ HD": [
-"BE| BRUZZ HD",
-"ww-be",
-"ch_gr6n4tb61y"
-],
-"ContactVision.be": [
-"BE| ACTV HD",
-"ww-be",
-"ch_vev4a4e0gq"
-],
-"NoTele.be": [
-"BE| NOTELE HD",
-"ww-be",
-"ch_abawwqekwd"
-],
-"TeleSambre.be": [
-"BE| TELE SAMBRE HD",
-"ww-be",
-"ch_e37fphm9ze"
-],
-"TVCom.be": [
-"BE| TVCOM HD",
-"ww-be",
-"ch_s7j139tdxe"
-],
-"BE| VEDIA HD": [
-"BE| VEDIA HD",
-"ww-be",
-"ch_zrw2mewav9"
-],
-"BE| CANAL Z HD": [
-"BE| CANAL Z HD",
-"ww-be",
-"ch_cf79fbprnn"
-],
-"BE| PLATTELANDS TV": [
-"BE| PLATTELANDS TV",
-"ww-be",
-"ch_y17rvr4tay"
-],
-"VlaamsParlementTV.be": [
-"BE| VLAAMS PARLEMENT TV",
-"ww-be",
-"ch_4wddxe18md"
-],
 "HorseCountryTV.nl": [
 "BE| HORSE & COUNTRY",
 "origem",
 "Horse.&.Country.TV.be"
-],
-"BE| BRUZZ FHD": [
-"BE| BRUZZ FHD",
-"ww-be",
-"ch_gr6n4tb61y"
-],
-"BE| CANAL Z FHD": [
-"BE| CANAL Z FHD",
-"ww-be",
-"ch_cf79fbprnn"
-],
-"BE| ACTV FHD": [
-"BE| ACTV FHD",
-"ww-be",
-"ch_vev4a4e0gq"
-],
-"BE| TELEMB FHD": [
-"BE| TELEMB FHD",
-"ww-be",
-"ch_2m3qpyz8c6"
-],
-"BE| RTL DISTRICT": [
-"BE| RTL DISTRICT",
-"ww-be",
-"ch_33wgm2j0x9"
-],
-"BE| CANAL Z ᴿᴬᵂ": [
-"BE| CANAL Z ᴿᴬᵂ",
-"ww-be",
-"ch_cf79fbprnn"
-],
-"BBC3CBBC.uk": [
-"UK| BBC 3 / CBBC HEVC",
-"ww-uk",
-"ch_41avxr2td6"
 ],
 "UK| ALIBI FHD": [
 "UK| ALIBI FHD",
 "origem",
 "U.and.alibi.HD.uk"
 ],
-"UK| THATS TV": [
-"UK| THATS TV",
-"ww-uk",
-"ch_p34ardtjc1"
-],
-"UK| HOBBY MAKER": [
-"UK| HOBBY MAKER",
-"rv-sky.uk",
-"HobbyMaker.uk@HD"
-],
-"UK| ITV1 BORDER SCOTLAND FHD": [
-"UK| ITV1 BORDER SCOTLAND FHD",
-"rv-sky.uk",
-"ITV1.uk@BorderScotlandHD"
-],
-"UK| ITV1 LONDON FHD": [
-"UK| ITV1 LONDON FHD",
-"rv-sky.uk",
-"ITV1.uk@LondonHD"
-],
-"LocalTVTyneAndWear.uk": [
-"UK| ITV 1 TYNE TEES FHD",
-"ww-uk",
-"ch_1sfhhdjeq8"
-],
-"ITVGranada.uk": [
-"UK| ITV 1 Granada FHD",
-"rv-sky.uk",
-"ITV1.uk@GranadaHD"
-],
-"UK| BBC 4": [
-"UK| BBC 4",
-"ww-uk",
-"ch_3p9mz0zb9f"
-],
-"UK| BBC ONE EAST MIDLANDS": [
-"UK| BBC ONE EAST MIDLANDS",
-"rv-sky.uk",
-"BBCOne.uk@EastMidlandsHD"
-],
-"UK| BBC ONE NORTH WEST": [
-"UK| BBC ONE NORTH WEST",
-"ww-uk",
-"ch_azk43zvtt2"
-],
-"BBCOneScotland.uk": [
-"UK| BBC ONE SCOTLAND HD",
-"rv-virgin-media.uk",
-"BBCOne.uk@ScotlandHD"
-],
-"UK| BBC ONE SCOTLAND HEVC": [
-"UK| BBC ONE SCOTLAND HEVC",
-"rv-virgin-media.uk",
-"BBCOne.uk@ScotlandHD"
-],
-"UK| BBC ONE WEST MIDLANDS": [
-"UK| BBC ONE WEST MIDLANDS",
-"ww-uk",
-"ch_zjw4qws2kx"
-],
-"UK| BBC ONE LONDON": [
-"UK| BBC ONE LONDON",
-"rv-virgin-media.uk",
-"BBCOne.uk@LondonHD"
-],
 "UK| RADIO PANJAB": [
 "UK| RADIO PANJAB",
 "origem",
 "Panjab.Radio.uk"
-],
-"UK| TIMES RADIO": [
-"UK| TIMES RADIO",
-"rv-sky.uk",
-"GB#1005"
-],
-"UK| RTE 1 HEVC FHD": [
-"UK| RTE 1 HEVC FHD",
-"rv-sky.uk",
-"RTEOne.ie@HD"
-],
-"UK| VIRGIN 1 HEVC FHD": [
-"UK| VIRGIN 1 HEVC FHD",
-"rv-sky.uk",
-"VirginMediaOne.ie@HD"
-],
-"UK| VIRGIN 2 HEVC FHD": [
-"UK| VIRGIN 2 HEVC FHD",
-"rv-sky.uk",
-"VirginMediaTwo.ie@HD"
 ],
 "UK| ALIBI HEVC HD": [
 "UK| ALIBI HEVC HD",
@@ -4159,205 +1099,30 @@
 "origem",
 "U.and.Eden.uk"
 ],
-"UK| GEMS TV": [
-"UK| GEMS TV",
-"rv-virgin-media.uk",
-"GemsTV.uk@SD"
-],
 "UK| HORROR CHANNEL": [
 "UK| HORROR CHANNEL",
 "origem",
 "Legend.uk"
-],
-"UK| SKY MAX": [
-"UK| SKY MAX",
-"rv-virgin-media.uk",
-"SkyMax.uk@HD"
-],
-"UK| THAT'S TV": [
-"UK| THAT'S TV",
-"ww-uk",
-"ch_p34ardtjc1"
 ],
 "UK| YESTERDAY": [
 "UK| YESTERDAY",
 "origem",
 "U.and.YESTERDAY.uk"
 ],
-"UK| IDEAL WORLD": [
-"UK| IDEAL WORLD",
-"rv-sky.uk",
-"IdealWorldTV.uk@HD"
-],
-"UK| IDEAL WORLD FHD": [
-"UK| IDEAL WORLD FHD",
-"rv-sky.uk",
-"IdealWorldTV.uk@HD"
-],
-"UK| IDEAL WORLD HD": [
-"UK| IDEAL WORLD HD",
-"rv-sky.uk",
-"IdealWorldTV.uk@HD"
-],
 "UK| W HD": [
 "UK| W HD",
 "origem",
 "U.and.W.HD.uk"
-],
-"UK| BBC ONE YORKSHIRE": [
-"UK| BBC ONE YORKSHIRE",
-"ww-uk",
-"ch_129t0crvzw"
-],
-"BBCOneNorthernIreland.uk": [
-"UK| BBC ONE NORTHERN IRELAND FHD",
-"ww-uk",
-"ch_ndvfxsq4v6"
-],
-"UK| CARTOON NETWORK +1": [
-"UK| CARTOON NETWORK +1",
-"rv-virgin-media.uk",
-"CartoonNetwork.uk@Plus1"
-],
-"UK| SKY CINEMA ACTION FHD": [
-"UK| SKY CINEMA ACTION FHD",
-"ww-uk",
-"ch_kz1eebdrcm"
-],
-"UK| SKY CINEMA FAMILY FHD": [
-"UK| SKY CINEMA FAMILY FHD",
-"ww-uk",
-"ch_y1qqpqm0fj"
-],
-"UK| SKY CINEMA DRAMA FHD": [
-"UK| SKY CINEMA DRAMA FHD",
-"ww-uk",
-"ch_rd9x9zqwd9"
-],
-"UK| SKY CINEMA GREATS FHD": [
-"UK| SKY CINEMA GREATS FHD",
-"ww-uk",
-"ch_2b5mcz2v89"
-],
-"UK| SKY CINEMA FAMILY HD": [
-"UK| SKY CINEMA FAMILY HD",
-"ww-uk",
-"ch_y1qqpqm0fj"
-],
-"SkyCinemaDrama.uk": [
-"UK| SKY CINEMA DRAMA HD",
-"ww-uk",
-"ch_rd9x9zqwd9"
-],
-"SkyCinemaGreats.uk": [
-"UK| SKY CINEMA GREATS HD",
-"ww-uk",
-"ch_2b5mcz2v89"
-],
-"UK| SKY CINEMA PREMIERE HD": [
-"UK| SKY CINEMA PREMIERE HD",
-"rv-sky.uk",
-"SkyCinemaPremiere.uk@HD"
-],
-"UK| SKY CINEMA THRILLER HD": [
-"UK| SKY CINEMA THRILLER HD",
-"ww-uk",
-"ch_6tx3ep20bd"
 ],
 "UK| GREAT TV CHANNEL +1": [
 "UK| GREAT TV CHANNEL +1",
 "origem",
 "GREAT!.tv+1.uk"
 ],
-"UK| HORROR XTRA": [
-"UK| HORROR XTRA",
-"ww-uk",
-"ch_qgxwke09dp"
-],
-"UK| SKY CINEMA ACTION": [
-"UK| SKY CINEMA ACTION",
-"ww-uk",
-"ch_kz1eebdrcm"
-],
-"UK| SKY CINEMA DRAMA": [
-"UK| SKY CINEMA DRAMA",
-"ww-uk",
-"ch_rd9x9zqwd9"
-],
-"UK| SKY CINEMA PREMIERE": [
-"UK| SKY CINEMA PREMIERE",
-"rv-sky.uk",
-"SkyCinemaPremiere.uk@HD"
-],
 "UK| SONY CHANNEL": [
 "UK| SONY CHANNEL",
 "origem",
 "SONY.TV.HD.uk"
-],
-"UK| SKY CINEMA ACTION HEVC FHD": [
-"UK| SKY CINEMA ACTION HEVC FHD",
-"ww-uk",
-"ch_kz1eebdrcm"
-],
-"UK| SKY CINEMA ACTION HEVC HD": [
-"UK| SKY CINEMA ACTION HEVC HD",
-"ww-uk",
-"ch_kz1eebdrcm"
-],
-"UK| SKY CINEMA FAMILY HEVC FHD": [
-"UK| SKY CINEMA FAMILY HEVC FHD",
-"ww-uk",
-"ch_y1qqpqm0fj"
-],
-"UK| SKY CINEMA FAMILY HEVC HD": [
-"UK| SKY CINEMA FAMILY HEVC HD",
-"ww-uk",
-"ch_y1qqpqm0fj"
-],
-"UK| SKY CINEMA GREATS HEVC FHD": [
-"UK| SKY CINEMA GREATS HEVC FHD",
-"ww-uk",
-"ch_2b5mcz2v89"
-],
-"UK| SKY CINEMA SCIFI/HORROR HEVC FHD": [
-"UK| SKY CINEMA SCIFI/HORROR HEVC FHD",
-"rv-sky.uk",
-"SkyCinemaSciFiHorror.uk@HD"
-],
-"UK| SKY CINEMA SCIFI/HORROR HEVC HD": [
-"UK| SKY CINEMA SCIFI/HORROR HEVC HD",
-"rv-sky.uk",
-"SkyCinemaSciFiHorror.uk@HD"
-],
-"UK| SKY CINEMA THRILLER HEVC FHD": [
-"UK| SKY CINEMA THRILLER HEVC FHD",
-"ww-uk",
-"ch_6tx3ep20bd"
-],
-"UK| SKY CINEMA THRILLER HEVC HD": [
-"UK| SKY CINEMA THRILLER HEVC HD",
-"ww-uk",
-"ch_6tx3ep20bd"
-],
-"UK| ITV BE ᴴᴰ": [
-"UK| ITV BE ᴴᴰ",
-"rv-virgin-media.uk",
-"ITVBe.uk@HD"
-],
-"UK| DAZN 1 HD": [
-"UK| DAZN 1 HD",
-"ww-uk",
-"ch_evndnxgqyd"
-],
-"PRIME| I SURVIVED... ᴿᴬᵂ": [
-"PRIME| I SURVIVED... ᴿᴬᵂ",
-"talkfree-us",
-"USBD1700008H9.SamsungTVPlus"
-],
-"PRIME| MR BEAN ANIMATED ᴿᴬᵂ": [
-"PRIME| MR BEAN ANIMATED ᴿᴬᵂ",
-"talkfree-us",
-"US170002608.SamsungTVPlus"
 ],
 "UK-NOWTV| ALIBI HD": [
 "UK-NOWTV| ALIBI HD",
@@ -4368,56 +1133,6 @@
 "UK-NOWTV| ALIBI SD",
 "origem",
 "U.and.alibi.HD.uk"
-],
-"UK-NOWTV| SKYANIMATION FHD": [
-"UK-NOWTV| SKYANIMATION FHD",
-"rv-sky.uk",
-"SkyCinemaSelect.uk@SD"
-],
-"UK-NOWTV| SKYANIMATION HD": [
-"UK-NOWTV| SKYANIMATION HD",
-"rv-sky.uk",
-"SkyCinemaSelect.uk@SD"
-],
-"UK-NOWTV| SKY CINEMA PREMIERE FHD": [
-"UK-NOWTV| SKY CINEMA PREMIERE FHD",
-"rv-sky.uk",
-"SkyCinemaPremiere.uk@HD"
-],
-"UK-NOWTV| SKY CINEMA PREMIERE HD": [
-"UK-NOWTV| SKY CINEMA PREMIERE HD",
-"rv-sky.uk",
-"SkyCinemaPremiere.uk@HD"
-],
-"UK-NOWTV| SKY MAX FHD": [
-"UK-NOWTV| SKY MAX FHD",
-"rv-virgin-media.uk",
-"SkyMax.uk@HD"
-],
-"UK-NOWTV| SKY MAX HD": [
-"UK-NOWTV| SKY MAX HD",
-"rv-virgin-media.uk",
-"SkyMax.uk@HD"
-],
-"PL-VIP| POLSAT NEWS POLITYKA RAW": [
-"PL-VIP| POLSAT NEWS POLITYKA RAW",
-"ww-pl",
-"ch_618jb6gxss"
-],
-"PL-VIP| POLSAT SPORT 2 RAW": [
-"PL-VIP| POLSAT SPORT 2 RAW",
-"ww-pl",
-"ch_yhe0vnvz5c"
-],
-"PL-VIP| POLSAT SPORT 3 RAW": [
-"PL-VIP| POLSAT SPORT 3 RAW",
-"ww-pl",
-"ch_ez84nt77c4"
-],
-"PL-VIP| CANAL+ NOW RAW": [
-"PL-VIP| CANAL+ NOW RAW",
-"ww-pl",
-"ch_m10yk44ycd"
 ],
 "PL-VIP| AMC POLSKA RAW": [
 "PL-VIP| AMC POLSKA RAW",
@@ -4444,40 +1159,10 @@
 "origem",
 "Warner.TV.HD.pl"
 ],
-"PL| DOMO+ HD (NA)": [
-"PL| DOMO+ HD (NA)",
-"ww-pl",
-"ch_p8v144h56e"
-],
-"PL| CANAL+ NOW HD (NA)": [
-"PL| CANAL+ NOW HD (NA)",
-"ww-pl",
-"ch_m10yk44ycd"
-],
-"PL| KUCHNIA+ HD (NA)": [
-"PL| KUCHNIA+ HD (NA)",
-"ww-pl",
-"ch_k72crfrz5a"
-],
-"PL| PULS HD": [
-"PL| PULS HD",
-"ww-pl",
-"ch_sky52dtmvq"
-],
 "PL| EWTN POLSKA": [
 "PL| EWTN POLSKA",
 "origem",
 "EWTN.pl"
-],
-"PL| DOMO+ HD": [
-"PL| DOMO+ HD",
-"ww-pl",
-"ch_p8v144h56e"
-],
-"PL| KUCHNIA+ HD": [
-"PL| KUCHNIA+ HD",
-"ww-pl",
-"ch_k72crfrz5a"
 ],
 "PL| TRWAM TV": [
 "PL| TRWAM TV",
@@ -4494,70 +1179,10 @@
 "origem",
 "Comedy.Central.HD.pl"
 ],
-"PL| FILMBOX+ ONE FHD": [
-"PL| FILMBOX+ ONE FHD",
-"ww-pl",
-"ch_0abaqppfsr"
-],
-"PL| FILMBOX+ ONE HD": [
-"PL| FILMBOX+ ONE HD",
-"ww-pl",
-"ch_0abaqppfsr"
-],
 "PL| NICK JR POLSKA": [
 "PL| NICK JR POLSKA",
 "origem",
 "Nick.Jr..HD.pl"
-],
-"PL| POLSAT X": [
-"PL| POLSAT X",
-"ww-pl",
-"ch_mbh36dxn4j"
-],
-"PL| TVP HISTORIA 2 HD": [
-"PL| TVP HISTORIA 2 HD",
-"ww-pl",
-"ch_yqhqgb567v"
-],
-"PL| CANAL+ 360 FHD": [
-"PL| CANAL+ 360 FHD",
-"ww-pl",
-"ch_qnaayy1b34"
-],
-"Canal+ 360": [
-"PL| CANAL+ 360 HD",
-"ww-pl",
-"ch_qnaayy1b34"
-],
-"PL| CANAL+ NOW FHD": [
-"PL| CANAL+ NOW FHD",
-"ww-pl",
-"ch_m10yk44ycd"
-],
-"PL| CANAL+ NOW HD": [
-"PL| CANAL+ NOW HD",
-"ww-pl",
-"ch_m10yk44ycd"
-],
-"PL| POLSAT SPORT 2 FHD": [
-"PL| POLSAT SPORT 2 FHD",
-"ww-pl",
-"ch_yhe0vnvz5c"
-],
-"Polsat Sport 2": [
-"PL| POLSAT SPORT 2 HD",
-"ww-pl",
-"ch_yhe0vnvz5c"
-],
-"PL| POLSAT SPORT 3 FHD": [
-"PL| POLSAT SPORT 3 FHD",
-"ww-pl",
-"ch_ez84nt77c4"
-],
-"Polsat Sport 3": [
-"PL| POLSAT SPORT 3 HD",
-"ww-pl",
-"ch_ez84nt77c4"
 ],
 "GR|  ERT NEWS": [
 "GR|  ERT NEWS",
@@ -4659,11 +1284,6 @@
 "origem",
 "ΛΥΧΝΟΣ.gr"
 ],
-"GR| IONIAN CHANNEL": [
-"GR| IONIAN CHANNEL",
-"gr-gr",
-"ionian.gr-pz6"
-],
 "GR| EXTRA CHANNEL": [
 "GR| EXTRA CHANNEL",
 "origem",
@@ -4698,51 +1318,6 @@
 "GR| ART",
 "origem",
 "ΑΡΤ.gr"
-],
-"GR| ERT SPORTS 1 ᴿᴬᵂ": [
-"GR| ERT SPORTS 1 ᴿᴬᵂ",
-"gr-gr",
-"ertsports1.gr"
-],
-"GR| ERT SPORTS 2 ᴿᴬᵂ": [
-"GR| ERT SPORTS 2 ᴿᴬᵂ",
-"gr-gr",
-"ertsports2.gr"
-],
-"GR| ERT SPORTS 3 ᴿᴬᵂ": [
-"GR| ERT SPORTS 3 ᴿᴬᵂ",
-"gr-gr",
-"ertsports3.gr"
-],
-"GR| MAGENTA SPORT HIGHLIGHTS ᴿᴬᵂ": [
-"GR| MAGENTA SPORT HIGHLIGHTS ᴿᴬᵂ",
-"gr-gr",
-"magentasporthighlights.gr"
-],
-"GR| MAGENTA SPORT HIGHLIGHTS QHD": [
-"GR| MAGENTA SPORT HIGHLIGHTS QHD",
-"gr-gr",
-"magentasporthighlights.gr"
-],
-"GR| ERT SPORTS 1 UHD": [
-"GR| ERT SPORTS 1 UHD",
-"gr-gr",
-"ertsports1.gr"
-],
-"GR| ERT SPORTS 2 UHD": [
-"GR| ERT SPORTS 2 UHD",
-"gr-gr",
-"ertsports2.gr"
-],
-"GR| ERT SPORTS 3 UHD": [
-"GR| ERT SPORTS 3 UHD",
-"gr-gr",
-"ertsports3.gr"
-],
-"GR| ERT SPORTS 3": [
-"GR| ERT SPORTS 3",
-"gr-gr",
-"ertsports3.gr"
 ],
 "MT| PARLIAMENT TV": [
 "MT| PARLIAMENT TV",
@@ -4934,11 +1509,6 @@
 "origem",
 "CNN.International.us2"
 ],
-"GOLD| NAT GEO WILD ᴿᴬᵂ": [
-"GOLD| NAT GEO WILD ᴿᴬᵂ",
-"rv-xfinity.us",
-"National.Geographic.Wild.HD.us2"
-],
 "GOLD| TV1 ᴿᴬᵂ": [
 "GOLD| TV1 ᴿᴬᵂ",
 "origem",
@@ -5019,26 +1589,6 @@
 "origem",
 "TV.Zapad.hr"
 ],
-"HR| HR RADIO ZADAR": [
-"HR| HR RADIO ZADAR",
-"org-hr",
-"RadioZadar.hr"
-],
-"HR| HR RADIO SLJEME": [
-"HR| HR RADIO SLJEME",
-"org-hr",
-"RadioSljeme.hr"
-],
-"HR| HR RADIO RIJEKA": [
-"HR| HR RADIO RIJEKA",
-"org-hr",
-"RadioRijeka.hr"
-],
-"HR| HR RADIO PULA": [
-"HR| HR RADIO PULA",
-"org-hr",
-"RadioPula.hr"
-],
 "HR| DISCOVERY ⱽᴵᴾ ᴿᴬᵂ": [
 "HR| DISCOVERY ⱽᴵᴾ ᴿᴬᵂ",
 "origem",
@@ -5083,11 +1633,6 @@
 "HU| COOL",
 "origem",
 "Cool.TV.hu"
-],
-"InvestigationDiscovery.hu": [
-"HU| DISCOVERY HU",
-"org-hu",
-"DiscoveryChannel.hu"
 ],
 "HU| SPILER2": [
 "HU| SPILER2",
@@ -5163,696 +1708,6 @@
 "BG| TRAVEL TV ⱽᴵᴾ ᴿᴬᵂ",
 "origem",
 "Travel.Channel.bg"
-],
-"RU| OKKO SPORT HD": [
-"RU| OKKO SPORT HD",
-"pw-ru",
-"6698"
-],
-"PervyyKanal.ru": [
-"RU| ПЕРВЫЙ КАНАЛ HD",
-"pw-ru",
-"6379"
-],
-"Russia1.ru": [
-"RU| РОССИЯ 1 HD",
-"pw-ru",
-"587791"
-],
-"NTV.ru": [
-"RU| НТВ HD",
-"pw-ru",
-"422878"
-],
-"RU| НТВ": [
-"RU| НТВ",
-"pw-ru",
-"422878"
-],
-"RU| POBEDA HD": [
-"RU| POBEDA HD",
-"pw-ru",
-"7660"
-],
-"RU| РЕН ТВ": [
-"RU| РЕН ТВ",
-"pw-ru",
-"6295"
-],
-"RU| НТВ МИР": [
-"RU| НТВ МИР",
-"pw-ru",
-"6130"
-],
-"Che.ru": [
-"RU| ЧЕ!",
-"pw-ru",
-"7409"
-],
-"RU| 5 КАНАЛ": [
-"RU| 5 КАНАЛ",
-"pw-ru",
-"573583"
-],
-"RU| ТНТ4": [
-"RU| ТНТ4",
-"pw-ru",
-"5774"
-],
-"RU| ТНТ": [
-"RU| ТНТ",
-"pw-ru",
-"591580"
-],
-"RU| ТНТ HD": [
-"RU| ТНТ HD",
-"pw-ru",
-"591580"
-],
-"Zvezda.ru": [
-"RU| ЗВЕЗДА",
-"pw-ru",
-"569360"
-],
-"RU| TLC": [
-"RU| TLC",
-"pw-ru",
-"591820"
-],
-"RU| TLC HD": [
-"RU| TLC HD",
-"pw-ru",
-"591820"
-],
-"RU| СТС": [
-"RU| СТС",
-"pw-ru",
-"7125"
-],
-"RU| СТС FHD": [
-"RU| СТС FHD",
-"pw-ru",
-"7125"
-],
-"Mir.ru": [
-"RU| МИР HD",
-"pw-ru",
-"7565"
-],
-"RU| ПЯТНИЦА!": [
-"RU| ПЯТНИЦА!",
-"pw-ru",
-"569349"
-],
-"Domashniy.ru": [
-"RU| ДОМАШНИЙ",
-"pw-ru",
-"7334"
-],
-"RU| ZEE TV": [
-"RU| ZEE TV",
-"pw-ru",
-"6471"
-],
-"RU| ИЗВЕСТИЯ HD": [
-"RU| ИЗВЕСТИЯ HD",
-"pw-ru",
-"6766"
-],
-"RU| РБК ТВ": [
-"RU| РБК ТВ",
-"pw-ru",
-"7674"
-],
-"RU| FREEDOM TV": [
-"RU| FREEDOM TV",
-"pw-ru",
-"6377"
-],
-"RU| SERIAL": [
-"RU| SERIAL",
-"pw-ru",
-"574285"
-],
-"NasheNovoyeKino.ru": [
-"RU| НАШЕ НОВОЕ КИНО",
-"pw-ru",
-"7270"
-],
-"LyubimoeKino.ru": [
-"RU| НАШЕ ЛЮБИМОЕ КИНО",
-"pw-ru",
-"6409"
-],
-"DomKino.ru": [
-"RU| ДОМ КИНО",
-"pw-ru",
-"7383"
-],
-"DomKinoPremium.ru": [
-"RU| ДОМ КИНО ПРЕМИУМ HD",
-"pw-ru",
-"6813"
-],
-"RU| DORAMA": [
-"RU| DORAMA",
-"pw-ru",
-"5995"
-],
-"Evrokino.ru": [
-"RU| ЕВРОКИНО",
-"pw-ru",
-"7680"
-],
-"Kinohit.ru": [
-"RU| КИНОХИТ ТВ",
-"pw-ru",
-"6128"
-],
-"Kinokomediya.ru": [
-"RU| КИНОКОМЕДИЯ ТВ",
-"pw-ru",
-"7358"
-],
-"Kinomix.ru": [
-"RU| КИНОМИКС",
-"pw-ru",
-"5996"
-],
-"KinoPremiera.ru": [
-"RU| КИНОПРЕМЬЕРА HD",
-"pw-ru",
-"6864"
-],
-"KinoSvidanie.ru": [
-"RU| КИНОСВИДАНИЕ",
-"pw-ru",
-"5858"
-],
-"KinoTV.ru": [
-"RU| КИНО ТВ",
-"pw-ru",
-"6555"
-],
-"RU| КИНО ТВ": [
-"RU| КИНО ТВ",
-"pw-ru",
-"6555"
-],
-"MuzhskoyeKino.ru": [
-"RU| МУЖСКОЕ КИНО",
-"pw-ru",
-"6320"
-],
-"RU| ИНДИЙСКОЕ КИНО": [
-"RU| ИНДИЙСКОЕ КИНО",
-"pw-ru",
-"5886"
-],
-"RU| РУССКАЯ КОМЕДИЯ": [
-"RU| РУССКАЯ КОМЕДИЯ",
-"pw-ru",
-"7048"
-],
-"RusskijDetectiv.ru": [
-"RU| РУССКИЙ ДЕТЕКТИВ",
-"pw-ru",
-"7179"
-],
-"RU| РУССКИЙ РОМАН": [
-"RU| РУССКИЙ РОМАН",
-"pw-ru",
-"5780"
-],
-"RU| КИНОУЖАС": [
-"RU| КИНОУЖАС",
-"pw-ru",
-"7789"
-],
-"NauticalChannel.ru": [
-"RU| МОРСКОЙ",
-"pw-ru",
-"7429"
-],
-"RU| РУССКИЙ ИЛЛЮЗИОН": [
-"RU| РУССКИЙ ИЛЛЮЗИОН",
-"pw-ru",
-"6114"
-],
-"RU| SHOT TV": [
-"RU| SHOT TV",
-"pw-ru",
-"6233"
-],
-"RU| VIP COMEDY HD": [
-"RU| VIP COMEDY HD",
-"pw-ru",
-"592246"
-],
-"RU| VIP SERIAL": [
-"RU| VIP SERIAL",
-"pw-ru",
-"574285"
-],
-"RU| МИР СЕРИАЛА": [
-"RU| МИР СЕРИАЛА",
-"pw-ru",
-"6612"
-],
-"RU| РУССКИЙ БЕСТСЕЛЛЕР": [
-"RU| РУССКИЙ БЕСТСЕЛЛЕР",
-"pw-ru",
-"6217"
-],
-"Nostalgia.ru": [
-"RU| НОСТАЛЬГИЯ ТВ",
-"pw-ru",
-"7464"
-],
-"BoberTV.ru": [
-"RU| БОБЕР ТВ",
-"pw-ru",
-"7397"
-],
-"RU| ДОКТОР ТВ HD": [
-"RU| ДОКТОР ТВ HD",
-"pw-ru",
-"6526"
-],
-"RU| КТО ЕСТЬ КТО": [
-"RU| КТО ЕСТЬ КТО",
-"pw-ru",
-"6260"
-],
-"RU| BCU ULTRA 4K": [
-"RU| BCU ULTRA 4K",
-"pw-ru",
-"496430"
-],
-"RU| BCU VHS FHD": [
-"RU| BCU VHS FHD",
-"pw-ru",
-"551126"
-],
-"RU| BCU MARVEL FHD": [
-"RU| BCU MARVEL FHD",
-"pw-ru",
-"7338"
-],
-"RU| BCU ACTION FHD": [
-"RU| BCU ACTION FHD",
-"pw-ru",
-"6458"
-],
-"RU| BCU CINEMA FHD": [
-"RU| BCU CINEMA FHD",
-"pw-ru",
-"409419"
-],
-"RU| BCU CINEMA PLUS FHD": [
-"RU| BCU CINEMA PLUS FHD",
-"pw-ru",
-"6632"
-],
-"RU| BCU COMEDY FHD": [
-"RU| BCU COMEDY FHD",
-"pw-ru",
-"5976"
-],
-"RU| BCU FANTASTIC FHD": [
-"RU| BCU FANTASTIC FHD",
-"pw-ru",
-"7785"
-],
-"RU| BCU KIDS+ FHD": [
-"RU| BCU KIDS+ FHD",
-"pw-ru",
-"551139"
-],
-"RU| BCU KINORATING FHD": [
-"RU| BCU KINORATING FHD",
-"pw-ru",
-"551201"
-],
-"RU| BCU MULTSERIAL FHD": [
-"RU| BCU MULTSERIAL FHD",
-"pw-ru",
-"537422"
-],
-"RU| BCU ROMANTIC FHD": [
-"RU| BCU ROMANTIC FHD",
-"pw-ru",
-"7715"
-],
-"RU| BCU RUSSIAN FHD": [
-"RU| BCU RUSSIAN FHD",
-"pw-ru",
-"471268"
-],
-"RU| A HOME OF HBO 2 HD": [
-"RU| A HOME OF HBO 2 HD",
-"pw-ru",
-"569986"
-],
-"TV3.ru": [
-"RU| ТВ3",
-"pw-ru",
-"7657"
-],
-"MatchTV.ru": [
-"RU| МАТЧ ТВ",
-"pw-ru",
-"5755"
-],
-"RU| МАТЧ БОЕЦ ТВ": [
-"RU| МАТЧ БОЕЦ ТВ",
-"pw-ru",
-"6577"
-],
-"MatchBoec.ru": [
-"RU| МАТЧ БОЕЦ ТВ",
-"pw-ru",
-"6577"
-],
-"MatchIgra.ru": [
-"RU| МАТЧ ИГРА HD",
-"pw-ru",
-"6779"
-],
-"MatchFutbol1.ru": [
-"RU| МАТЧ ФУТБОЛ 1",
-"pw-ru",
-"6152"
-],
-"MatchFutbol2.ru": [
-"RU| МАТЧ ФУТБОЛ 2",
-"pw-ru",
-"6150"
-],
-"MatchFutbol3.ru": [
-"RU| МАТЧ ФУТБОЛ 3",
-"pw-ru",
-"6151"
-],
-"MatchArena.ru": [
-"RU| МАТЧ АРЕНА HD",
-"pw-ru",
-"6273"
-],
-"RU| МАTCH TV": [
-"RU| МАTCH TV",
-"pw-ru",
-"5755"
-],
-"RU| M1 GLOBAL": [
-"RU| M1 GLOBAL",
-"pw-ru",
-"7121"
-],
-"ViasatSport.ru": [
-"RU| VIASAT SPORT",
-"pw-ru",
-"585147"
-],
-"RU| БОКС ТВ": [
-"RU| БОКС ТВ",
-"pw-ru",
-"7749"
-],
-"RU| START TV": [
-"RU| START TV",
-"pw-ru",
-"368872"
-],
-"RU| ДЕТСКИЙ": [
-"RU| ДЕТСКИЙ",
-"pw-ru",
-"7431"
-],
-"DetskijMir.ru": [
-"RU| ДЕТСКИЙ МИР",
-"pw-ru",
-"6083"
-],
-"Mult.ru": [
-"RU| МУЛЬТ ТВ",
-"pw-ru",
-"6853"
-],
-"RU| МУЛЬТ И МУЗЫКА ТВ": [
-"RU| МУЛЬТ И МУЗЫКА ТВ",
-"pw-ru",
-"7537"
-],
-"RU| В ГОСТЯХ У СКАЗКИ ТВ": [
-"RU| В ГОСТЯХ У СКАЗКИ ТВ",
-"pw-ru",
-"6757"
-],
-"Boomerang.ru": [
-"RU| BOOMERANG TV",
-"pw-ru",
-"550426"
-],
-"RU| GULLI": [
-"RU| GULLI",
-"pw-ru",
-"5789"
-],
-"RU| 2X2": [
-"RU| 2X2",
-"pw-ru",
-"7103"
-],
-"RU| DISNEY CHANNEL": [
-"RU| DISNEY CHANNEL",
-"pw-ru",
-"131288"
-],
-"RU| DISCOVERY CHANNEL": [
-"RU| DISCOVERY CHANNEL",
-"pw-ru",
-"44135"
-],
-"RU| DISCOVERY CHANNEL HD": [
-"RU| DISCOVERY CHANNEL HD",
-"pw-ru",
-"44135"
-],
-"RU| ДИКАЯ ОХОТА HD": [
-"RU| ДИКАЯ ОХОТА HD",
-"pw-ru",
-"7089"
-],
-"RU| ДИКАЯ РЫБАЛКА HD": [
-"RU| ДИКАЯ РЫБАЛКА HD",
-"pw-ru",
-"7264"
-],
-"Okhotnikrybolov.ru": [
-"RU| ОХОТНИК И РЫБОЛОВ HD",
-"pw-ru",
-"7471"
-],
-"RU| ЕДА HD": [
-"RU| ЕДА HD",
-"pw-ru",
-"7331"
-],
-"Istoriya.ru": [
-"RU| ИСТОРИЯ ТВ",
-"pw-ru",
-"7167"
-],
-"RU| ICONCERTS": [
-"RU| ICONCERTS",
-"pw-ru",
-"7699"
-],
-"RU| ЖИВИ ТВ": [
-"RU| ЖИВИ ТВ",
-"pw-ru",
-"6923"
-],
-"RU| КРИК ТВ": [
-"RU| КРИК ТВ",
-"pw-ru",
-"6518"
-],
-"RU| КУХНЯ ТВ": [
-"RU| КУХНЯ ТВ",
-"pw-ru",
-"6897"
-],
-"KuxnyaTV.ru": [
-"RU| КУХНЯ ТВ",
-"pw-ru",
-"6897"
-],
-"RU| NAT GEO WILD": [
-"RU| NAT GEO WILD",
-"pw-ru",
-"6700"
-],
-"RU| NAT GEO WILD HD": [
-"RU| NAT GEO WILD HD",
-"pw-ru",
-"6700"
-],
-"NastoyashheeStrashnoeTelevidenie.ru": [
-"RU| НСТ ТВ",
-"pw-ru",
-"7274"
-],
-"RU| ОРУЖИЕ ТВ": [
-"RU| ОРУЖИЕ ТВ",
-"pw-ru",
-"7635"
-],
-"ZagorodnayaJizn.ru": [
-"RU| ЗАГОРОДНАЯ ЖИЗНЬ ТВ",
-"pw-ru",
-"6253"
-],
-"ZooTV.ru": [
-"RU| ЗООПАРК ТВ",
-"pw-ru",
-"7817"
-],
-"Domashniyezhivotnye.ru": [
-"RU| ДОМАШНИЕ ЖИВОТНЫЕ ТВ",
-"pw-ru",
-"5783"
-],
-"RU| RETRO TV": [
-"RU| RETRO TV",
-"pw-ru",
-"6998"
-],
-"RU| USADBA TV": [
-"RU| USADBA TV",
-"pw-ru",
-"6374"
-],
-"RU| ДИАЛОГИ О РЫБАЛКЕ": [
-"RU| ДИАЛОГИ О РЫБАЛКЕ",
-"pw-ru",
-"6689"
-],
-"RU| ВОПРОСЫ И ОТВЕТЫ": [
-"RU| ВОПРОСЫ И ОТВЕТЫ",
-"pw-ru",
-"6357"
-],
-"RU| МОЯ ПЛАНЕТА ТВ": [
-"RU| МОЯ ПЛАНЕТА ТВ",
-"pw-ru",
-"6724"
-],
-"RussianMusicbox.ru": [
-"RU| RUSSIAN MUSICBOX",
-"pw-ru",
-"572800"
-],
-"RU| ПЕРВЫЙ МУЗЫКАЛЬНЫЙ HD": [
-"RU| ПЕРВЫЙ МУЗЫКАЛЬНЫЙ HD",
-"pw-ru",
-"5975"
-],
-"RU| MTV": [
-"RU| MTV",
-"pw-ru",
-"493239"
-],
-"RU| MTV LIVE HD": [
-"RU| MTV LIVE HD",
-"pw-ru",
-"559653"
-],
-"MuzykaPervogo.ru": [
-"RU| МУЗЫКА ПЕРВОГО",
-"pw-ru",
-"5852"
-],
-"RU| ЖАРА ТВ HD": [
-"RU| ЖАРА ТВ HD",
-"pw-ru",
-"6812"
-],
-"RU| САНКТ ПЕТЕРБУРГ": [
-"RU| САНКТ ПЕТЕРБУРГ",
-"pw-ru",
-"7019"
-],
-"SovershennoSekretno.ru": [
-"RU| СОВЕРШЕННО СЕКРЕТНО",
-"pw-ru",
-"6538"
-],
-"TVXXI.ru": [
-"RU| TV XXI",
-"pw-ru",
-"7515"
-],
-"RU| РОССИЯ К": [
-"RU| РОССИЯ К",
-"pw-ru",
-"6227"
-],
-"Vremya.ru": [
-"RU| ВРЕМЯ",
-"pw-ru",
-"6916"
-],
-"RU| ДОЖДЬ HD": [
-"RU| ДОЖДЬ HD",
-"pw-ru",
-"6042"
-],
-"RU| ДОЖДЬ ТВ": [
-"RU| ДОЖДЬ ТВ",
-"pw-ru",
-"6042"
-],
-"RU| LIFE HD": [
-"RU| LIFE HD",
-"pw-ru",
-"6092"
-],
-"Mama.ru": [
-"RU| МАМА ТВ",
-"pw-ru",
-"6999"
-],
-"RU| КВН ТВ": [
-"RU| КВН ТВ",
-"pw-ru",
-"6090"
-],
-"RU| ПРИКЛЮЧЕНИЯ HD": [
-"RU| ПРИКЛЮЧЕНИЯ HD",
-"pw-ru",
-"7277"
-],
-"RU| ПРОДВИЖЕНИЕ ТВ": [
-"RU| ПРОДВИЖЕНИЕ ТВ",
-"pw-ru",
-"6370"
-],
-"Telekafe.ru": [
-"RU| ТЕЛЕКАФЕ ТВ",
-"pw-ru",
-"6648"
-],
-"RU| ДОМАШНИЙ +7": [
-"RU| ДОМАШНИЙ +7",
-"pw-ru",
-"6976"
-],
-"RU| СПАС ТВ": [
-"RU| СПАС ТВ",
-"pw-ru",
-"6479"
 ],
 "8Kanal.ru": [
 "UA| 8 КАНАЛ",
@@ -5969,105 +1824,10 @@
 "origem",
 "Wairarapa.TV.(NZ).nz"
 ],
-"NovoTempo.br": [
-"BR| NOVO TEMPO",
-"rv-vivo.br",
-"TV.Novo.Tempo.br"
-],
-"BR| GLOBO SAT HD": [
-"BR| GLOBO SAT HD",
-"rv-sky.br",
-"GloboSat.br"
-],
-"CNNBrasil.br": [
-"BR| CNN BRASIL",
-"rv-claro.br",
-"CNN.BRASIL.br"
-],
-"CancaoNova.br": [
-"BR| CANÇÃO NOVA",
-"rv-claro.br",
-"CANCAO.NOVA.HD.br"
-],
-"BR| CURTA HD": [
-"BR| CURTA HD",
-"rv-claro.br",
-"CURTA.br"
-],
-"BR| GLOBO PLAY NOVELAS": [
-"BR| GLOBO PLAY NOVELAS",
-"rv-claro.br",
-"Globoplay.Novelas.br"
-],
-"BR| COMEDY CENTRAL HD": [
-"BR| COMEDY CENTRAL HD",
-"rv-claro.br",
-"COMEDY.CENTRAL.br"
-],
-"FoodNetwork.br": [
-"BR| FOOD NETWORK HD",
-"rv-claro.br",
-"FOOD.NETWORK.HD.br"
-],
-"BR| NAT GEO WILD HD": [
-"BR| NAT GEO WILD HD",
-"rv-sky.br",
-"Nat.Geo.Wild.br"
-],
-"BR| ESPN EXTRA HD": [
-"BR| ESPN EXTRA HD",
-"rv-sky.br",
-"ESPN.Extra.br"
-],
-"BR| FOX SPORTS HD": [
-"BR| FOX SPORTS HD",
-"rv-sky.br",
-"Fox.Sports.br"
-],
-"BR| FOX SPORTS 2 HD": [
-"BR| FOX SPORTS 2 HD",
-"rv-sky.br",
-"Fox.Sports.2.br"
-],
-"BR| NICKELODEON HD": [
-"BR| NICKELODEON HD",
-"rv-claro.br",
-"NICKELODEON.HD.br"
-],
-"BR| NICK JR HD": [
-"BR| NICK JR HD",
-"rv-claro.br",
-"NICK.JR.br"
-],
-"BR| STAR CHANNEL": [
-"BR| STAR CHANNEL",
-"rv-claro.br",
-"STAR.CHANNEL.HD.br"
-],
 "BR| CANAL SONY HD": [
 "BR| CANAL SONY HD",
 "origem",
 "Sony.br"
-],
-"BR| MAX HD": [
-"BR| MAX HD",
-"rv-sky.br",
-"Max.br"
-],
-"BR| MAX UP": [
-"BR| MAX UP",
-"rv-sky.br",
-"Max.Up.br"
-],
-"BR| HGTV HD": [
-"BR| HGTV HD",
-"rv-claro.br",
-"HGTV.HD.br"
-],
-"BR| TRU TV": [
-"BR| TRU TV",
-"rv-sky.br",
-"TruTV.br"
 ],
 "ARG| AMERICA": [
 "ARG| AMERICA",
@@ -6209,2340 +1969,390 @@
 "origem",
 "Canal.RTS.ec"
 ],
-"MXC| ADN 40": [
-"MXC| ADN 40",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
 "MXC| ANTENA3": [
 "MXC| ANTENA3",
-"talk-mx",
-"I32.90309.schedulesdirect.org"
+"origem",
+"Canal.Antena.3.mx"
 ],
 "MXC| AXN HD": [
 "MXC| AXN HD",
-"talk-mx",
-"I87.72534.schedulesdirect.org"
-],
-"MXC| AZTECA INTERNACIONAL": [
-"MXC| AZTECA INTERNACIONAL",
-"talk-mx",
-"I97.79968.schedulesdirect.org"
-],
-"Azteca7.mx": [
-"MXC| AZTECA 7",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
+"origem",
+"Canal.AXN.(México).mx"
 ],
 "mx.Canal BitMe": [
 "MXC| BITME FHD",
-"talk-mx",
-"I112.72801.schedulesdirect.org"
-],
-"MXC| CANAL ONCE": [
-"MXC| CANAL ONCE",
-"talk-mx",
-"I1002.15178.schedulesdirect.org"
-],
-"MXC| CANAL ONCE MX": [
-"MXC| CANAL ONCE MX",
-"org-mx",
-"CanalOnce.mx"
+"origem",
+"Canal.BitMe.mx"
 ],
 "MXC| CARTOONITO": [
 "MXC| CARTOONITO",
-"talk-mx",
-"I1000.55719.schedulesdirect.org"
+"origem",
+"Canal.Cartoonito.(México).mx"
 ],
 "MXC| CINECANAL": [
 "MXC| CINECANAL",
-"talk-mx",
-"I163.70424.schedulesdirect.org"
+"origem",
+"Canal.Cinecanal.(México).mx"
 ],
 "MXC| CINECANAL HD": [
 "MXC| CINECANAL HD",
-"talk-mx",
-"I163.70424.schedulesdirect.org"
-],
-"mx.Canal Clan TVE": [
-"MXC| CLAN FHD",
-"talk-mx",
-"I177.110045.schedulesdirect.org"
-],
-"MXC| DE PELICULA PLUS FHD": [
-"MXC| DE PELICULA PLUS FHD",
-"talk-mx",
-"I210.74016.schedulesdirect.org"
-],
-"MXC| DE PELICULA PLUS HD": [
-"MXC| DE PELICULA PLUS HD",
-"talk-mx",
-"I210.74016.schedulesdirect.org"
+"origem",
+"Canal.Cinecanal.(México).mx"
 ],
 "MXC| DISCOVERY KIDS": [
 "MXC| DISCOVERY KIDS",
-"talk-mx",
-"I221.45955.schedulesdirect.org"
+"origem",
+"Canal.Discovery.Kids.(México).mx"
 ],
 "MXC| DISCOVERY SCIENCE HD": [
 "MXC| DISCOVERY SCIENCE HD",
-"talk-mx",
-"I223.110960.schedulesdirect.org"
+"origem",
+"Canal.Discovery.Science.(Latinoamérica).mx"
 ],
 "MXC| DISCOVERY THEATER HD": [
 "MXC| DISCOVERY THEATER HD",
-"talk-mx",
-"I225.65940.schedulesdirect.org"
-],
-"MXC| DISCOVERY WORLD": [
-"MXC| DISCOVERY WORLD",
-"talk-mx",
-"I228.66488.schedulesdirect.org"
+"origem",
+"Canal.Discovery.Theater.(Latinoamérica).mx"
 ],
 "MXC| DISTRITO COMEDIA": [
 "MXC| DISTRITO COMEDIA",
-"talk-mx",
-"I235.55980.schedulesdirect.org"
-],
-"MXC| DREAMWORKS": [
-"MXC| DREAMWORKS",
-"talk-mx",
-"I1001.123192.schedulesdirect.org"
+"origem",
+"Canal.Distrito.Comedia.mx"
 ],
 "MXC| E! ENTERTAINMENT HD": [
 "MXC| E! ENTERTAINMENT HD",
 "origem",
 "Canal.E!.Entertainment.Television.(México).mx"
 ],
-"MXC| EL GOURMET HD": [
-"MXC| EL GOURMET HD",
-"talk-mx",
-"I279.45910.schedulesdirect.org"
-],
-"MXC| FASHION BOX": [
-"MXC| FASHION BOX",
-"talk-mx",
-"I316.120844.schedulesdirect.org"
-],
 "MXC| FORO TV": [
 "MXC| FORO TV",
-"talk-mx",
-"I330.115731.schedulesdirect.org"
-],
-"MXC| FOX SPORTS 2": [
-"MXC| FOX SPORTS 2",
-"talk-mx",
-"I341.71328.schedulesdirect.org"
-],
-"MXC| FOX SPORTS 3": [
-"MXC| FOX SPORTS 3",
-"talk-mx",
-"I344.105005.schedulesdirect.org"
-],
-"MXC| FOX SPORTS HD": [
-"MXC| FOX SPORTS HD",
-"talk-mx",
-"I338.61704.schedulesdirect.org"
+"origem",
+"Canal.Foro.TV.mx"
 ],
 "mx.Canal Golden Plus": [
 "MXC| GOLDEN PLUS",
-"talk-mx",
-"I377.68317.schedulesdirect.org"
+"origem",
+"Canal.Golden.Plus.mx"
 ],
 "MXC| HBO MUNDI": [
 "MXC| HBO MUNDI",
-"talk-mx",
-"I397.69097.schedulesdirect.org"
+"origem",
+"Canal.HBO.Mundi.mx"
 ],
 "MXC| HBO PLUS HD": [
 "MXC| HBO PLUS HD",
-"talk-mx",
-"I1000.80112.schedulesdirect.org"
+"origem",
+"Canal.HBO.Plus.mx"
 ],
 "MXC| HBO POP": [
 "MXC| HBO POP",
-"talk-mx",
-"I405.75590.schedulesdirect.org"
+"origem",
+"Canal.HBO.Pop.mx"
 ],
 "MXC| HISTORY 2": [
 "MXC| HISTORY 2",
-"talk-mx",
-"I422.100817.schedulesdirect.org"
+"origem",
+"Canal.History.2.(México).mx"
 ],
 "MXC| HOLA": [
 "MXC| HOLA",
 "origem",
 "Canal.¡HOLA!.TV.mx"
 ],
-"MXC| ID": [
-"MXC| ID",
-"talk-mx",
-"I430.25793.schedulesdirect.org"
-],
-"MXC| IMAGEN HD": [
-"MXC| IMAGEN HD",
-"talk-mx",
-"I432.101096.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS": [
-"MXC| LAS ESTRELLAS",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS FHD": [
-"MXC| LAS ESTRELLAS FHD",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD": [
-"MXC| LAS ESTRELLAS HD",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
 "MXC| MILENIO TV HD": [
 "MXC| MILENIO TV HD",
-"talk-mx",
-"I474.99566.schedulesdirect.org"
+"origem",
+"Canal.Milenio.TV.mx"
 ],
 "MXC| MTV HD": [
 "MXC| MTV HD",
-"talk-mx",
-"I478.12712.schedulesdirect.org"
+"origem",
+"Canal.MTV.(México).mx"
 ],
 "mx.Canal Multimedios Plus": [
 "MXC| MULTIMEDIOS PLUS HD",
-"talk-mx",
-"I1058.99621.schedulesdirect.org"
-],
-"mx.Canal Multimedios": [
-"MXC| MULTIMEDIOS MONTERREY HD",
-"talk-mx",
-"I490.91505.schedulesdirect.org"
+"origem",
+"Canal.Multimedios.Plus.mx"
 ],
 "MXC| SPACE HD": [
 "MXC| SPACE HD",
-"talk-mx",
-"I582.66349.schedulesdirect.org"
+"origem",
+"Canal.Space.(México).mx"
 ],
 "MXC| STAR CHANNEL": [
 "MXC| STAR CHANNEL",
-"talk-mx",
-"I584.81785.schedulesdirect.org"
+"origem",
+"Canal.Star.Channel.(México).mx"
 ],
 "MXC| STAR CHANNEL HD": [
 "MXC| STAR CHANNEL HD",
-"talk-mx",
-"I584.81785.schedulesdirect.org"
+"origem",
+"Canal.Star.Channel.(México).mx"
 ],
 "MXC| STUDIO UNIVERSAL HD": [
 "MXC| STUDIO UNIVERSAL HD",
-"talk-mx",
-"I678.90605.schedulesdirect.org"
+"origem",
+"Canal.Studio.Universal.(México).mx"
 ],
 "MXC| TCM HD": [
 "MXC| TCM HD",
-"talk-mx",
-"I681.19246.schedulesdirect.org"
+"origem",
+"Canal.TCM.(México).mx"
 ],
 "MXC| TELEHIT MUSICA": [
 "MXC| TELEHIT MUSICA",
-"talk-mx",
-"I688.15210.schedulesdirect.org"
+"origem",
+"Canal.Telehit.Música.mx"
 ],
 "MXC| TELEHIT MUSICA PLUS": [
 "MXC| TELEHIT MUSICA PLUS",
-"talk-mx",
-"I689.73070.schedulesdirect.org"
-],
-"MXC| TELERITMO": [
-"MXC| TELERITMO",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
+"origem",
+"Canal.Telehit.Música.Plus.mx"
 ],
 "MXC| TLNOVELAS": [
 "MXC| TLNOVELAS",
-"talk-mx",
-"I699.37232.schedulesdirect.org"
+"origem",
+"Canal.TLNovelas.(México).mx"
 ],
 "MXC| TOONCAST HD": [
 "MXC| TOONCAST HD",
-"talk-mx",
-"I711.63109.schedulesdirect.org"
+"origem",
+"Canal.Tooncast.mx"
 ],
 "mx.Canal Unicable (México)": [
 "MXC| UNICABLE HD",
-"talk-mx",
-"I739.84425.schedulesdirect.org"
-],
-"MXC| STAR TVE": [
-"MXC| STAR TVE",
-"talk-mx",
-"I588.106724.schedulesdirect.org"
-],
-"MXC| NOVELISIMA": [
-"MXC| NOVELISIMA",
-"talk-mx",
-"I521.120979.schedulesdirect.org"
-],
-"MXC| ADN40": [
-"MXC| ADN40",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (CAMARGO)": [
-"MXC| ADN 40 (CAMARGO)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (CAMPECHE)": [
-"MXC| ADN 40 (CAMPECHE)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (CANCUN)": [
-"MXC| ADN 40 (CANCUN)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (CHIHUAHUA)": [
-"MXC| ADN 40 (CHIHUAHUA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (CHILPANCINGO)": [
-"MXC| ADN 40 (CHILPANCINGO)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (CUERNAVACA)": [
-"MXC| ADN 40 (CUERNAVACA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (DELICIAS)": [
-"MXC| ADN 40 (DELICIAS)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (ENSENADA)": [
-"MXC| ADN 40 (ENSENADA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (IRAPUATO)": [
-"MXC| ADN 40 (IRAPUATO)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (MERIDA)": [
-"MXC| ADN 40 (MERIDA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (MEXICALI)": [
-"MXC| ADN 40 (MEXICALI)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (OAXACA)": [
-"MXC| ADN 40 (OAXACA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (SAN JUAN DEL RIO)": [
-"MXC| ADN 40 (SAN JUAN DEL RIO)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (TIJUANA)": [
-"MXC| ADN 40 (TIJUANA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (TLAXCALA)": [
-"MXC| ADN 40 (TLAXCALA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 (ZAPOPAN)": [
-"MXC| ADN 40 (ZAPOPAN)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 HD (CHIMALHUACAN)": [
-"MXC| ADN 40 HD (CHIMALHUACAN)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 HD (ECATEPEC)": [
-"MXC| ADN 40 HD (ECATEPEC)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 HD (IXTAPALUCA)": [
-"MXC| ADN 40 HD (IXTAPALUCA)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 HD (MELCHOR OCAMPO)": [
-"MXC| ADN 40 HD (MELCHOR OCAMPO)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADN 40 HD (METRO)": [
-"MXC| ADN 40 HD (METRO)",
-"talk-mx",
-"I1004.32279.schedulesdirect.org"
-],
-"MXC| ADULT SWIM": [
-"MXC| ADULT SWIM",
-"talk-mx",
-"I19.148503.schedulesdirect.org"
-],
-"MXC| ADULT SWIM HD": [
-"MXC| ADULT SWIM HD",
-"talk-mx",
-"I19.148503.schedulesdirect.org"
+"origem",
+"Canal.Unicable.(México).mx"
 ],
 "MXC| ANTENA 3": [
 "MXC| ANTENA 3",
-"talk-mx",
-"I32.90309.schedulesdirect.org"
+"origem",
+"Canal.Antena.3.mx"
 ],
 "MXC| AXN": [
 "MXC| AXN",
-"talk-mx",
-"I87.72534.schedulesdirect.org"
-],
-"MXC| AZTECA 7": [
-"MXC| AZTECA 7",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (AGUASCALIENTES)": [
-"MXC| AZTECA 7 (AGUASCALIENTES)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (ALTAMIRA)": [
-"MXC| AZTECA 7 (ALTAMIRA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CAMARGO)": [
-"MXC| AZTECA 7 (CAMARGO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CAMPECHE)": [
-"MXC| AZTECA 7 (CAMPECHE)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CELAYA)": [
-"MXC| AZTECA 7 (CELAYA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CHETUMAL)": [
-"MXC| AZTECA 7 (CHETUMAL)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CHIHUAHUA)": [
-"MXC| AZTECA 7 (CHIHUAHUA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CHILPANCINGO)": [
-"MXC| AZTECA 7 (CHILPANCINGO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CHIMALHUACAN)": [
-"MXC| AZTECA 7 (CHIMALHUACAN)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CIUDAD JUAREZ)": [
-"MXC| AZTECA 7 (CIUDAD JUAREZ)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (COATZACOALCOS)": [
-"MXC| AZTECA 7 (COATZACOALCOS)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CORDOBA)": [
-"MXC| AZTECA 7 (CORDOBA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (CUERNAVACA)": [
-"MXC| AZTECA 7 (CUERNAVACA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (DELICIAS)": [
-"MXC| AZTECA 7 (DELICIAS)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (ECATEPEC)": [
-"MXC| AZTECA 7 (ECATEPEC)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (ENSENADA)": [
-"MXC| AZTECA 7 (ENSENADA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (IRAPUATO)": [
-"MXC| AZTECA 7 (IRAPUATO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (IXTAPALUCA)": [
-"MXC| AZTECA 7 (IXTAPALUCA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (MANZANILLO)": [
-"MXC| AZTECA 7 (MANZANILLO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (MATAMOROS)": [
-"MXC| AZTECA 7 (MATAMOROS)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (MERIDA)": [
-"MXC| AZTECA 7 (MERIDA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (MEXICALI)": [
-"MXC| AZTECA 7 (MEXICALI)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (NOGALES)": [
-"MXC| AZTECA 7 (NOGALES)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (NUEVO LAREDO)": [
-"MXC| AZTECA 7 (NUEVO LAREDO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (OAXACA)": [
-"MXC| AZTECA 7 (OAXACA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (ORIZABA)": [
-"MXC| AZTECA 7 (ORIZABA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (PACHUCA)": [
-"MXC| AZTECA 7 (PACHUCA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (PARRAL)": [
-"MXC| AZTECA 7 (PARRAL)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (PIEDRAS NEGRAS)": [
-"MXC| AZTECA 7 (PIEDRAS NEGRAS)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (POZA RICA)": [
-"MXC| AZTECA 7 (POZA RICA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (PUERTO VALLARTA)": [
-"MXC| AZTECA 7 (PUERTO VALLARTA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (QUERETARO)": [
-"MXC| AZTECA 7 (QUERETARO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (REYNOSA)": [
-"MXC| AZTECA 7 (REYNOSA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (SALTILLO)": [
-"MXC| AZTECA 7 (SALTILLO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (SAN JUAN DEL RIO)": [
-"MXC| AZTECA 7 (SAN JUAN DEL RIO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (SAN LUIS POTOSI)": [
-"MXC| AZTECA 7 (SAN LUIS POTOSI)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (TAMPICO)": [
-"MXC| AZTECA 7 (TAMPICO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (TEHUACAN)": [
-"MXC| AZTECA 7 (TEHUACAN)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (TIJUANA)": [
-"MXC| AZTECA 7 (TIJUANA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (TLAXCALA)": [
-"MXC| AZTECA 7 (TLAXCALA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (TULANCINGO)": [
-"MXC| AZTECA 7 (TULANCINGO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (VICTORIA)": [
-"MXC| AZTECA 7 (VICTORIA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (ZACATECAS)": [
-"MXC| AZTECA 7 (ZACATECAS)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 (ZAPOPAN)": [
-"MXC| AZTECA 7 (ZAPOPAN)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD": [
-"MXC| AZTECA 7 HD",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (ACAPULCO)": [
-"MXC| AZTECA 7 HD (ACAPULCO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (CANCUN)": [
-"MXC| AZTECA 7 HD (CANCUN)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (MELCHOR OCAMPO)": [
-"MXC| AZTECA 7 HD (MELCHOR OCAMPO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (METRO)": [
-"MXC| AZTECA 7 HD (METRO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (PACHUCA)": [
-"MXC| AZTECA 7 HD (PACHUCA)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (SAN LUIS POTOSI)": [
-"MXC| AZTECA 7 HD (SAN LUIS POTOSI)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (TAMPICO)": [
-"MXC| AZTECA 7 HD (TAMPICO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
-],
-"MXC| AZTECA 7 HD (TULANCINGO)": [
-"MXC| AZTECA 7 HD (TULANCINGO)",
-"talk-mx",
-"I1015.16464.schedulesdirect.org"
+"origem",
+"Canal.AXN.(México).mx"
 ],
 "MXC| BABY TV": [
 "MXC| BABY TV",
-"talk-mx",
-"I104.56036.schedulesdirect.org"
+"origem",
+"Canal.Baby.TV.(Latinoamérica).mx"
 ],
 "MXC| BITME": [
 "MXC| BITME",
-"talk-mx",
-"I112.72801.schedulesdirect.org"
+"origem",
+"Canal.BitMe.mx"
 ],
 "MXC| BITME HD": [
 "MXC| BITME HD",
-"talk-mx",
-"I112.72801.schedulesdirect.org"
-],
-"MXC| CANAL 14 (MONTERREY)": [
-"MXC| CANAL 14 (MONTERREY)",
-"talk-mx",
-"I124.90518.schedulesdirect.org"
-],
-"MXC| CANAL 22 (ACAPULCO)": [
-"MXC| CANAL 22 (ACAPULCO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (AGUASCALIENTES)": [
-"MXC| CANAL 22 (AGUASCALIENTES)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (ALTAMIRA)": [
-"MXC| CANAL 22 (ALTAMIRA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CAMARGO)": [
-"MXC| CANAL 22 (CAMARGO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CAMPECHE)": [
-"MXC| CANAL 22 (CAMPECHE)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CELAYA)": [
-"MXC| CANAL 22 (CELAYA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CHETUMAL)": [
-"MXC| CANAL 22 (CHETUMAL)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CHILPANCINGO)": [
-"MXC| CANAL 22 (CHILPANCINGO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CHIMALHUACAN)": [
-"MXC| CANAL 22 (CHIMALHUACAN)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CIUDAD JUAREZ)": [
-"MXC| CANAL 22 (CIUDAD JUAREZ)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (COATZACOALCOS)": [
-"MXC| CANAL 22 (COATZACOALCOS)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CORDOBA)": [
-"MXC| CANAL 22 (CORDOBA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (CUERNAVACA)": [
-"MXC| CANAL 22 (CUERNAVACA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (DELICIAS)": [
-"MXC| CANAL 22 (DELICIAS)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (ECATEPEC)": [
-"MXC| CANAL 22 (ECATEPEC)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (IRAPUATO)": [
-"MXC| CANAL 22 (IRAPUATO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (IXTAPALUCA)": [
-"MXC| CANAL 22 (IXTAPALUCA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (MANZANILLO)": [
-"MXC| CANAL 22 (MANZANILLO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (MATAMOROS)": [
-"MXC| CANAL 22 (MATAMOROS)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (MERIDA)": [
-"MXC| CANAL 22 (MERIDA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (MEXICALI)": [
-"MXC| CANAL 22 (MEXICALI)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (MONTERREY)": [
-"MXC| CANAL 22 (MONTERREY)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (NOGALES)": [
-"MXC| CANAL 22 (NOGALES)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (OAXACA)": [
-"MXC| CANAL 22 (OAXACA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (ORIZABA)": [
-"MXC| CANAL 22 (ORIZABA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (PACHUCA)": [
-"MXC| CANAL 22 (PACHUCA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (PARRAL)": [
-"MXC| CANAL 22 (PARRAL)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (PIEDRAS NEGRAS)": [
-"MXC| CANAL 22 (PIEDRAS NEGRAS)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (POZA RICA)": [
-"MXC| CANAL 22 (POZA RICA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (QUERETARO)": [
-"MXC| CANAL 22 (QUERETARO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (REYNOSA)": [
-"MXC| CANAL 22 (REYNOSA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (SAN JUAN DEL RIO)": [
-"MXC| CANAL 22 (SAN JUAN DEL RIO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (TAMPICO)": [
-"MXC| CANAL 22 (TAMPICO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (TEHUACAN)": [
-"MXC| CANAL 22 (TEHUACAN)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (TIJUANA)": [
-"MXC| CANAL 22 (TIJUANA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (TLAXCALA)": [
-"MXC| CANAL 22 (TLAXCALA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (TULANCINGO)": [
-"MXC| CANAL 22 (TULANCINGO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (VICTORIA)": [
-"MXC| CANAL 22 (VICTORIA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (VILLAHERMOSA)": [
-"MXC| CANAL 22 (VILLAHERMOSA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (ZACATECAS)": [
-"MXC| CANAL 22 (ZACATECAS)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 (ZAPOPAN)": [
-"MXC| CANAL 22 (ZAPOPAN)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 HD (MELCHOR OCAMPO)": [
-"MXC| CANAL 22 HD (MELCHOR OCAMPO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 HD (METRO)": [
-"MXC| CANAL 22 HD (METRO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 HD (PACHUCA)": [
-"MXC| CANAL 22 HD (PACHUCA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 HD (SAN LUIS POTOSI)": [
-"MXC| CANAL 22 HD (SAN LUIS POTOSI)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 HD (TAMPICO)": [
-"MXC| CANAL 22 HD (TAMPICO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 HD (TULANCINGO)": [
-"MXC| CANAL 22 HD (TULANCINGO)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 22 HD (VILLAHERMOSA)": [
-"MXC| CANAL 22 HD (VILLAHERMOSA)",
-"talk-mx",
-"I1004.87595.schedulesdirect.org"
-],
-"MXC| CANAL 24 HORAS": [
-"MXC| CANAL 24 HORAS",
-"talk-mx",
-"I129.20742.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO": [
-"MXC| CANAL DEL CONGRESO",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (ACAPULCO)": [
-"MXC| CANAL DEL CONGRESO (ACAPULCO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (AGUASCALIENTES)": [
-"MXC| CANAL DEL CONGRESO (AGUASCALIENTES)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (ALTAMIRA)": [
-"MXC| CANAL DEL CONGRESO (ALTAMIRA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CAMARGO)": [
-"MXC| CANAL DEL CONGRESO (CAMARGO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CAMPECHE)": [
-"MXC| CANAL DEL CONGRESO (CAMPECHE)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CELAYA)": [
-"MXC| CANAL DEL CONGRESO (CELAYA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CHETUMAL)": [
-"MXC| CANAL DEL CONGRESO (CHETUMAL)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CHIMALHUACAN)": [
-"MXC| CANAL DEL CONGRESO (CHIMALHUACAN)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CIUDAD JUAREZ)": [
-"MXC| CANAL DEL CONGRESO (CIUDAD JUAREZ)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (COATZACOALCOS)": [
-"MXC| CANAL DEL CONGRESO (COATZACOALCOS)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CORDOBA)": [
-"MXC| CANAL DEL CONGRESO (CORDOBA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (CUERNAVACA)": [
-"MXC| CANAL DEL CONGRESO (CUERNAVACA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (DELICIAS)": [
-"MXC| CANAL DEL CONGRESO (DELICIAS)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (ECATEPEC)": [
-"MXC| CANAL DEL CONGRESO (ECATEPEC)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (IRAPUATO)": [
-"MXC| CANAL DEL CONGRESO (IRAPUATO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (IXTAPALUCA)": [
-"MXC| CANAL DEL CONGRESO (IXTAPALUCA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (MANZANILLO)": [
-"MXC| CANAL DEL CONGRESO (MANZANILLO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (MELCHOR OCAMPO)": [
-"MXC| CANAL DEL CONGRESO (MELCHOR OCAMPO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (MEXICALI)": [
-"MXC| CANAL DEL CONGRESO (MEXICALI)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (OAXACA)": [
-"MXC| CANAL DEL CONGRESO (OAXACA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (ORIZABA)": [
-"MXC| CANAL DEL CONGRESO (ORIZABA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (PACHUCA)": [
-"MXC| CANAL DEL CONGRESO (PACHUCA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (PARRAL)": [
-"MXC| CANAL DEL CONGRESO (PARRAL)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (QUERETARO)": [
-"MXC| CANAL DEL CONGRESO (QUERETARO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (REYNOSA)": [
-"MXC| CANAL DEL CONGRESO (REYNOSA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (SAN JUAN DEL RIO)": [
-"MXC| CANAL DEL CONGRESO (SAN JUAN DEL RIO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (TLAXCALA)": [
-"MXC| CANAL DEL CONGRESO (TLAXCALA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (TULANCINGO)": [
-"MXC| CANAL DEL CONGRESO (TULANCINGO)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (VICTORIA)": [
-"MXC| CANAL DEL CONGRESO (VICTORIA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (VILLAHERMOSA)": [
-"MXC| CANAL DEL CONGRESO (VILLAHERMOSA)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL DEL CONGRESO (ZACATECAS)": [
-"MXC| CANAL DEL CONGRESO (ZACATECAS)",
-"talk-mx",
-"I134.20548.schedulesdirect.org"
-],
-"MXC| CANAL NUEVE (AGUASCALIENTES)": [
-"MXC| CANAL NUEVE (AGUASCALIENTES)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| CLAN": [
-"MXC| CLAN",
-"talk-mx",
-"I177.110045.schedulesdirect.org"
-],
-"MXC| CLUB MTV": [
-"MXC| CLUB MTV",
-"talk-mx",
-"I189.89006.schedulesdirect.org"
-],
-"MXC| CV SHOPPING": [
-"MXC| CV SHOPPING",
-"talk-mx",
-"I205.95679.schedulesdirect.org"
+"origem",
+"Canal.BitMe.mx"
 ],
 "MXC| DISCOVERY HOME & HEALTH": [
 "MXC| DISCOVERY HOME & HEALTH",
-"talk-mx",
-"I216.97928.schedulesdirect.org"
+"origem",
+"Canal.Discovery.Home.&.Health.(México).mx"
 ],
 "MXC| DISCOVERY HOME & HEALTH HD": [
 "MXC| DISCOVERY HOME & HEALTH HD",
-"talk-mx",
-"I216.97928.schedulesdirect.org"
+"origem",
+"Canal.Discovery.Home.&.Health.(México).mx"
 ],
 "MXC| DISCOVERY SCIENCE": [
 "MXC| DISCOVERY SCIENCE",
-"talk-mx",
-"I223.110960.schedulesdirect.org"
-],
-"MXC| DISCOVERY WORLD HD": [
-"MXC| DISCOVERY WORLD HD",
-"talk-mx",
-"I228.66488.schedulesdirect.org"
-],
-"MXC| DREAMWORKS HD": [
-"MXC| DREAMWORKS HD",
-"talk-mx",
-"I1001.123192.schedulesdirect.org"
+"origem",
+"Canal.Discovery.Science.(Latinoamérica).mx"
 ],
 "MXC| E! ENTERTAINMENT": [
 "MXC| E! ENTERTAINMENT",
 "origem",
 "Canal.E!.Entertainment.Television.(México).mx"
 ],
-"MXC| EL FINANCIERO - BLOOMBERG": [
-"MXC| EL FINANCIERO - BLOOMBERG",
-"talk-mx",
-"I278.95630.schedulesdirect.org"
-],
-"MXC| EL GOURMET": [
-"MXC| EL GOURMET",
-"talk-mx",
-"I279.45910.schedulesdirect.org"
-],
 "MXC| ESNE TV": [
 "MXC| ESNE TV",
 "origem",
 "Canal.ESNE.TV.mx"
 ],
-"MXC| EURONEWS": [
-"MXC| EURONEWS",
-"talk-mx",
-"I305.40704.schedulesdirect.org"
-],
 "MXC| EUROPA EUROPA": [
 "MXC| EUROPA EUROPA",
-"talk-mx",
-"I306.27741.schedulesdirect.org"
+"origem",
+"Canal.Europa.Europa.mx"
 ],
 "MXC| FILM & ARTS": [
 "MXC| FILM & ARTS",
-"talk-mx",
-"I323.16215.schedulesdirect.org"
+"origem",
+"Canal.Film.and.Arts.mx"
 ],
 "MXC| FOX NEWS": [
 "MXC| FOX NEWS",
-"talk-mx",
-"I334.110959.schedulesdirect.org"
+"origem",
+"Canal.Fox.News.mx"
 ],
 "MXC| FOX NEWS HD": [
 "MXC| FOX NEWS HD",
-"talk-mx",
-"I334.110959.schedulesdirect.org"
-],
-"MXC| FOX SPORTS": [
-"MXC| FOX SPORTS",
-"talk-mx",
-"I338.61704.schedulesdirect.org"
-],
-"MXC| FOX SPORTS 2 HD": [
-"MXC| FOX SPORTS 2 HD",
-"talk-mx",
-"I341.71328.schedulesdirect.org"
-],
-"MXC| FOX SPORTS 3 HD": [
-"MXC| FOX SPORTS 3 HD",
-"talk-mx",
-"I344.105005.schedulesdirect.org"
+"origem",
+"Canal.Fox.News.mx"
 ],
 "MXC| GOLDEN": [
 "MXC| GOLDEN",
-"talk-mx",
-"I373.16298.schedulesdirect.org"
+"origem",
+"Canal.Golden.(México).mx"
 ],
 "MXC| GOLDEN EDGE": [
 "MXC| GOLDEN EDGE",
-"talk-mx",
-"I374.16423.schedulesdirect.org"
+"origem",
+"Canal.Golden.Edge.mx"
 ],
 "MXC| GOLDEN PLUS HD": [
 "MXC| GOLDEN PLUS HD",
-"talk-mx",
-"I377.68317.schedulesdirect.org"
-],
-"MXC| GOLDEN PREMIER": [
-"MXC| GOLDEN PREMIER",
-"talk-mx",
-"I378.80804.schedulesdirect.org"
+"origem",
+"Canal.Golden.Plus.mx"
 ],
 "MXC| GOLDEN PREMIER 2": [
 "MXC| GOLDEN PREMIER 2",
-"talk-mx",
-"I381.80805.schedulesdirect.org"
-],
-"MXC| GOLDEN PREMIER HD": [
-"MXC| GOLDEN PREMIER HD",
-"talk-mx",
-"I378.80804.schedulesdirect.org"
-],
-"MXC| HBO FAMILY (EAST)": [
-"MXC| HBO FAMILY (EAST)",
-"talk-mx",
-"I394.56092.schedulesdirect.org"
-],
-"MXC| HBO PLUS (WEST)": [
-"MXC| HBO PLUS (WEST)",
-"talk-mx",
-"I1000.80112.schedulesdirect.org"
+"origem",
+"Canal.Golden.Premier.2.mx"
 ],
 "MXC| HBO POP HD": [
 "MXC| HBO POP HD",
-"talk-mx",
-"I405.75590.schedulesdirect.org"
+"origem",
+"Canal.HBO.Pop.mx"
 ],
 "MXC| HBO XTREME": [
 "MXC| HBO XTREME",
-"talk-mx",
-"I413.104742.schedulesdirect.org"
-],
-"MXC| HERALDO TV": [
-"MXC| HERALDO TV",
-"talk-mx",
-"I414.111249.schedulesdirect.org"
-],
-"MXC| HERALDO TV HD. (CHIMALHUACAN)": [
-"MXC| HERALDO TV HD. (CHIMALHUACAN)",
-"talk-mx",
-"I414.111249.schedulesdirect.org"
-],
-"MXC| HERALDO TV HD. (ECATEPEC)": [
-"MXC| HERALDO TV HD. (ECATEPEC)",
-"talk-mx",
-"I414.111249.schedulesdirect.org"
-],
-"MXC| HERALDO TV HD. (IXTAPALUCA)": [
-"MXC| HERALDO TV HD. (IXTAPALUCA)",
-"talk-mx",
-"I414.111249.schedulesdirect.org"
-],
-"MXC| HERALDO TV HD. (MELCHOR OCAMPO)": [
-"MXC| HERALDO TV HD. (MELCHOR OCAMPO)",
-"talk-mx",
-"I414.111249.schedulesdirect.org"
-],
-"MXC| HERALDO TV HD. (METRO)": [
-"MXC| HERALDO TV HD. (METRO)",
-"talk-mx",
-"I414.111249.schedulesdirect.org"
-],
-"MXC| HI SPORTS": [
-"MXC| HI SPORTS",
-"talk-mx",
-"I418.150272.schedulesdirect.org"
+"origem",
+"Canal.HBO.Xtreme.mx"
 ],
 "MXC| HISTORY CHANNEL": [
 "MXC| HISTORY CHANNEL",
 "origem",
 "Canal.History.(México).mx"
 ],
-"MXC| ID HD": [
-"MXC| ID HD",
-"talk-mx",
-"I430.25793.schedulesdirect.org"
-],
-"MXC| IMAGEN TV": [
-"MXC| IMAGEN TV",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (AGUASCALIENTES)": [
-"MXC| IMAGEN TV (AGUASCALIENTES)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (ALTAMIRA)": [
-"MXC| IMAGEN TV (ALTAMIRA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (CAMPECHE)": [
-"MXC| IMAGEN TV (CAMPECHE)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (CELAYA)": [
-"MXC| IMAGEN TV (CELAYA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (CHETUMAL)": [
-"MXC| IMAGEN TV (CHETUMAL)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (CHILPANCINGO)": [
-"MXC| IMAGEN TV (CHILPANCINGO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (COATZACOALCOS)": [
-"MXC| IMAGEN TV (COATZACOALCOS)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (CORDOBA)": [
-"MXC| IMAGEN TV (CORDOBA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (CUERNAVACA)": [
-"MXC| IMAGEN TV (CUERNAVACA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (ENSENADA)": [
-"MXC| IMAGEN TV (ENSENADA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (IRAPUATO)": [
-"MXC| IMAGEN TV (IRAPUATO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (MANZANILLO)": [
-"MXC| IMAGEN TV (MANZANILLO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (MEXICALI)": [
-"MXC| IMAGEN TV (MEXICALI)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (MONTERREY)": [
-"MXC| IMAGEN TV (MONTERREY)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (NUEVO LAREDO)": [
-"MXC| IMAGEN TV (NUEVO LAREDO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (OAXACA)": [
-"MXC| IMAGEN TV (OAXACA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (ORIZABA)": [
-"MXC| IMAGEN TV (ORIZABA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (PACHUCA)": [
-"MXC| IMAGEN TV (PACHUCA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (PUERTO VALLARTA)": [
-"MXC| IMAGEN TV (PUERTO VALLARTA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (QUERETARO)": [
-"MXC| IMAGEN TV (QUERETARO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (REYNOSA)": [
-"MXC| IMAGEN TV (REYNOSA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (SALTILLO)": [
-"MXC| IMAGEN TV (SALTILLO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (SAN JUAN DEL RIO)": [
-"MXC| IMAGEN TV (SAN JUAN DEL RIO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (SAN LUIS POTOSI)": [
-"MXC| IMAGEN TV (SAN LUIS POTOSI)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (TAMPICO)": [
-"MXC| IMAGEN TV (TAMPICO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (TEHUACAN)": [
-"MXC| IMAGEN TV (TEHUACAN)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (TIJUANA)": [
-"MXC| IMAGEN TV (TIJUANA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (TLAXCALA)": [
-"MXC| IMAGEN TV (TLAXCALA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (TULANCINGO)": [
-"MXC| IMAGEN TV (TULANCINGO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (VICTORIA)": [
-"MXC| IMAGEN TV (VICTORIA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (VILLAHERMOSA)": [
-"MXC| IMAGEN TV (VILLAHERMOSA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (ZACATECAS)": [
-"MXC| IMAGEN TV (ZACATECAS)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV (ZAPOPAN)": [
-"MXC| IMAGEN TV (ZAPOPAN)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD": [
-"MXC| IMAGEN TV HD",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (-1HR) (PARRAL)": [
-"MXC| IMAGEN TV HD (-1HR) (PARRAL)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (CAMARGO)": [
-"MXC| IMAGEN TV HD (CAMARGO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (CHIHUAHUA)": [
-"MXC| IMAGEN TV HD (CHIHUAHUA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (CORDOBA)": [
-"MXC| IMAGEN TV HD (CORDOBA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (DELICIAS)": [
-"MXC| IMAGEN TV HD (DELICIAS)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (IRAPUATO)": [
-"MXC| IMAGEN TV HD (IRAPUATO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (MANZANILLO)": [
-"MXC| IMAGEN TV HD (MANZANILLO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (MELCHOR OCAMPO)": [
-"MXC| IMAGEN TV HD (MELCHOR OCAMPO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (MERIDA)": [
-"MXC| IMAGEN TV HD (MERIDA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (METRO)": [
-"MXC| IMAGEN TV HD (METRO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (ORIZABA)": [
-"MXC| IMAGEN TV HD (ORIZABA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (PACHUCA)": [
-"MXC| IMAGEN TV HD (PACHUCA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (POZA RICA)": [
-"MXC| IMAGEN TV HD (POZA RICA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (SAN LUIS POTOSI)": [
-"MXC| IMAGEN TV HD (SAN LUIS POTOSI)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (TAMPICO)": [
-"MXC| IMAGEN TV HD (TAMPICO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (TEHUACAN)": [
-"MXC| IMAGEN TV HD (TEHUACAN)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (TULANCINGO)": [
-"MXC| IMAGEN TV HD (TULANCINGO)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV HD (VILLAHERMOSA)": [
-"MXC| IMAGEN TV HD (VILLAHERMOSA)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV SD (-1HR) (CIUDAD JUAREZ)": [
-"MXC| IMAGEN TV SD (-1HR) (CIUDAD JUAREZ)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| IMAGEN TV SD (-1HR) (PARRAL)": [
-"MXC| IMAGEN TV SD (-1HR) (PARRAL)",
-"talk-mx",
-"I433.101111.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (AGUASCALIENTES)": [
-"MXC| LAS ESTRELLAS (AGUASCALIENTES)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (ALTAMIRA)": [
-"MXC| LAS ESTRELLAS (ALTAMIRA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CAMARGO)": [
-"MXC| LAS ESTRELLAS (CAMARGO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CAMPECHE)": [
-"MXC| LAS ESTRELLAS (CAMPECHE)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CANCUN)": [
-"MXC| LAS ESTRELLAS (CANCUN)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CELAYA)": [
-"MXC| LAS ESTRELLAS (CELAYA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CHETUMAL)": [
-"MXC| LAS ESTRELLAS (CHETUMAL)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CHIHUAHUA)": [
-"MXC| LAS ESTRELLAS (CHIHUAHUA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CHILPANCINGO)": [
-"MXC| LAS ESTRELLAS (CHILPANCINGO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CHIMALHUACAN)": [
-"MXC| LAS ESTRELLAS (CHIMALHUACAN)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CIUDAD JUAREZ)": [
-"MXC| LAS ESTRELLAS (CIUDAD JUAREZ)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (COATZACOALCOS)": [
-"MXC| LAS ESTRELLAS (COATZACOALCOS)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CORDOBA)": [
-"MXC| LAS ESTRELLAS (CORDOBA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (CUERNAVACA)": [
-"MXC| LAS ESTRELLAS (CUERNAVACA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (DELICIAS)": [
-"MXC| LAS ESTRELLAS (DELICIAS)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (ECATEPEC)": [
-"MXC| LAS ESTRELLAS (ECATEPEC)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (ENSENADA)": [
-"MXC| LAS ESTRELLAS (ENSENADA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (IRAPUATO)": [
-"MXC| LAS ESTRELLAS (IRAPUATO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (IXTAPALUCA)": [
-"MXC| LAS ESTRELLAS (IXTAPALUCA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (MANZANILLO)": [
-"MXC| LAS ESTRELLAS (MANZANILLO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (MATAMOROS)": [
-"MXC| LAS ESTRELLAS (MATAMOROS)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (MERIDA)": [
-"MXC| LAS ESTRELLAS (MERIDA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (MEXICALI)": [
-"MXC| LAS ESTRELLAS (MEXICALI)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (NUEVO LAREDO)": [
-"MXC| LAS ESTRELLAS (NUEVO LAREDO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (OAXACA)": [
-"MXC| LAS ESTRELLAS (OAXACA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (ORIZABA)": [
-"MXC| LAS ESTRELLAS (ORIZABA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (PACHUCA)": [
-"MXC| LAS ESTRELLAS (PACHUCA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (PARRAL)": [
-"MXC| LAS ESTRELLAS (PARRAL)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (PIEDRAS NEGRAS)": [
-"MXC| LAS ESTRELLAS (PIEDRAS NEGRAS)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (POZA RICA)": [
-"MXC| LAS ESTRELLAS (POZA RICA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (PUERTO VALLARTA)": [
-"MXC| LAS ESTRELLAS (PUERTO VALLARTA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (QUERETARO)": [
-"MXC| LAS ESTRELLAS (QUERETARO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (REYNOSA)": [
-"MXC| LAS ESTRELLAS (REYNOSA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (SALTILLO)": [
-"MXC| LAS ESTRELLAS (SALTILLO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (SAN JUAN DEL RIO)": [
-"MXC| LAS ESTRELLAS (SAN JUAN DEL RIO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (SAN LUIS POTOSI)": [
-"MXC| LAS ESTRELLAS (SAN LUIS POTOSI)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (TAMPICO)": [
-"MXC| LAS ESTRELLAS (TAMPICO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (TEHUACAN)": [
-"MXC| LAS ESTRELLAS (TEHUACAN)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (TIJUANA)": [
-"MXC| LAS ESTRELLAS (TIJUANA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (TLAXCALA)": [
-"MXC| LAS ESTRELLAS (TLAXCALA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (TULANCINGO)": [
-"MXC| LAS ESTRELLAS (TULANCINGO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (VICTORIA)": [
-"MXC| LAS ESTRELLAS (VICTORIA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (ZACATECAS)": [
-"MXC| LAS ESTRELLAS (ZACATECAS)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS (ZAPOPAN)": [
-"MXC| LAS ESTRELLAS (ZAPOPAN)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (ACAPULCO)": [
-"MXC| LAS ESTRELLAS HD (ACAPULCO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (MELCHOR OCAMPO)": [
-"MXC| LAS ESTRELLAS HD (MELCHOR OCAMPO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (METRO)": [
-"MXC| LAS ESTRELLAS HD (METRO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (NOGALES)": [
-"MXC| LAS ESTRELLAS HD (NOGALES)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (PACHUCA)": [
-"MXC| LAS ESTRELLAS HD (PACHUCA)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (SAN LUIS POTOSI)": [
-"MXC| LAS ESTRELLAS HD (SAN LUIS POTOSI)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (TAMPICO)": [
-"MXC| LAS ESTRELLAS HD (TAMPICO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
-"MXC| LAS ESTRELLAS HD (TULANCINGO)": [
-"MXC| LAS ESTRELLAS HD (TULANCINGO)",
-"talk-mx",
-"I1004.16461.schedulesdirect.org"
-],
 "MXC| MARIA VISION": [
 "MXC| MARIA VISION",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (ACAPULCO)": [
 "MXC| MARIA VISION (ACAPULCO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (ALTAMIRA)": [
 "MXC| MARIA VISION (ALTAMIRA)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (CAMARGO)": [
 "MXC| MARIA VISION (CAMARGO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (CAMPECHE)": [
 "MXC| MARIA VISION (CAMPECHE)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (CHETUMAL)": [
 "MXC| MARIA VISION (CHETUMAL)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (CIUDAD JUAREZ)": [
 "MXC| MARIA VISION (CIUDAD JUAREZ)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (COATZACOALCOS)": [
 "MXC| MARIA VISION (COATZACOALCOS)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (CORDOBA)": [
 "MXC| MARIA VISION (CORDOBA)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (DELICIAS)": [
 "MXC| MARIA VISION (DELICIAS)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (IRAPUATO)": [
 "MXC| MARIA VISION (IRAPUATO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (MANZANILLO)": [
 "MXC| MARIA VISION (MANZANILLO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (MELCHOR OCAMPO)": [
 "MXC| MARIA VISION (MELCHOR OCAMPO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (METRO)": [
 "MXC| MARIA VISION (METRO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (MEXICALI)": [
 "MXC| MARIA VISION (MEXICALI)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (OAXACA)": [
 "MXC| MARIA VISION (OAXACA)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (ORIZABA)": [
 "MXC| MARIA VISION (ORIZABA)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (PACHUCA)": [
 "MXC| MARIA VISION (PACHUCA)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (PARRAL)": [
 "MXC| MARIA VISION (PARRAL)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (QUERETARO)": [
 "MXC| MARIA VISION (QUERETARO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (TLAXCALA)": [
 "MXC| MARIA VISION (TLAXCALA)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (TULANCINGO)": [
 "MXC| MARIA VISION (TULANCINGO)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (VICTORIA)": [
 "MXC| MARIA VISION (VICTORIA)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MARIA VISION (ZACATECAS)": [
 "MXC| MARIA VISION (ZACATECAS)",
-"talk-mx",
-"I461.12034.schedulesdirect.org"
+"origem",
+"Canal.María.Visión.mx"
 ],
 "MXC| MTV": [
 "MXC| MTV",
-"talk-mx",
-"I478.12712.schedulesdirect.org"
-],
-"MXC| MTV 00S": [
-"MXC| MTV 00S",
-"talk-mx",
-"I481.120767.schedulesdirect.org"
-],
-"MXC| MTV 00S HD": [
-"MXC| MTV 00S HD",
-"talk-mx",
-"I481.120767.schedulesdirect.org"
-],
-"MXC| MTV 80S": [
-"MXC| MTV 80S",
-"talk-mx",
-"I483.65060.schedulesdirect.org"
-],
-"MXC| MTV HITS": [
-"MXC| MTV HITS",
-"talk-mx",
-"I484.67787.schedulesdirect.org"
-],
-"MXC| MULTIMEDIOS TV (CAMPECHE)": [
-"MXC| MULTIMEDIOS TV (CAMPECHE)",
-"talk-mx",
-"I490.91505.schedulesdirect.org"
-],
-"MXC| MULTIMEDIOS TV (ENSENADA)": [
-"MXC| MULTIMEDIOS TV (ENSENADA)",
-"talk-mx",
-"I490.91505.schedulesdirect.org"
-],
-"MXC| MULTIMEDIOS TV (TIJUANA)": [
-"MXC| MULTIMEDIOS TV (TIJUANA)",
-"talk-mx",
-"I490.91505.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE": [
-"MXC| MX NUESTRO CINE",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (ACAPULCO)": [
-"MXC| MX NUESTRO CINE (ACAPULCO)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (ALTAMIRA)": [
-"MXC| MX NUESTRO CINE (ALTAMIRA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (CAMARGO)": [
-"MXC| MX NUESTRO CINE (CAMARGO)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (CAMPECHE)": [
-"MXC| MX NUESTRO CINE (CAMPECHE)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (CELAYA)": [
-"MXC| MX NUESTRO CINE (CELAYA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (CHETUMAL)": [
-"MXC| MX NUESTRO CINE (CHETUMAL)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (CIUDAD JUAREZ)": [
-"MXC| MX NUESTRO CINE (CIUDAD JUAREZ)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (COATZACOALCOS)": [
-"MXC| MX NUESTRO CINE (COATZACOALCOS)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (CORDOBA)": [
-"MXC| MX NUESTRO CINE (CORDOBA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (DELICIAS)": [
-"MXC| MX NUESTRO CINE (DELICIAS)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (IRAPUATO)": [
-"MXC| MX NUESTRO CINE (IRAPUATO)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (MANZANILLO)": [
-"MXC| MX NUESTRO CINE (MANZANILLO)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (METRO)": [
-"MXC| MX NUESTRO CINE (METRO)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (MEXICALI)": [
-"MXC| MX NUESTRO CINE (MEXICALI)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (OAXACA)": [
-"MXC| MX NUESTRO CINE (OAXACA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (ORIZABA)": [
-"MXC| MX NUESTRO CINE (ORIZABA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (PACHUCA)": [
-"MXC| MX NUESTRO CINE (PACHUCA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (PARRAL)": [
-"MXC| MX NUESTRO CINE (PARRAL)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (QUERETARO)": [
-"MXC| MX NUESTRO CINE (QUERETARO)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (REYNOSA)": [
-"MXC| MX NUESTRO CINE (REYNOSA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (TLAXCALA)": [
-"MXC| MX NUESTRO CINE (TLAXCALA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (TULANCINGO)": [
-"MXC| MX NUESTRO CINE (TULANCINGO)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (VICTORIA)": [
-"MXC| MX NUESTRO CINE (VICTORIA)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| MX NUESTRO CINE (ZACATECAS)": [
-"MXC| MX NUESTRO CINE (ZACATECAS)",
-"talk-mx",
-"I498.101361.schedulesdirect.org"
-],
-"MXC| NU9VE": [
-"MXC| NU9VE",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (CAMARGO)": [
-"MXC| NU9VE (CAMARGO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (CANCUN)": [
-"MXC| NU9VE (CANCUN)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (CELAYA)": [
-"MXC| NU9VE (CELAYA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (CHETUMAL)": [
-"MXC| NU9VE (CHETUMAL)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (CHIHUAHUA)": [
-"MXC| NU9VE (CHIHUAHUA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (CHIMALHUACAN)": [
-"MXC| NU9VE (CHIMALHUACAN)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (COATZACOALCOS)": [
-"MXC| NU9VE (COATZACOALCOS)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (CUERNAVACA)": [
-"MXC| NU9VE (CUERNAVACA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (DELICIAS)": [
-"MXC| NU9VE (DELICIAS)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (ECATEPEC)": [
-"MXC| NU9VE (ECATEPEC)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (IRAPUATO)": [
-"MXC| NU9VE (IRAPUATO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (IXTAPALUCA)": [
-"MXC| NU9VE (IXTAPALUCA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (MERIDA)": [
-"MXC| NU9VE (MERIDA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (METRO)": [
-"MXC| NU9VE (METRO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (MEXICALI)": [
-"MXC| NU9VE (MEXICALI)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (MONTERREY)": [
-"MXC| NU9VE (MONTERREY)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (PACHUCA)": [
-"MXC| NU9VE (PACHUCA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (PIEDRAS NEGRAS)": [
-"MXC| NU9VE (PIEDRAS NEGRAS)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (POZA RICA)": [
-"MXC| NU9VE (POZA RICA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (QUERETARO)": [
-"MXC| NU9VE (QUERETARO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (SAN JUAN DEL RIO)": [
-"MXC| NU9VE (SAN JUAN DEL RIO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (TULANCINGO)": [
-"MXC| NU9VE (TULANCINGO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (VICTORIA)": [
-"MXC| NU9VE (VICTORIA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (ZACATECAS)": [
-"MXC| NU9VE (ZACATECAS)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE (ZAPOPAN)": [
-"MXC| NU9VE (ZAPOPAN)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE HD (ACAPULCO)": [
-"MXC| NU9VE HD (ACAPULCO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE HD (MELCHOR OCAMPO)": [
-"MXC| NU9VE HD (MELCHOR OCAMPO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE HD (METRO)": [
-"MXC| NU9VE HD (METRO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE HD (PACHUCA)": [
-"MXC| NU9VE HD (PACHUCA)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| NU9VE HD (TULANCINGO)": [
-"MXC| NU9VE HD (TULANCINGO)",
-"talk-mx",
-"I1005.59528.schedulesdirect.org"
-],
-"MXC| PARAMOUNT": [
-"MXC| PARAMOUNT",
-"talk-mx",
-"I533.106214.schedulesdirect.org"
-],
-"MXC| PARAMOUNT HD": [
-"MXC| PARAMOUNT HD",
-"talk-mx",
-"I533.106214.schedulesdirect.org"
-],
-"MXC| PX SPORTS HD": [
-"MXC| PX SPORTS HD",
-"talk-mx",
-"I549.84072.schedulesdirect.org"
-],
-"MXC| QUIERO TV": [
-"MXC| QUIERO TV",
-"talk-mx",
-"I551.33629.schedulesdirect.org"
-],
-"MXC| QUIERO TV (AGUASCALIENTES)": [
-"MXC| QUIERO TV (AGUASCALIENTES)",
-"talk-mx",
-"I551.33629.schedulesdirect.org"
-],
-"MXC| QUIERO TV (TEHUACAN)": [
-"MXC| QUIERO TV (TEHUACAN)",
-"talk-mx",
-"I551.33629.schedulesdirect.org"
-],
-"MXC| QUIERO TV (ZAPOPAN)": [
-"MXC| QUIERO TV (ZAPOPAN)",
-"talk-mx",
-"I551.33629.schedulesdirect.org"
-],
-"MXC| QUIERO TV HD (AGUASCALIENTES)": [
-"MXC| QUIERO TV HD (AGUASCALIENTES)",
-"talk-mx",
-"I551.33629.schedulesdirect.org"
-],
-"MXC| QUIERO TV HD (IRAPUATO)": [
-"MXC| QUIERO TV HD (IRAPUATO)",
-"talk-mx",
-"I551.33629.schedulesdirect.org"
-],
-"MXC| QUIERO TV HD (PUERTO VALLARTA)": [
-"MXC| QUIERO TV HD (PUERTO VALLARTA)",
-"talk-mx",
-"I551.33629.schedulesdirect.org"
-],
-"MXC| R&B CLASICO": [
-"MXC| R&B CLASICO",
-"talk-mx",
-"I552.40283.schedulesdirect.org"
-],
-"MXC| ROCK ALTERNATIVO": [
-"MXC| ROCK ALTERNATIVO",
-"talk-mx",
-"I563.39708.schedulesdirect.org"
+"origem",
+"Canal.MTV.(México).mx"
 ],
 "MXC| SONY CHANNEL": [
 "MXC| SONY CHANNEL",
@@ -8554,20 +2364,10 @@
 "origem",
 "Canal.Sony.(México).mx"
 ],
-"MXC| SONY MOVIES": [
-"MXC| SONY MOVIES",
-"talk-mx",
-"I1000.123692.schedulesdirect.org"
-],
-"MXC| SONY MOVIES HD": [
-"MXC| SONY MOVIES HD",
-"talk-mx",
-"I1000.123692.schedulesdirect.org"
-],
 "MXC| SPACE": [
 "MXC| SPACE",
-"talk-mx",
-"I582.66349.schedulesdirect.org"
+"origem",
+"Canal.Space.(México).mx"
 ],
 "MXC| STAR HD": [
 "MXC| STAR HD",
@@ -8576,93 +2376,23 @@
 ],
 "MXC| STUDIO UNIVERSAL": [
 "MXC| STUDIO UNIVERSAL",
-"talk-mx",
-"I678.90605.schedulesdirect.org"
+"origem",
+"Canal.Studio.Universal.(México).mx"
 ],
 "MXC| TCM": [
 "MXC| TCM",
-"talk-mx",
-"I681.19246.schedulesdirect.org"
+"origem",
+"Canal.TCM.(México).mx"
 ],
 "MXC| TELEHIT": [
 "MXC| TELEHIT",
-"talk-mx",
-"I687.15211.schedulesdirect.org"
+"origem",
+"Canal.Telehit.mx"
 ],
 "MXC| TELEMUNDO": [
 "MXC| TELEMUNDO",
 "origem",
 "Canal.Telemundo.(México).mx"
-],
-"MXC| TELERITMO (ALTAMIRA)": [
-"MXC| TELERITMO (ALTAMIRA)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (CAMARGO)": [
-"MXC| TELERITMO (CAMARGO)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (CAMPECHE)": [
-"MXC| TELERITMO (CAMPECHE)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (CHIHUAHUA)": [
-"MXC| TELERITMO (CHIHUAHUA)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (CIUDAD JUAREZ)": [
-"MXC| TELERITMO (CIUDAD JUAREZ)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (COATZACOALCOS)": [
-"MXC| TELERITMO (COATZACOALCOS)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (DELICIAS)": [
-"MXC| TELERITMO (DELICIAS)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (MATAMOROS)": [
-"MXC| TELERITMO (MATAMOROS)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (MONTERREY)": [
-"MXC| TELERITMO (MONTERREY)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (NUEVO LAREDO)": [
-"MXC| TELERITMO (NUEVO LAREDO)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (PARRAL)": [
-"MXC| TELERITMO (PARRAL)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (REYNOSA)": [
-"MXC| TELERITMO (REYNOSA)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (SALTILLO)": [
-"MXC| TELERITMO (SALTILLO)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
-],
-"MXC| TELERITMO (VICTORIA)": [
-"MXC| TELERITMO (VICTORIA)",
-"talk-mx",
-"I693.32749.schedulesdirect.org"
 ],
 "MXC| TELEVISION MEXIQUENSE (CHIMALHUACAN)": [
 "MXC| TELEVISION MEXIQUENSE (CHIMALHUACAN)",
@@ -8704,15 +2434,10 @@
 "origem",
 "Canal.Mexiquense.TV.mx"
 ],
-"MXC| TL NOVELAS": [
-"MXC| TL NOVELAS",
-"talk-mx",
-"I699.37232.schedulesdirect.org"
-],
 "MXC| TOONCAST": [
 "MXC| TOONCAST",
-"talk-mx",
-"I711.63109.schedulesdirect.org"
+"origem",
+"Canal.Tooncast.mx"
 ],
 "MXC| TV5MONDE": [
 "MXC| TV5MONDE",
@@ -8723,111 +2448,6 @@
 "MXC| TV GALICIA",
 "origem",
 "Canal.Galicia.TV.mx"
-],
-"MXC| TV UNAM (AGUASCALIENTES)": [
-"MXC| TV UNAM (AGUASCALIENTES)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (CAMPECHE)": [
-"MXC| TV UNAM (CAMPECHE)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (CELAYA)": [
-"MXC| TV UNAM (CELAYA)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (CHIMALHUACAN)": [
-"MXC| TV UNAM (CHIMALHUACAN)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (COATZACOALCOS)": [
-"MXC| TV UNAM (COATZACOALCOS)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (ECATEPEC)": [
-"MXC| TV UNAM (ECATEPEC)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (IRAPUATO)": [
-"MXC| TV UNAM (IRAPUATO)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (IXTAPALUCA)": [
-"MXC| TV UNAM (IXTAPALUCA)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (MELCHOR OCAMPO)": [
-"MXC| TV UNAM (MELCHOR OCAMPO)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (MERIDA)": [
-"MXC| TV UNAM (MERIDA)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (METRO)": [
-"MXC| TV UNAM (METRO)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (MONTERREY)": [
-"MXC| TV UNAM (MONTERREY)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (NOGALES)": [
-"MXC| TV UNAM (NOGALES)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (OAXACA)": [
-"MXC| TV UNAM (OAXACA)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (POZA RICA)": [
-"MXC| TV UNAM (POZA RICA)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (QUERETARO)": [
-"MXC| TV UNAM (QUERETARO)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (SAN JUAN DEL RIO)": [
-"MXC| TV UNAM (SAN JUAN DEL RIO)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (TAMPICO)": [
-"MXC| TV UNAM (TAMPICO)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (TEHUACAN)": [
-"MXC| TV UNAM (TEHUACAN)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (ZACATECAS)": [
-"MXC| TV UNAM (ZACATECAS)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
-],
-"MXC| TV UNAM (ZAPOPAN)": [
-"MXC| TV UNAM (ZAPOPAN)",
-"talk-mx",
-"I726.114312.schedulesdirect.org"
 ],
 "MXC| UNIVERSAL CHANNEL": [
 "MXC| UNIVERSAL CHANNEL",
@@ -8841,63 +2461,23 @@
 ],
 "MXC| UNIVERSAL CINEMA HD": [
 "MXC| UNIVERSAL CINEMA HD",
-"talk-mx",
-"I742.122767.schedulesdirect.org"
+"origem",
+"Canal.Universal.Cinema.mx"
 ],
 "MXC| UNIVERSAL COMEDY HD": [
 "MXC| UNIVERSAL COMEDY HD",
-"talk-mx",
-"I744.122769.schedulesdirect.org"
+"origem",
+"Canal.Universal.Comedy.mx"
 ],
 "MXC| UNIVERSAL PREMIERE HD": [
 "MXC| UNIVERSAL PREMIERE HD",
-"talk-mx",
-"I748.122761.schedulesdirect.org"
+"origem",
+"Canal.Universal.Premiere.mx"
 ],
 "MXC| UNIVERSAL REALITY HD": [
 "MXC| UNIVERSAL REALITY HD",
-"talk-mx",
-"I750.122763.schedulesdirect.org"
-],
-"MXC| UNIVISION (ALTAMIRA)": [
-"MXC| UNIVISION (ALTAMIRA)",
-"talk-mx",
-"I754.11118.schedulesdirect.org"
-],
-"MXC| UNIVISION (MATAMOROS)": [
-"MXC| UNIVISION (MATAMOROS)",
-"talk-mx",
-"I754.11118.schedulesdirect.org"
-],
-"MXC| UNIVISION (NUEVO LAREDO)": [
-"MXC| UNIVISION (NUEVO LAREDO)",
-"talk-mx",
-"I754.11118.schedulesdirect.org"
-],
-"MXC| UNIVISION (REYNOSA)": [
-"MXC| UNIVISION (REYNOSA)",
-"talk-mx",
-"I754.11118.schedulesdirect.org"
-],
-"MXC| UNIVISION (SALTILLO)": [
-"MXC| UNIVISION (SALTILLO)",
-"talk-mx",
-"I754.11118.schedulesdirect.org"
-],
-"MXC| UNIVISION (VICTORIA)": [
-"MXC| UNIVISION (VICTORIA)",
-"talk-mx",
-"I754.11118.schedulesdirect.org"
-],
-"MXC| UNIVISION HD (MONTERREY)": [
-"MXC| UNIVISION HD (MONTERREY)",
-"talk-mx",
-"I754.11118.schedulesdirect.org"
-],
-"MXC| USA": [
-"MXC| USA",
-"talk-mx",
-"I756.56727.schedulesdirect.org"
+"origem",
+"Canal.Universal.Reality.mx"
 ],
 "PR| AMERICA": [
 "PR| AMERICA",
@@ -8939,16 +2519,6 @@
 "origem",
 "Canal.Teleunion.(República.Dominicana).do"
 ],
-"CinePlusClub.mu": [
-"FR| CINE+ CLUB ᴿᴬᵂ",
-"ww-fr",
-"ch_h1zym0mynk"
-],
-"FR| TV5 MONDE INFO ᴿᴬᵂ": [
-"FR| TV5 MONDE INFO ᴿᴬᵂ",
-"ww-fr",
-"ch_x57cdr2nad"
-],
 "FR| PLANETE+ AVENTURE HD ᴿᴬᵂ": [
 "FR| PLANETE+ AVENTURE HD ᴿᴬᵂ",
 "origem",
@@ -8959,215 +2529,40 @@
 "origem",
 "Museum.fr"
 ],
-"FR| CSTAR HITS FRANCE ᴿᴬᵂ": [
-"FR| CSTAR HITS FRANCE ᴿᴬᵂ",
-"fz-fr",
-"CStarHitsFrance.fr"
-],
-"FR| MCM HD ᴿᴬᵂ": [
-"FR| MCM HD ᴿᴬᵂ",
-"fz-fr",
-"MCM.fr"
-],
 "FR | NOVELAS TV HD ᴿᴬᵂ": [
 "FR | NOVELAS TV HD ᴿᴬᵂ",
-"ww-fr",
-"ch_whk4cp3tfh"
+"origem",
+"NOVELAS.fr"
 ],
 "FR| PLANETE+ AVENTURE FHD ᴿᴬᵂ": [
 "FR| PLANETE+ AVENTURE FHD ᴿᴬᵂ",
 "origem",
 "Planète+.Aventure.fr"
 ],
-"FR| RMC TALK SPORT FHD ᴿᴬᵂ": [
-"FR| RMC TALK SPORT FHD ᴿᴬᵂ",
-"ww-fr",
-"ch_njw8tyt21s"
-],
-"FR| RMC TALK SPORT HD ᴿᴬᵂ": [
-"FR| RMC TALK SPORT HD ᴿᴬᵂ",
-"ww-fr",
-"ch_njw8tyt21s"
-],
-"FR| EUROSPORT 360 10": [
-"FR| EUROSPORT 360 10",
-"ww-fr",
-"ch_t3gkd4nkvq"
-],
-"FR| EUROSPORT 360 11": [
-"FR| EUROSPORT 360 11",
-"ww-fr",
-"ch_jpff07j7ys"
-],
-"FR| EUROSPORT 360 12": [
-"FR| EUROSPORT 360 12",
-"ww-fr",
-"ch_87brnkbmne"
-],
-"FR| EUROSPORT 360 13": [
-"FR| EUROSPORT 360 13",
-"ww-fr",
-"ch_5y06mad204"
-],
-"FR| EUROSPORT 360 14": [
-"FR| EUROSPORT 360 14",
-"ww-fr",
-"ch_2ca0drpzjc"
-],
-"FR| EUROSPORT 360 15": [
-"FR| EUROSPORT 360 15",
-"ww-fr",
-"ch_8pqacf0y8f"
-],
-"FR| EUROSPORT 360 16": [
-"FR| EUROSPORT 360 16",
-"ww-fr",
-"ch_tqj10dzfw7"
-],
-"FR| EUROSPORT 360 9": [
-"FR| EUROSPORT 360 9",
-"ww-fr",
-"ch_hr3cb9xx6x"
-],
-"BFMMarseille.fr": [
-"FR| BFM MARSEILLE FHD",
-"ww-fr",
-"ch_e9rm6c099b"
-],
-"RMCTalkSport.fr": [
-"FR| RMC TALK SPORT FHD",
-"ww-fr",
-"ch_njw8tyt21s"
-],
-"FR| FOOT+ FHD": [
-"FR| FOOT+ FHD",
-"ww-fr",
-"ch_deyd0gw15r"
-],
 "FR| GONG MAX FHD": [
 "FR| GONG MAX FHD",
 "origem",
 "Gong.Max.fr"
-],
-"FR| GONG FHD": [
-"FR| GONG FHD",
-"ww-fr",
-"ch_jdsde7tvm9"
 ],
 "FR| MUSEUM FHD": [
 "FR| MUSEUM FHD",
 "origem",
 "Museum.fr"
 ],
-"FR| MCM POP": [
-"FR| MCM POP",
-"ww-fr",
-"ch_jcxa9b2wkb"
-],
-"FR| BRAVO FHD": [
-"FR| BRAVO FHD",
-"ww-fr",
-"ch_4em65tb5h5"
-],
-"FR| TV PITCHOUN FHD": [
-"FR| TV PITCHOUN FHD",
-"ww-fr",
-"ch_z96qtgx7cf"
-],
-"FR| MCM FHD": [
-"FR| MCM FHD",
-"fz-fr",
-"MCM.fr"
-],
-"FR| DJAZZ FHD": [
-"FR| DJAZZ FHD",
-"ww-fr",
-"ch_r19mj7khqm"
-],
-"FR| TF1 +1 HD": [
-"FR| TF1 +1 HD",
-"ww-fr",
-"ch_36a6n168rd"
-],
-"FR| TMC +1 HD": [
-"FR| TMC +1 HD",
-"ww-fr",
-"ch_546rzcz230"
-],
 "FR| MONACO TV HD": [
 "FR| MONACO TV HD",
 "origem",
 "TV.MONACO.fr"
-],
-"FR| BRAVO HD": [
-"FR| BRAVO HD",
-"ww-fr",
-"ch_4em65tb5h5"
-],
-"FR| DOG & CAT TV": [
-"FR| DOG & CAT TV",
-"fz-fr",
-"DogCatTV.fr"
-],
-"FR| CHEVAL TV": [
-"FR| CHEVAL TV",
-"fz-fr",
-"ChevalTV.fr"
 ],
 "FR| MUSEUM HD": [
 "FR| MUSEUM HD",
 "origem",
 "Museum.fr"
 ],
-"FR| RMC TALK SPORT HD": [
-"FR| RMC TALK SPORT HD",
-"ww-fr",
-"ch_njw8tyt21s"
-],
-"Eurosport3601.fr": [
-"FR| EUROSPORT 360 1 HD",
-"ww-fr",
-"ch_p6f8pfy44n"
-],
 "OLTV.fr": [
 "FR| OL TV HD",
 "origem",
 "OLTV.fr"
-],
-"FR| RMC LIFE HD": [
-"FR| RMC LIFE HD",
-"ww-fr",
-"ch_aqhjqwx8s0"
-],
-"FR| TV PITCHOUN HD": [
-"FR| TV PITCHOUN HD",
-"ww-fr",
-"ch_z96qtgx7cf"
-],
-"FR| MCM HD": [
-"FR| MCM HD",
-"fz-fr",
-"MCM.fr"
-],
-"FR| TRACE VANILLA HD": [
-"FR| TRACE VANILLA HD",
-"fz-fr",
-"TraceVanilla.frdrom"
-],
-"FR| ONE TV HD": [
-"FR| ONE TV HD",
-"fz-fr",
-"OneTV.af"
-],
-"FR| DJAZZ HD": [
-"FR| DJAZZ HD",
-"ww-fr",
-"ch_r19mj7khqm"
-],
-"OlympiaTv.fr": [
-"FR| OLYMPIA HD",
-"ww-fr",
-"ch_hsgrx92zp7"
 ],
 "FR| MUSEUM LQ": [
 "FR| MUSEUM LQ",
@@ -9179,61 +2574,6 @@
 "origem",
 "OLTV.fr"
 ],
-"FR| MCM LQ": [
-"FR| MCM LQ",
-"fz-fr",
-"MCM.fr"
-],
-"FR| ONE TV LQ": [
-"FR| ONE TV LQ",
-"fz-fr",
-"OneTV.af"
-],
-"FR| DJAZZ LQ": [
-"FR| DJAZZ LQ",
-"ww-fr",
-"ch_r19mj7khqm"
-],
-"FR| BRAVO LQ": [
-"FR| BRAVO LQ",
-"ww-fr",
-"ch_4em65tb5h5"
-],
-"FR| USHUAIA LQ": [
-"FR| USHUAIA LQ",
-"ww-fr",
-"ch_9zx78cbf8s"
-],
-"FR| NAUTICAL LQ": [
-"FR| NAUTICAL LQ",
-"fz-fr",
-"NauticalChannel.fr"
-],
-"FR| CANAL+ SPORT 2": [
-"FR| CANAL+ SPORT 2",
-"ww-fr",
-"ch_c9fpfpsfsw"
-],
-"FR| CANAL+ SPORT 3": [
-"FR| CANAL+ SPORT 3",
-"ww-fr",
-"ch_kj85svhv1c"
-],
-"FR| CANAL+ SPORT 4": [
-"FR| CANAL+ SPORT 4",
-"ww-fr",
-"ch_z5xavh7abq"
-],
-"FR| CANAL+ SPORT 5": [
-"FR| CANAL+ SPORT 5",
-"ww-fr",
-"ch_c8nahc9qea"
-],
-"FR| CANAL+ CARAIBES HD": [
-"FR| CANAL+ CARAIBES HD",
-"ww-fr",
-"ch_7vbnv08b3e"
-],
 "FR| GUADELOUPE 1ERE HD": [
 "FR| GUADELOUPE 1ERE HD",
 "origem",
@@ -9243,36 +2583,6 @@
 "FR| MARTINIQUE 1ERE",
 "origem",
 "Martinique.1ère.fr"
-],
-"FR|  TRACE VANILLA HD": [
-"FR|  TRACE VANILLA HD",
-"fz-fr",
-"TraceVanilla.frdrom"
-],
-"FR|  MA TV HD": [
-"FR|  MA TV HD",
-"fz-fr",
-"MATV.ca"
-],
-"FR| CNEWS PRIME": [
-"FR| CNEWS PRIME",
-"ww-fr",
-"ch_xep3fjk7tr"
-],
-"FR| EUROPE 1 TV": [
-"FR| EUROPE 1 TV",
-"ww-fr",
-"ch_zwa4fpdsds"
-],
-"FR| EUROPE 2 POP TV": [
-"FR| EUROPE 2 POP TV",
-"ww-fr",
-"ch_mb83dvz6k4"
-],
-"FR| EVANGILE TV": [
-"FR| EVANGILE TV",
-"ww-fr",
-"ch_kqq4j7gdjq"
 ],
 "FR| GUADELOUPE 1ERE": [
 "FR| GUADELOUPE 1ERE",
@@ -9284,35 +2594,15 @@
 "origem",
 "Guyane.1ère.fr"
 ],
-"FR| MIEUX": [
-"FR| MIEUX",
-"ww-fr",
-"ch_s50mqp8t6v"
-],
 "FR| NOVELAS TV": [
 "FR| NOVELAS TV",
-"ww-fr",
-"ch_whk4cp3tfh"
+"origem",
+"NOVELAS.fr"
 ],
 "FR| PLANETE+AVENTURE": [
 "FR| PLANETE+AVENTURE",
 "origem",
 "Planète+.Aventure.fr"
-],
-"FR| RMC LIFE": [
-"FR| RMC LIFE",
-"ww-fr",
-"ch_aqhjqwx8s0"
-],
-"FR| TRACE AYITI": [
-"FR| TRACE AYITI",
-"ww-fr",
-"ch_9wmte1jg7f"
-],
-"FR| vià ATV": [
-"FR| vià ATV",
-"fz-fr",
-"viaATV.fr"
 ],
 "HINDI| STAR VIJAY": [
 "HINDI| STAR VIJAY",
@@ -9638,11 +2928,6 @@
 "ID| TVRI WORLD",
 "origem",
 "TVRI.World.id"
-],
-"TWN| TVBS NA)": [
-"TWN| TVBS NA)",
-"pw-tw",
-"456557"
 ],
 "VN| DIEN BIEN": [
 "VN| DIEN BIEN",
