@@ -2,7 +2,7 @@ name: Atualizar EPG
 
 on:
   schedule:
-    - cron: '17 4,16 * * *'   # 2 vezes por dia, de 12 em 12 horas (UTC). Com o atraso habitual do GitHub fica pronto perto das 5h15 e 17h15 de Lisboa (6h15 e 18h15 no verao)
+    - cron: '17 6 * * *'   # 1 vez por dia (UTC), depois de a origem publicar o ficheiro novo. Com o atraso habitual do GitHub fica pronto perto das 7h15 de Lisboa (8h15 no verao)
   workflow_dispatch:           # botão "Run workflow" para correr à mão
 
 concurrency:
@@ -49,16 +49,11 @@ jobs:
           gh release download epg -p EPG_playlist1.xml.gz -O anterior.xml.gz --clobber || echo "Sem edição anterior"
           gzip -t anterior.xml.gz || rm -f anterior.xml.gz
 
-      - name: Descarregar guias com mais dias (opcional, nunca para o processo)
-        timeout-minutes: 15
-        continue-on-error: true
-        run: python3 fontes_extra.py
-
       - name: Construir o EPG
         run: |
           if [ -f playlist.m3u ]; then M3U="--m3u playlist.m3u"; else M3U=""; fi
           python3 00_preparar.py --epg epg_origem.xml.gz $M3U
-          python3 construir_epg.py --epg epg_origem.xml.gz --saida EPG_tmp.xml.gz --anterior anterior.xml.gz --extra extra
+          python3 construir_epg.py --epg epg_origem.xml.gz --saida EPG_tmp.xml.gz --anterior anterior.xml.gz
           python3 compactar.py EPG_tmp.xml.gz EPG_playlist1.xml.gz
           gzip -t EPG_playlist1.xml.gz
           python3 -c "import gzip,xml.parsers.expat as E; E.ParserCreate().ParseFile(gzip.open('EPG_playlist1.xml.gz')); print('XML valido')"
@@ -72,7 +67,7 @@ jobs:
 
       - name: Registar a atualização (mantém o agendamento ativo)
         run: |
-          rm -rf extra playlist.m3u epg_origem.xml.gz EPG_tmp.xml.gz anterior.xml.gz
+          rm -rf playlist.m3u epg_origem.xml.gz EPG_tmp.xml.gz anterior.xml.gz
           grep -q "$(date -u +%F)" ultima_atualizacao.txt 2>/dev/null || date -u +"%Y-%m-%d %H:%M UTC" > ultima_atualizacao.txt
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
